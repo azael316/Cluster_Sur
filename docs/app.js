@@ -15,7 +15,7 @@ async function loadDataReferencia() {
 
         referencia = await response.json();
 
-        console.log("Data loaded:");
+        console.log("Data loaded:", referencia);
 
     } catch (error) {
         console.error("Error loading JSON:", error);
