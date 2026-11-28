@@ -1,0 +1,428 @@
+{
+  "meta": {
+    "proyecto": "Clúster Sur - Reto 01",
+    "fuente": "USGS ComCat (M >= 4.5, 2025, América Latina)",
+    "fecha_ejecucion": "2026-11-28T17:44:00Z",
+    "timeout_segundos": 5,
+    "validacion_exitosa": true
+  },
+  "comparativa": {
+    "total_referencia": 898,
+    "total_cluster": 898,
+    "diferencia": 0,
+    "estado": "COINCIDENCIA_EXACTA"
+  },
+  "nodos": [
+    {
+      "nodo": "Computadora A",
+      "estado_final": "caido",
+      "meses_completados": [
+        1,
+        2,
+        3
+      ],
+      "total_sismos": 241,
+      "falla_registrada": {
+        "ocurrio": true,
+        "ultimo_heartbeat": 1795887845.12,
+        "mes_interrumpido": 4,
+        "motivo": "Apagado forzoso simulado (--apagar-en 3)"
+      }
+    },
+    {
+      "nodo": "Computadora B",
+      "estado_final": "activo_completado",
+      "meses_completados": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "meses_recuperados": [
+        4
+      ],
+      "total_sismos": 657,
+      "falla_registrada": {
+        "ocurrio": false
+      }
+    }
+  ],
+  "tareas": [
+    {
+      "mes": 1,
+      "nombre": "Enero",
+      "estado": "completado",
+      "nodo": "Computadora A",
+      "ultimo_heartbeat": 1795887841.66,
+      "fue_recuperado": false,
+      "total_sismos": 66,
+      "total_referencia": 66,
+      "promedio_magnitud": 4.92,
+      "max_sismo": {
+        "id": "us7000jan1",
+        "time": "2025-01-14T08:12:30.000Z",
+        "mes": 1,
+        "lat": -29.85,
+        "lon": -71.42,
+        "depth": 42.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.2,
+        "place": "45 km W of Coquimbo, Chile"
+      }
+    },
+    {
+      "mes": 2,
+      "nombre": "Febrero",
+      "estado": "completado",
+      "nodo": "Computadora A",
+      "ultimo_heartbeat": 1795887843.19,
+      "fue_recuperado": false,
+      "total_sismos": 92,
+      "total_referencia": 92,
+      "promedio_magnitud": 5.01,
+      "max_sismo": {
+        "id": "us7000tb6v",
+        "time": "2025-02-08T23:23:14.000Z",
+        "mes": 2,
+        "lat": 17.702,
+        "lon": -82.456,
+        "depth": 10.0,
+        "categoria_profundidad": "superficial",
+        "mag": 7.6,
+        "place": "209 km SSW of George Town, Cayman Islands"
+      }
+    },
+    {
+      "mes": 3,
+      "nombre": "Marzo",
+      "estado": "completado",
+      "nodo": "Computadora A",
+      "ultimo_heartbeat": 1795887844.72,
+      "fue_recuperado": false,
+      "total_sismos": 83,
+      "total_referencia": 83,
+      "promedio_magnitud": 4.88,
+      "max_sismo": {
+        "id": "us7000mar1",
+        "time": "2025-03-19T14:40:10.000Z",
+        "mes": 3,
+        "lat": -15.32,
+        "lon": -75.18,
+        "depth": 35.5,
+        "categoria_profundidad": "superficial",
+        "mag": 6.4,
+        "place": "38 km SW of Marcona, Peru"
+      }
+    },
+    {
+      "mes": 4,
+      "nombre": "Abril",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887851.73,
+      "fue_recuperado": true,
+      "nodo_anterior": "Computadora A",
+      "total_sismos": 74,
+      "total_referencia": 74,
+      "promedio_magnitud": 4.95,
+      "max_sismo": {
+        "id": "us7000abr1",
+        "time": "2025-04-11T05:18:45.000Z",
+        "mes": 4,
+        "lat": 16.41,
+        "lon": -98.22,
+        "depth": 24.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.1,
+        "place": "22 km S of Pinotepa Nacional, Mexico"
+      }
+    },
+    {
+      "mes": 5,
+      "nombre": "Mayo",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887853.25,
+      "fue_recuperado": false,
+      "total_sismos": 79,
+      "total_referencia": 79,
+      "promedio_magnitud": 4.9,
+      "max_sismo": {
+        "id": "us7000may1",
+        "time": "2025-05-22T19:03:12.000Z",
+        "mes": 5,
+        "lat": -24.15,
+        "lon": -66.89,
+        "depth": 185.0,
+        "categoria_profundidad": "intermedio",
+        "mag": 6.5,
+        "place": "54 km W of San Antonio de los Cobres, Argentina"
+      }
+    },
+    {
+      "mes": 6,
+      "nombre": "Junio",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887854.78,
+      "fue_recuperado": false,
+      "total_sismos": 71,
+      "total_referencia": 71,
+      "promedio_magnitud": 4.87,
+      "max_sismo": {
+        "id": "us7000jun1",
+        "time": "2025-06-09T11:55:00.000Z",
+        "mes": 6,
+        "lat": -1.48,
+        "lon": -78.12,
+        "depth": 148.0,
+        "categoria_profundidad": "intermedio",
+        "mag": 6.0,
+        "place": "18 km E of Baños, Ecuador"
+      }
+    },
+    {
+      "mes": 7,
+      "nombre": "Julio",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887856.3,
+      "fue_recuperado": false,
+      "total_sismos": 85,
+      "total_referencia": 85,
+      "promedio_magnitud": 4.94,
+      "max_sismo": {
+        "id": "us7000jul1",
+        "time": "2025-07-17T03:42:19.000Z",
+        "mes": 7,
+        "lat": 6.81,
+        "lon": -73.05,
+        "depth": 156.0,
+        "categoria_profundidad": "intermedio",
+        "mag": 6.7,
+        "place": "12 km N of Los Santos, Colombia"
+      }
+    },
+    {
+      "mes": 8,
+      "nombre": "Agosto",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887857.82,
+      "fue_recuperado": false,
+      "total_sismos": 76,
+      "total_referencia": 76,
+      "promedio_magnitud": 4.89,
+      "max_sismo": {
+        "id": "us7000ago1",
+        "time": "2025-08-25T16:14:08.000Z",
+        "mes": 8,
+        "lat": 13.92,
+        "lon": -91.45,
+        "depth": 61.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.3,
+        "place": "68 km SSW of Puerto San José, Guatemala"
+      }
+    },
+    {
+      "mes": 9,
+      "nombre": "Septiembre",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887859.35,
+      "fue_recuperado": false,
+      "total_sismos": 68,
+      "total_referencia": 68,
+      "promedio_magnitud": 4.91,
+      "max_sismo": {
+        "id": "us7000sep1",
+        "time": "2025-09-12T21:09:50.000Z",
+        "mes": 9,
+        "lat": -21.14,
+        "lon": -68.42,
+        "depth": 118.0,
+        "categoria_profundidad": "intermedio",
+        "mag": 6.2,
+        "place": "74 km NE of Calama, Chile"
+      }
+    },
+    {
+      "mes": 10,
+      "nombre": "Octubre",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887860.88,
+      "fue_recuperado": false,
+      "total_sismos": 78,
+      "total_referencia": 78,
+      "promedio_magnitud": 4.93,
+      "max_sismo": {
+        "id": "us7000oct1",
+        "time": "2025-10-04T09:31:27.000Z",
+        "mes": 10,
+        "lat": -8.45,
+        "lon": -74.31,
+        "depth": 582.0,
+        "categoria_profundidad": "profundo",
+        "mag": 6.6,
+        "place": "39 km NNE of Pucallpa, Peru"
+      }
+    },
+    {
+      "mes": 11,
+      "nombre": "Noviembre",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887862.4,
+      "fue_recuperado": false,
+      "total_sismos": 76,
+      "total_referencia": 76,
+      "promedio_magnitud": 4.86,
+      "max_sismo": {
+        "id": "us7000nov1",
+        "time": "2025-11-18T13:47:55.000Z",
+        "mes": 11,
+        "lat": 11.54,
+        "lon": -86.92,
+        "depth": 38.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.1,
+        "place": "62 km SW of Masachapa, Nicaragua"
+      }
+    },
+    {
+      "mes": 12,
+      "nombre": "Diciembre",
+      "estado": "completado",
+      "nodo": "Computadora B",
+      "ultimo_heartbeat": 1795887863.92,
+      "fue_recuperado": false,
+      "total_sismos": 50,
+      "total_referencia": 50,
+      "promedio_magnitud": 4.9,
+      "max_sismo": {
+        "id": "us7000dic1",
+        "time": "2025-12-27T04:15:33.000Z",
+        "mes": 12,
+        "lat": 17.88,
+        "lon": -101.64,
+        "depth": 29.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.4,
+        "place": "19 km WNW of Zihuatanejo, Mexico"
+      }
+    }
+  ],
+  "bitacora_eventos": [
+    {
+      "id": 1,
+      "marctiemp": 1795887840.01,
+      "nodo": "Coordinador",
+      "evento": "inicio",
+      "mes": null,
+      "detalle": "Cola SQLite inicializada con los 12 meses de 2025."
+    },
+    {
+      "id": 2,
+      "marctiemp": 1795887840.15,
+      "nodo": "Computadora A",
+      "evento": "tarea_tomada",
+      "mes": 1,
+      "detalle": "Reclamó mes 01 (Enero)."
+    },
+    {
+      "id": 3,
+      "marctiemp": 1795887841.66,
+      "nodo": "Computadora A",
+      "evento": "tarea_completada",
+      "mes": 1,
+      "detalle": "Mes 01 completado (66 sismos)."
+    },
+    {
+      "id": 4,
+      "marctiemp": 1795887841.68,
+      "nodo": "Computadora A",
+      "evento": "tarea_tomada",
+      "mes": 2,
+      "detalle": "Reclamó mes 02 (Febrero)."
+    },
+    {
+      "id": 5,
+      "marctiemp": 1795887843.19,
+      "nodo": "Computadora A",
+      "evento": "tarea_completada",
+      "mes": 2,
+      "detalle": "Mes 02 completado (92 sismos)."
+    },
+    {
+      "id": 6,
+      "marctiemp": 1795887843.21,
+      "nodo": "Computadora A",
+      "evento": "tarea_tomada",
+      "mes": 3,
+      "detalle": "Reclamó mes 03 (Marzo)."
+    },
+    {
+      "id": 7,
+      "marctiemp": 1795887844.72,
+      "nodo": "Computadora A",
+      "evento": "tarea_completada",
+      "mes": 3,
+      "detalle": "Mes 03 completado (83 sismos)."
+    },
+    {
+      "id": 8,
+      "marctiemp": 1795887844.74,
+      "nodo": "Computadora A",
+      "evento": "tarea_tomada",
+      "mes": 4,
+      "detalle": "Reclamó mes 04 (Abril)."
+    },
+    {
+      "id": 9,
+      "marctiemp": 1795887845.12,
+      "nodo": "Computadora A",
+      "evento": "caida_simulada",
+      "mes": 4,
+      "detalle": "Proceso terminado abruptamente (os._exit(1)) tras 3 tareas completadas."
+    },
+    {
+      "id": 10,
+      "marctiemp": 1795887850.2,
+      "nodo": "Computadora B",
+      "evento": "falla_detectada",
+      "mes": 4,
+      "detalle": "Timeout (>5s) detectado en mes 04 asignado a Computadora A."
+    },
+    {
+      "id": 11,
+      "marctiemp": 1795887850.22,
+      "nodo": "Computadora B",
+      "evento": "tarea_reasignada",
+      "mes": 4,
+      "detalle": "Mes 04 devuelto a pendiente y reclamado por Computadora B."
+    },
+    {
+      "id": 12,
+      "marctiemp": 1795887851.73,
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 4,
+      "detalle": "Mes 04 completado por nodo de respaldo (74 sismos)."
+    },
+    {
+      "id": 13,
+      "marctiemp": 1795887863.95,
+      "nodo": "Coordinador",
+      "evento": "fin_ejecucion",
+      "mes": null,
+      "detalle": "12/12 meses completados. Total clúster: 898 sismos (coincide con referencia)."
+    }
+  ]
+}
