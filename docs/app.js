@@ -2,6 +2,29 @@
     // between the past hour, day, week and month.
     const USGS_FEED = "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/all_month.geojson";
 
+let referencia = {};
+
+async function loadData() {
+    try {
+        const response = await fetch("data/referencia.json");
+
+        if (!response.ok) {
+            throw new Error(`HTTP error: ${response.status}`);
+        }
+
+        referencia = await response.json();
+
+        console.log("Data loaded:", referencia);
+
+    } catch (error) {
+        console.error("Error loading JSON:", error);
+    }
+}
+
+// Execute when the page loads
+document.addEventListener("DOMContentLoaded", loadData);
+
+
     const map = L.map("map", { scrollWheelZoom: true }).setView([20, 0], 2);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 18,
