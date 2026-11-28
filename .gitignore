@@ -1,0 +1,10 @@
+#Bases de datos temporales de SQL
+*.db
+*.db-wal
+*.db-shm
+
+#Entornos y caché de Python
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store

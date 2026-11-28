@@ -1,0 +1,899 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2025-01-01T03:56:39.832Z,-23.0291,-66.6081,208.974,4.9,mww,90,43,1.449,0.92,us,us6000pgs2,2025-03-17T21:33:59.040Z,"97 km WNW of El Aguilar, Argentina",earthquake,9.81,6.217,0.057,30,reviewed,us,us
+2025-01-01T04:59:10.638Z,7.3329,-35.408,10,4.5,mb,30,118,13.082,0.86,us,us6000pjr5,2025-03-17T21:34:00.040Z,"central Mid-Atlantic Ridge",earthquake,14.58,1.937,0.11,24,reviewed,us,us
+2025-01-01T09:09:01.697Z,-32.4128,-69.7916,118.551,4.5,mb,36,87,0.73,0.52,us,us6000pgtu,2025-03-17T21:34:02.040Z,"88 km ENE of Los Andes, Chile",earthquake,6.62,2.961,0.132,17,reviewed,us,us
+2025-01-01T18:27:51.182Z,-36.1244,-100.6636,10,5.3,mww,147,48,11.615,0.58,us,us6000pgx1,2025-03-17T21:34:07.040Z,"southeast of Easter Island",earthquake,10.04,1.789,0.078,16,reviewed,us,us
+2025-01-01T18:32:01.507Z,-13.2362,-74.8856,85.033,4.5,mb,57,122,2.278,0.64,us,us6000pjrn,2025-03-17T21:34:08.040Z,"16 km NE of Pilpichaca, Peru",earthquake,6.79,5.372,0.085,41,reviewed,us,us
+2025-01-02T06:09:04.775Z,-24.3527,-66.9032,166.879,4.9,mb,104,94,1.82,0.71,us,us6000ph0l,2025-03-17T21:34:14.040Z,"61 km WSW of San Antonio de los Cobres, Argentina",earthquake,10.5,8.056,0.056,100,reviewed,us,us
+2025-01-02T20:43:35.253Z,-21.7109,-69.1069,99,6.1,mww,106,57,0.152,1.03,us,us6000phap,2025-03-17T21:34:19.040Z,"84 km NNW of Calama, Chile",earthquake,4.9,1.884,0.035,79,reviewed,us,us
+2025-01-03T00:55:08.465Z,-20.5147,-68.6026,135.38,4.5,mb,28,73,0.981,0.83,us,us6000phbz,2025-03-17T21:34:21.040Z,"86 km NNW of Ollagüe, Chile",earthquake,6.05,6.594,0.136,16,reviewed,us,us
+2025-01-03T04:34:29.300Z,10.6116,-62.6149,90.04,4.5,mb,44,115,1.781,0.74,us,us6000phde,2025-03-17T21:34:23.040Z,"23 km ENE of Yaguaraparo, Venezuela",earthquake,8.19,5.613,0.096,32,reviewed,us,us
+2025-01-03T09:55:58.968Z,-21.7065,-68.5432,128.318,4.5,mb,80,51,0.656,0.78,us,us6000phem,2025-03-17T21:34:25.040Z,"61 km SSW of Ollagüe, Chile",earthquake,4.61,6.725,0.066,74,reviewed,us,us
+2025-01-04T08:17:24.376Z,4.5472,-76.3159,51.986,4.7,mb,83,110,1.811,0.7,us,us6000phtp,2025-03-17T21:34:34.040Z,"9 km WNW of El Dovio, Colombia",earthquake,7.85,7.78,0.065,71,reviewed,us,us
+2025-01-04T14:24:36.264Z,13.2345,-89.261,74.061,4.5,mb,43,133,0.57,1.01,us,us6000phuu,2025-03-17T21:34:36.040Z,"28 km SSE of La Libertad, El Salvador",earthquake,6.42,7.11,0.057,89,reviewed,us,us
+2025-01-05T17:18:45.784Z,13.0007,-89.1775,46,6.2,mww,131,79,0.746,1.19,us,us6000pi09,2026-07-17T15:05:43.759Z,"56 km SSE of La Libertad, El Salvador",earthquake,6.61,1.95,0.037,70,reviewed,us,us
+2025-01-06T03:24:58.390Z,19.1568,-105.0329,10,4.7,mww,46,175,1.135,0.64,us,us6000pi4t,2025-03-17T21:34:51.040Z,"26 km SSW of Emiliano Zapata, Mexico",earthquake,6.9,1.915,0.065,23,reviewed,us,us
+2025-01-06T21:18:56.009Z,-9.7605,-79.6514,10,4.6,mb,40,134,3.537,0.35,us,us6000pi8s,2025-03-17T21:34:59.040Z,"138 km WSW of Chimbote, Peru",earthquake,6.34,1.886,0.111,24,reviewed,us,us
+2025-01-07T03:37:29.214Z,-1.9216,-77.2282,161.491,4.7,mb,120,65,0.903,0.62,us,us6000pibx,2025-03-17T21:35:05.040Z,"85 km ESE of Palora, Ecuador",earthquake,9.03,5.653,0.055,101,reviewed,us,us
+2025-01-08T07:23:50.828Z,-44.413,-78.1001,10,4.6,mb,46,143,3.349,1.06,us,us6000pij7,2025-03-20T20:54:46.040Z,"Off the coast of Aisen, Chile",earthquake,8.49,1.829,0.114,23,reviewed,us,us
+2025-01-08T20:00:07.488Z,-6.4839,-81.2579,10,4.5,mb,57,139,4.462,0.63,us,us6000piq7,2025-03-20T20:54:50.040Z,"113 km SSW of Sechura, Peru",earthquake,9.36,1.864,0.083,43,reviewed,us,us
+2025-01-08T20:30:19.542Z,-23.1684,-70.7958,23.388,4.6,mwr,78,143,0.409,0.9,us,us6000piqd,2025-03-20T20:54:50.040Z,"36 km WSW of Mejillones, Chile",earthquake,6.04,4.952,0.05,38,reviewed,us,us
+2025-01-09T08:20:21.595Z,-23.4011,-114.9307,10,4.7,mb,41,189,6.225,0.27,us,us6000plgc,2025-03-20T20:55:35.040Z,"Easter Island region",earthquake,15.5,1.957,0.092,36,reviewed,us,us
+2025-01-09T16:31:45.323Z,13.599,-89.7339,95,5.8,mww,169,37,0.304,1.05,us,us6000pixh,2025-03-20T20:54:55.040Z,"10 km E of Acajutla, El Salvador",earthquake,6.07,1.88,0.034,85,reviewed,us,us
+2025-01-09T20:52:31.016Z,-19.0283,-69.5232,103.324,4.7,mwr,40,105,0.69,0.91,us,us6000pj17,2025-03-20T20:54:57.040Z,"33 km NNW of Camiña, Chile",earthquake,4.54,4.323,0.068,21,reviewed,us,us
+2025-01-10T08:14:32.949Z,5.9461,-77.4683,18,5.6,mww,81,91,1.944,0.65,us,us6000pj4s,2025-03-20T20:54:59.040Z,"31 km SSW of Bahía Solano, Colombia",earthquake,7.09,1.851,0.052,36,reviewed,us,us
+2025-01-10T14:31:33.406Z,-35.9604,-102.8916,10,5.2,mww,42,88,10.377,0.94,us,us6000pj66,2025-03-20T20:55:01.040Z,"southeast of Easter Island",earthquake,8.86,1.895,0.103,9,reviewed,us,us
+2025-01-11T03:33:38.566Z,15.8447,-92.3541,199.678,4.9,mb,60,105,0.482,0.91,us,us6000pjd4,2025-03-20T20:55:05.040Z,"8 km W of Pablo L. Sidar, Mexico",earthquake,6.58,4.463,0.041,186,reviewed,us,us
+2025-01-12T08:32:49.944Z,18.5019,-103.3631,39,6.2,mww,84,90,0.901,1.38,us,us6000pjig,2026-06-12T15:24:31.551Z,"18 km SE of Aquila, Mexico",earthquake,6.47,1.934,0.032,96,reviewed,us,us
+2025-01-12T09:18:25.533Z,18.4932,-103.3341,35,4.8,mb,57,183,2.299,0.59,us,us6000pjiy,2025-03-20T20:55:12.040Z,"21 km ESE of Aquila, Mexico",earthquake,10.83,1.936,0.047,140,reviewed,us,us
+2025-01-12T10:46:30.862Z,18.5027,-103.4487,35,4.9,mb,78,176,2.389,0.89,us,us6000pjjf,2025-03-20T20:55:13.040Z,"12 km SSE of Aquila, Mexico",earthquake,10.51,1.939,0.034,276,reviewed,us,us
+2025-01-12T18:06:50.868Z,-31.0486,-70.2643,114.004,4.5,mb,38,48,0.421,0.89,us,us6000pjkt,2025-03-20T20:55:15.040Z,"77 km ESE of Monte Patria, Chile",earthquake,3.78,5.095,0.118,21,reviewed,us,us
+2025-01-13T02:20:54.549Z,-2.2781,-79.7517,90.55,5,mww,177,54,0.528,0.61,us,us6000pjm2,2025-05-14T21:24:28.768Z,"16 km SE of Eloy Alfaro, Ecuador",earthquake,8.36,4.371,0.061,26,reviewed,us,us
+2025-01-13T12:24:06.542Z,7.1442,-35.2157,10,5.4,mww,38,71,12.903,0.89,us,us6000pjp4,2025-03-20T20:55:21.040Z,"central Mid-Atlantic Ridge",earthquake,12.02,1.905,0.11,8,reviewed,us,us
+2025-01-13T22:23:31.029Z,-21.2918,-67.7803,182.978,4.5,mb,29,108,1.45,0.81,us,us6000pjtr,2025-03-20T20:55:24.040Z,"49 km E of Ollagüe, Chile",earthquake,6.44,7.94,0.121,20,reviewed,us,us
+2025-01-14T00:23:29.517Z,-20.2622,-69.2372,91.224,4.6,mb,44,144,0.592,0.53,us,us6000pjue,2025-03-20T20:55:25.040Z,"44 km E of La Tirana, Chile",earthquake,5.35,3.813,0.077,50,reviewed,us,us
+2025-01-14T14:09:23.297Z,-4.5162,-104.9945,10,5.2,mww,156,81,14.577,0.69,us,us6000pjx0,2025-03-20T20:55:27.040Z,"central East Pacific Rise",earthquake,12.45,1.87,0.08,15,reviewed,us,us
+2025-01-14T19:02:04.457Z,7.2664,-35.4561,10,5.6,mww,139,57,13.014,0.6,us,us6000pjym,2025-03-20T20:55:29.040Z,"central Mid-Atlantic Ridge",earthquake,10.31,1.829,0.05,39,reviewed,us,us
+2025-01-17T01:35:54.960Z,7.2238,-35.4655,10,4.8,mb,39,57,12.971,1.22,us,us6000pkjv,2025-03-29T22:12:41.040Z,"central Mid-Atlantic Ridge",earthquake,12.19,1.874,0.07,63,reviewed,us,us
+2025-01-18T01:55:26.473Z,8.2023,-39.6644,10,4.6,mb,40,113,13.252,0.67,us,us6000pkvm,2025-03-29T22:12:42.040Z,"central Mid-Atlantic Ridge",earthquake,11.68,1.896,0.09,37,reviewed,us,us
+2025-01-18T02:19:01.457Z,-16.364,-69.0381,235.03,4.5,mb,46,99,0.875,0.63,us,us6000pkvp,2025-03-29T22:12:42.040Z,"13 km SSE of Yunguyo, Peru",earthquake,9.21,6.155,0.091,36,reviewed,us,us
+2025-01-19T06:28:33.580Z,7.5187,-74.7977,75.464,4.5,mb,44,101,1.506,0.72,us,us6000pl25,2025-03-29T22:12:43.040Z,"8 km ENE of Zaragoza, Colombia",earthquake,6.35,7.873,0.083,42,reviewed,us,us
+2025-01-19T20:30:44.524Z,-23.7219,-111.8328,10,4.5,mb,39,157,4.052,0.5,us,us7000p9vb,2025-03-29T22:12:48.040Z,"Easter Island region",earthquake,12.75,1.919,0.093,34,reviewed,us,us
+2025-01-20T14:39:02.124Z,-23.8399,-111.7499,10,4.9,mb,74,72,3.912,0.69,us,us7000pa2c,2025-03-29T22:12:48.040Z,"Easter Island region",earthquake,13.09,1.815,0.077,53,reviewed,us,us
+2025-01-20T14:46:13.061Z,-23.9012,-111.7931,10,5.2,mb,68,72,3.882,0.84,us,us7000pa2l,2025-03-29T22:12:48.040Z,"Easter Island region",earthquake,12.78,1.814,0.047,151,reviewed,us,us
+2025-01-20T14:49:37.811Z,-23.793,-112.0023,10,5.3,mww,98,65,4.077,0.43,us,us6000pl89,2025-03-29T22:12:44.040Z,"Easter Island region",earthquake,12.49,1.786,0.073,18,reviewed,us,us
+2025-01-21T13:40:17.709Z,23.3555,-108.2944,10,5.3,mww,224,172,3.133,0.7,us,us6000plfb,2025-03-29T22:12:45.040Z,"134 km ESE of La Rivera, Mexico",earthquake,7.69,1.922,0.04,59,reviewed,us,us
+2025-01-21T16:58:16.853Z,-21.356,-68.5821,117.181,4.7,mww,103,45,0.754,0.86,us,us6000plfq,2025-03-29T22:12:46.040Z,"37 km WSW of Ollagüe, Chile",earthquake,5.14,5.386,0.103,9,reviewed,us,us
+2025-01-23T01:56:55.712Z,14.4711,-90.5525,188.477,4.8,mb,161,109,0.08,0.91,us,us6000plr3,2025-04-08T22:00:58.040Z,"2 km WSW of Villa Canales, Guatemala",earthquake,8.68,6.482,0.034,260,reviewed,us,us
+2025-01-24T04:26:55.449Z,-41.4878,-86.0291,10,5,mb,32,146,9.69,0.82,us,us6000plzg,2025-04-08T22:00:59.040Z,"West Chile Rise",earthquake,13.22,1.905,0.06,87,reviewed,us,us
+2025-01-24T16:19:05.056Z,-18.0678,-69.3145,122.665,5.3,mww,114,56,1.022,1.09,us,us6000pm4b,2025-04-08T22:00:59.040Z,"75 km ESE of Palca, Peru",earthquake,6.47,4.96,0.047,44,reviewed,us,us
+2025-01-25T03:39:34.846Z,-27.5731,-72.2501,10,4.6,mb,37,144,1.216,1.14,us,us6000pm8t,2025-04-08T22:00:59.040Z,"183 km NW of Vallenar, Chile",earthquake,5.7,1.886,0.093,35,reviewed,us,us
+2025-01-25T06:58:18.355Z,-13.3227,-112.2079,10,4.5,mb,78,159,14.009,0.42,us,us7000pb1p,2025-04-08T22:01:03.040Z,"central East Pacific Rise",earthquake,15.31,1.924,0.053,106,reviewed,us,us
+2025-01-26T15:32:30.833Z,6.6868,-73.1248,162.148,4.5,mb,43,81,0.79,0.45,us,us6000pmg0,2025-04-08T22:01:00.040Z,"5 km ENE of Villanueva, Colombia",earthquake,8.34,7.348,0.046,136,reviewed,us,us
+2025-01-28T00:29:10.021Z,-41.1647,-90.539,10,5.1,mww,70,58,14.622,0.88,us,us6000pmpi,2025-04-08T22:01:02.040Z,"southeast of Easter Island",earthquake,13.79,1.808,0.065,23,reviewed,us,us
+2025-01-28T00:59:48.054Z,-41.1978,-90.224,10,5.6,mww,97,26,11.778,0.59,us,us6000pmpq,2025-04-08T22:01:02.040Z,"southeast of Easter Island",earthquake,10.5,1.728,0.04,61,reviewed,us,us
+2025-01-28T05:09:28.930Z,-14.3941,-76.2983,12.355,5,mww,84,83,2.45,0.81,us,us6000pmqh,2025-04-08T22:01:02.040Z,"58 km S of Paracas, Peru",earthquake,9.07,3.782,0.08,15,reviewed,us,us
+2025-01-28T06:49:17.727Z,-41.616,-88.5616,10,4.7,mb,24,180,13.6,0.57,us,us6000pmqy,2025-04-08T22:01:02.040Z,"West Chile Rise",earthquake,8.78,1.955,0.12,22,reviewed,us,us
+2025-01-28T07:57:41.923Z,15.5624,-93.2501,94.772,4.6,mb,61,131,1.076,1.02,us,us6000pmr8,2025-04-08T22:01:02.040Z,"8 km NNW of El Palmarcito, Mexico",earthquake,4.92,7.271,0.03,327,reviewed,us,us
+2025-01-28T13:37:03.810Z,13.1524,-81.6967,10,4.9,mww,231,39,3.593,0.54,us,us6000pmsg,2025-04-08T22:01:02.040Z,"42 km WSW of Mountain, Colombia",earthquake,6.43,1.82,0.055,32,reviewed,us,us
+2025-01-28T16:51:17.502Z,-31.6816,-69.0539,110.024,4.8,mww,115,41,0.343,0.63,us,us7000p9n5,2025-04-08T22:01:02.040Z,"33 km WSW of Villa Basilio Nievas, Argentina",earthquake,5.22,2.989,0.127,6,reviewed,us,us
+2025-01-28T19:39:55.659Z,-41.26,-90.293,10,4.5,mb,25,158,13.806,1.11,us,us7000pbm4,2025-04-08T22:01:04.040Z,"southeast of Easter Island",earthquake,15.09,1.882,0.145,14,reviewed,us,us
+2025-01-29T01:32:59.462Z,-53.41,-41.5824,10,5.2,mww,100,41,3.142,0.82,us,us7000p9qx,2025-04-15T20:55:23.040Z,"South Atlantic Ocean",earthquake,9.02,1.85,0.139,5,reviewed,us,us
+2025-01-29T04:11:21.195Z,-11.3232,-74.8156,92.443,4.8,mb,108,71,2.092,0.82,us,us7000p9rj,2025-04-15T20:55:24.040Z,"11 km NW of Mariposa, Peru",earthquake,8.8,6.683,0.039,201,reviewed,us,us
+2025-01-30T03:26:36.879Z,29.058,-97.846,6.8365,4.6,ml,21,79,0.1,0.1,tx,tx2025cbgl,2026-09-17T18:55:03.334Z,"18 km ENE of Falls City, Texas",earthquake,0.58443186122329,0.7409669558704,0.1,26,reviewed,tx,tx
+2025-01-30T05:03:43.838Z,6.6984,-73.0999,160.532,4.6,mb,150,45,0.801,0.68,us,us7000p9zc,2025-04-15T20:55:24.040Z,"3 km S of Jordán, Colombia",earthquake,8.05,5.049,0.038,210,reviewed,us,us
+2025-01-30T22:17:13.762Z,-16.7049,-69.8548,168.741,4.5,mb,57,122,1.705,1.35,us,us7000pa6e,2025-04-15T20:55:25.040Z,"15 km WNW of Mazo Cruz, Peru",earthquake,6.9,6.336,0.075,52,reviewed,us,us
+2025-01-30T23:24:40.274Z,9.8536,-104.3665,10,4.6,mb,40,211,9.51,0.92,us,us7000pa8c,2025-04-15T20:55:25.040Z,"northern East Pacific Rise",earthquake,10.76,1.969,0.089,40,reviewed,us,us
+2025-01-31T23:02:28.845Z,-0.8609,-78.0956,8,5.5,mww,96,64,0.3,0.68,us,us7000pahy,2025-04-15T20:55:26.040Z,"32 km W of Archidona, Ecuador",earthquake,4.95,1.863,0.043,51,reviewed,us,us
+2025-02-01T02:40:01.944Z,14.4104,-92.7523,35,4.5,mb,41,181,0.863,1.18,us,us7000pak3,2025-04-15T20:55:26.040Z,"49 km SW of Puerto Madero, Mexico",earthquake,5.96,1.977,0.065,69,reviewed,us,us
+2025-02-01T11:05:50.660Z,-0.8167,-78.1383,10,4.7,mwr,67,58,0.252,0.93,us,us7000palx,2025-04-15T20:55:26.040Z,"38 km WNW of Archidona, Ecuador",earthquake,4.7,1.888,0.073,18,reviewed,us,us
+2025-02-01T11:27:31.041Z,-0.8286,-78.1318,10,4.5,mb,40,90,0.259,1.09,us,us7000pam3,2025-04-15T20:55:26.040Z,"37 km WNW of Archidona, Ecuador",earthquake,2.02,1.893,0.106,26,reviewed,us,us
+2025-02-01T16:28:55.992Z,-31.4645,-68.7614,112.143,4.8,mb,95,44,0.104,0.72,us,us7000panb,2025-04-15T20:55:27.040Z,"9 km NNW of Villa Basilio Nievas, Argentina",earthquake,7.37,6.73,0.05,129,reviewed,us,us
+2025-02-01T17:48:27.016Z,17.0153,-85.4461,10,4.9,mww,89,44,3.428,0.56,us,us7000pann,2025-04-15T20:55:27.040Z,"75 km NE of Savannah Bight, Honduras",earthquake,8.36,1.864,0.066,22,reviewed,us,us
+2025-02-01T20:27:23.465Z,-18.1185,-69.8135,131.531,4.6,mb,50,75,0.561,0.89,us,us7000papd,2025-04-15T20:55:27.040Z,"41 km SSE of Palca, Peru",earthquake,6.8,6.275,0.071,59,reviewed,us,us
+2025-02-02T10:25:28.358Z,-44.4772,-79.4775,10,4.6,mb,32,187,4.298,0.54,us,us7000pasr,2025-04-15T20:55:28.040Z,"Off the coast of Aisen, Chile",earthquake,12.11,1.956,0.125,19,reviewed,us,us
+2025-02-02T13:54:17.046Z,-30.6865,-71.3921,49.159,4.7,mwr,62,52,0.21,0.8,us,us7000patn,2025-04-15T20:55:28.040Z,"20 km WSW of Ovalle, Chile",earthquake,4.87,5.282,0.053,34,reviewed,us,us
+2025-02-04T01:29:10.139Z,-37.9053,-92.3815,10,4.5,mb,32,157,16.399,0.9,us,us7000pd4v,2025-04-15T20:55:34.040Z,"West Chile Rise",earthquake,15.26,1.925,0.108,25,reviewed,us,us
+2025-02-04T01:40:33.905Z,-38.8932,-92.3973,10,5.7,mww,199,22,12.135,0.59,us,us7000pb59,2025-04-15T20:55:31.040Z,"West Chile Rise",earthquake,10.12,1.748,0.038,66,reviewed,us,us
+2025-02-04T05:14:13.151Z,-25.007,-70.9444,24.767,4.5,mb,29,141,1.237,0.73,us,us7000pb63,2025-04-15T20:55:31.040Z,"64 km NW of Taltal, Chile",earthquake,5.76,5.7,0.171,10,reviewed,us,us
+2025-02-04T07:45:13.544Z,-3.644,-79.9818,70.943,4.6,mb,61,117,1.376,1.26,us,us7000pb6s,2025-04-15T20:55:31.040Z,"21 km S of Santa Rosa, Ecuador",earthquake,8.47,5.604,0.052,112,reviewed,us,us
+2025-02-04T17:37:58.366Z,30.9609,-41.4001,10,5,mb,115,108,24.235,0.37,us,us7000pba9,2025-04-15T20:55:32.040Z,"northern Mid-Atlantic Ridge",earthquake,11.04,1.84,0.051,125,reviewed,us,us
+2025-02-04T18:21:57.027Z,30.9335,-41.2503,10,5.1,mww,92,67,20.006,0.45,us,us7000pbag,2025-04-15T20:55:32.040Z,"northern Mid-Atlantic Ridge",earthquake,9.14,1.795,0.073,18,reviewed,us,us
+2025-02-05T07:01:18.108Z,13.9242,-91.5982,58.159,5.6,mww,110,62,0.633,0.89,us,us7000pbfb,2025-04-26T14:47:02.040Z,"44 km SW of Nueva Concepción, Guatemala",earthquake,5.24,4.131,0.037,71,reviewed,us,us
+2025-02-05T08:21:34.425Z,-1.873,-78.1268,147.729,4.9,mb,83,68,0.391,0.67,us,us7000pbgl,2025-04-26T14:47:02.040Z,"26 km SW of Palora, Ecuador",earthquake,6.89,5.864,0.029,377,reviewed,us,us
+2025-02-05T09:08:13.269Z,-20.2899,-69.1757,98.423,4.8,mb,117,85,0.15,0.56,us,us7000pbgu,2025-04-26T14:47:02.040Z,"50 km E of La Tirana, Chile",earthquake,5.23,5.091,0.053,109,reviewed,us,us
+2025-02-05T10:49:21.760Z,-17.538,-64.1322,10,4.5,mb,36,119,1.031,0.84,us,us7000pdff,2025-04-26T14:47:08.040Z,"35 km WSW of Villa Yapacaní, Bolivia",earthquake,4.07,1.931,0.102,28,reviewed,us,us
+2025-02-05T10:50:04.183Z,-24.2851,-67.5153,212.715,4.6,mb,16,102,1.46,0.47,us,us7000pbim,2025-04-26T14:47:02.040Z,"121 km W of San Antonio de los Cobres, Argentina",earthquake,5.06,12.577,0.172,10,reviewed,us,us
+2025-02-05T22:53:38.143Z,-39.0227,-92.509,10,4.5,mb,38,159,16.111,0.39,us,us7000pbp5,2025-04-26T14:47:02.040Z,"southeast of Easter Island",earthquake,13.75,1.494,0.088,38,reviewed,us,us
+2025-02-06T10:54:48.895Z,-38.7308,-92.8792,10,4.6,mb,22,169,15.971,0.82,us,us7000pbsx,2025-04-26T14:47:03.040Z,"West Chile Rise",earthquake,16.29,1.963,0.119,21,reviewed,us,us
+2025-02-06T21:03:22.973Z,6.7282,-73.0557,156.313,4.5,mb,43,61,0.831,0.51,us,us7000pbxz,2025-04-26T14:47:03.040Z,"4 km E of Jordán, Colombia",earthquake,7.74,7.553,0.077,51,reviewed,us,us
+2025-02-07T07:24:41.861Z,-15.5911,-70.0892,210.048,4.9,mb,90,134,2.008,1.13,us,us7000pc27,2025-04-26T14:47:04.040Z,"2 km SSE of Caracoto, Peru",earthquake,10.21,8.232,0.033,302,reviewed,us,us
+2025-02-07T13:17:32.904Z,1.2858,-83.6611,10,4.6,mb,34,88,4.813,0.76,us,us7000pc38,2025-04-26T14:47:04.040Z,"off the coast of Ecuador",earthquake,9.48,1.934,0.079,48,reviewed,us,us
+2025-02-07T16:14:58.887Z,-0.2025,-95.7538,10,4.5,mb,33,152,4.79,0.58,us,us7000pdqz,2025-04-26T14:47:09.040Z,"Galapagos Islands, Ecuador region",earthquake,11.87,1.934,0.089,37,reviewed,us,us
+2025-02-08T23:23:14.697Z,17.6506,-82.395,14.326,7.6,mww,235,18,4.662,0.62,us,us7000pcdl,2026-11-25T10:42:43.025Z,"210 km SSW of George Town, Cayman Islands",earthquake,6.99,3.216,0.028,119,reviewed,us,us
+2025-02-08T23:51:06.304Z,17.5799,-83.1814,10,4.8,mb,79,38,5.27,0.92,us,us7000pcdu,2025-04-26T14:47:05.040Z,"229 km NNE of Barra Patuca, Honduras",earthquake,7.31,1.919,0.068,67,reviewed,us,us
+2025-02-09T02:17:06.751Z,-16.2998,-73.9945,35,4.6,mb,44,146,4.051,0.75,us,us7000pcec,2025-04-26T14:47:05.040Z,"41 km WSW of Atico, Peru",earthquake,8.85,1.918,0.074,55,reviewed,us,us
+2025-02-09T08:21:29.176Z,17.6485,-82.7748,10,4.6,mb,47,66,5.021,0.49,us,us7000pcgc,2025-04-26T14:47:05.040Z,"233 km SW of George Town, Cayman Islands",earthquake,8.67,1.916,0.037,216,reviewed,us,us
+2025-02-09T09:14:08.197Z,17.5509,-82.9082,10,4.8,mb,163,52,5.161,0.52,us,us7000pcgn,2025-04-26T14:47:05.040Z,"243 km NE of Barra Patuca, Honduras",earthquake,8.33,1.898,0.041,184,reviewed,us,us
+2025-02-10T08:11:20.239Z,13.8792,-90.6251,99.064,4.5,mb,176,149,0.66,0.71,us,us7000pclr,2025-04-26T14:47:06.040Z,"10 km SE of Iztapa, Guatemala",earthquake,4.52,5.408,0.028,371,reviewed,us,us
+2025-02-10T09:30:43.181Z,-27.0087,-72.3317,10,4.5,mb,31,144,1.318,0.86,us,us7000pclz,2025-04-26T14:47:06.040Z,"202 km WNW of Copiapó, Chile",earthquake,6.25,1.898,0.132,22,reviewed,us,us
+2025-02-10T22:47:05.979Z,-23.085,-66.7622,204.667,4.7,mb,45,44,1.312,0.69,us,us7000pcs9,2025-04-26T14:47:07.040Z,"111 km W of El Aguilar, Argentina",earthquake,9.86,6.708,0.053,108,reviewed,us,us
+2025-02-11T02:00:26.735Z,-18.2696,-69.7635,114.016,4.6,mww,102,69,0.558,0.93,us,us7000pcsw,2025-04-26T14:47:07.040Z,"57 km SE of Calana, Peru",earthquake,6.84,5.002,0.08,15,reviewed,us,us
+2025-02-11T02:24:06.725Z,-37.2309,-75.0333,13.661,5.2,mww,136,61,2.93,0.71,us,us7000pcsz,2025-04-26T14:47:07.040Z,"129 km WNW of Lebu, Chile",earthquake,7,3.334,0.042,54,reviewed,us,us
+2025-02-12T11:56:53.815Z,-38.6427,-91.6156,10,4.9,mww,41,112,14.954,0.62,us,us7000pd3t,2025-05-02T16:26:16.040Z,"West Chile Rise",earthquake,13.24,1.905,0.083,14,reviewed,us,us
+2025-02-12T17:26:49.653Z,4.2294,-78.6675,10,4.8,mww,114,70,2.923,0.67,us,us7000pd4n,2025-05-02T16:26:16.040Z,"144 km W of Santa Genoveva de Docordó, Colombia",earthquake,6.74,1.866,0.054,33,reviewed,us,us
+2025-02-12T22:10:36.272Z,17.5007,-83.3888,10,4.8,mww,157,36,5.07,0.77,us,us7000pd93,2025-05-02T16:26:16.040Z,"211 km NNE of Barra Patuca, Honduras",earthquake,6.9,1.865,0.054,33,reviewed,us,us
+2025-02-13T07:11:30.403Z,-29.005,-71.3564,35.338,4.7,mwr,100,136,0.575,0.65,us,us7000pdc7,2025-05-02T16:26:16.040Z,"75 km SW of Vallenar, Chile",earthquake,4.61,5.542,0.047,43,reviewed,us,us
+2025-02-13T10:46:59.260Z,-24.948,-70.9566,20.645,4.9,mb,58,144,1.238,0.73,us,us7000pdcv,2025-05-02T16:26:16.040Z,"69 km NW of Taltal, Chile",earthquake,6.4,2.877,0.07,64,reviewed,us,us
+2025-02-13T15:04:07.533Z,-15.5481,-74.1432,56.295,4.6,mb,38,143,4.405,1,us,us7000pddt,2025-05-02T16:26:16.040Z,"13 km NNW of Tocota, Peru",earthquake,9.16,7.897,0.07,69,reviewed,us,us
+2025-02-13T21:17:32.765Z,26.0549,-44.7987,10,4.7,mb,23,70,18.972,1.13,us,us7000pf1q,2025-05-02T16:26:22.040Z,"northern Mid-Atlantic Ridge",earthquake,11.58,1.884,0.152,15,reviewed,us,us
+2025-02-14T00:18:12.514Z,6.661,-84.4607,10,4.5,mb,32,93,2.851,0.78,us,us7000pdiz,2025-05-02T16:26:17.040Z,"232 km SW of Burica, Panama",earthquake,7.06,1.958,0.222,6,reviewed,us,us
+2025-02-14T06:39:49.652Z,1.0621,-85.2505,10,5.2,mww,72,75,5.914,0.92,us,us7000pdkh,2025-05-02T16:26:17.040Z,"off the coast of Ecuador",earthquake,8.14,1.888,0.065,23,reviewed,us,us
+2025-02-14T07:26:23.748Z,17.4805,-83.29,10,4.7,mb,45,44,5.127,0.77,us,us7000pdkn,2025-05-02T16:26:17.040Z,"214 km NNE of Barra Patuca, Honduras",earthquake,7.52,1.868,0.052,114,reviewed,us,us
+2025-02-14T14:21:16.016Z,0.92,-85.4487,10,4.9,mb,72,92,5.687,1,us,us7000pdp3,2025-05-02T16:26:17.040Z,"off the coast of Ecuador",earthquake,8.19,1.899,0.063,78,reviewed,us,us
+2025-02-14T15:26:55.693Z,16.1458,-98.8656,10,4.7,mb,70,188,0.64,0.88,us,us7000pdpc,2025-05-02T16:26:18.040Z,"42 km SSW of Barra de Tecoanapa, Mexico",earthquake,5.22,1.894,0.032,324,reviewed,us,us
+2025-02-15T03:50:55.308Z,-25.5703,-116.2918,10,4.7,mb,10,108,39.861,0.82,us,us7000pf9p,2025-05-02T16:26:23.040Z,"southern East Pacific Rise",earthquake,13.54,1.915,0.225,6,reviewed,us,us
+2025-02-15T05:23:21.429Z,31.661,-104.18,6.0999,5,ml,18,61,0.1,0.1,tx,tx2025deqh,2026-07-17T16:49:02.675Z,"53 km NW of Toyah, Texas",earthquake,0.63410533157452,1.0110250127169,0.1,10,reviewed,tx,tx
+2025-02-16T00:13:39.252Z,13.038,-91.1419,10,4.7,mww,120,192,1.566,0.82,us,us7000pe1b,2025-05-02T16:26:19.040Z,"104 km SSW of Puerto San José, Guatemala",earthquake,6.49,1.913,0.063,24,reviewed,us,us
+2025-02-16T07:08:44.554Z,-38.4993,-73.7663,20.394,5,mww,61,141,1.404,0.85,us,us7000pe2h,2025-05-02T16:26:19.040Z,"57 km WNW of Carahue, Chile",earthquake,7.03,4.807,0.071,19,reviewed,us,us
+2025-02-16T08:11:34.928Z,12.5694,-88.9968,36.717,4.5,mb,36,162,1.109,1.28,us,us7000pe2z,2025-05-02T16:26:19.040Z,"92 km SSW of Puerto El Triunfo, El Salvador",earthquake,6.56,9.044,0.062,78,reviewed,us,us
+2025-02-16T20:47:26.890Z,13.8119,-92.3969,10,4.9,mww,81,142,1.103,1.06,us,us7000pe58,2025-05-02T16:26:20.040Z,"74 km SW of Champerico, Guatemala",earthquake,5.63,1.907,0.068,21,reviewed,us,us
+2025-02-16T21:00:57.040Z,-19.4293,-69.6235,117.932,4.6,mb,39,112,0.47,0.76,us,us7000pe5e,2025-05-02T16:26:20.040Z,"24 km WSW of Camiña, Chile",earthquake,4.78,5.067,0.1,30,reviewed,us,us
+2025-02-17T04:30:56.551Z,-15.9621,-75.1169,10,5.5,mww,157,86,4.291,0.81,us,us7000pe6v,2025-05-02T16:26:20.040Z,"66 km S of San Juan, Peru",earthquake,8.02,1.635,0.053,34,reviewed,us,us
+2025-02-17T06:02:58.700Z,16.354,-94.6789,74.412,4.7,mb,75,129,2.442,0.68,us,us7000pe75,2025-05-02T16:26:20.040Z,"2 km SSW of Huamúchil, Mexico",earthquake,7.77,7.838,0.049,125,reviewed,us,us
+2025-02-17T15:48:20.623Z,6.7251,-73.1606,161.194,4.6,mb,79,82,0.831,0.66,us,us7000pe90,2025-05-02T16:26:20.040Z,"6 km NNE of Villanueva, Colombia",earthquake,12.71,9.985,0.038,206,reviewed,us,us
+2025-02-17T16:34:09.098Z,-15.6692,-69.3928,262.315,4.7,mb,112,103,1.361,0.79,us,us7000pe99,2025-05-02T16:26:20.040Z,"21 km SSE of Putina, Peru",earthquake,10.74,5.757,0.045,151,reviewed,us,us
+2025-02-17T23:10:12.418Z,-4.4231,-105.939,10,4.6,mb,14,121,15.463,0.55,us,us6000pveu,2025-05-02T16:26:14.040Z,"central East Pacific Rise",earthquake,16.51,1.943,0.181,9,reviewed,us,us
+2025-02-18T12:16:28.873Z,31.711,-104.502,3.8953,4.7,ml,6,110,0,0.1,tx,tx2025dkql,2025-05-06T12:26:43.036Z,"52 km SSW of Whites City, New Mexico",earthquake,0.5980317782579,1.1220820869052,0.1,18,reviewed,tx,tx
+2025-02-18T17:00:49.043Z,-11.3467,-74.8175,103.39,5,mb,91,71,2.083,0.69,us,us7000pein,2025-05-02T16:26:21.040Z,"9 km NW of Mariposa, Peru",earthquake,7.68,5.426,0.037,233,reviewed,us,us
+2025-02-18T17:18:48.127Z,-26.2533,-70.9825,31,5.6,mww,101,75,0.36,0.77,us,us7000peiq,2025-05-02T16:26:21.040Z,"94 km W of Diego de Almagro, Chile",earthquake,6.18,1.778,0.057,30,reviewed,us,us
+2025-02-20T06:22:04.592Z,-19.7324,-69.2635,108.7,4.8,mww,87,86,0.091,1.27,us,us7000pewh,2025-05-06T21:39:16.040Z,"49 km SSE of Camiña, Chile",earthquake,7.84,5.544,0.066,22,reviewed,us,us
+2025-02-20T11:30:51.390Z,-42.9086,-82.9086,10,5.4,mww,34,153,7.134,0.96,us,us7000pexi,2025-05-06T21:39:17.040Z,"West Chile Rise",earthquake,11.5,1.924,0.052,36,reviewed,us,us
+2025-02-20T13:12:56.143Z,28.9767,-43.2315,10,4.6,mb,57,96,17.171,0.87,us,us6000pw2j,2025-05-06T21:39:14.040Z,"northern Mid-Atlantic Ridge",earthquake,12.25,1.821,0.068,74,reviewed,us,us
+2025-02-21T10:30:26.203Z,-1.4441,-103.2144,10,4.6,mb,66,161,20.26,0.59,us,us7000pf7e,2025-05-06T21:39:17.040Z,"central East Pacific Rise",earthquake,14.33,1.935,0.05,121,reviewed,us,us
+2025-02-21T23:32:19.318Z,15.5019,-94.4005,70.173,4.6,mww,68,163,1.822,1.14,us,us7000pfcg,2025-05-06T21:39:18.040Z,"77 km SSW of La Gloria, Mexico",earthquake,7.16,7.933,0.139,5,reviewed,us,us
+2025-02-22T21:34:41.891Z,-29.7058,-111.7537,10,4.7,mb,31,174,3.256,0.88,us,us6000pwmj,2025-05-06T21:39:14.040Z,"Easter Island region",earthquake,14,1.954,0.104,28,reviewed,us,us
+2025-02-22T22:20:25.318Z,-45.5785,-76.6977,10,5.4,mww,54,115,2.286,0.87,us,us7000pfih,2025-05-06T21:39:19.040Z,"Off the coast of Aisen, Chile",earthquake,8.71,1.843,0.054,33,reviewed,us,us
+2025-02-23T07:25:17.202Z,-1.1862,-77.5594,10,4.8,mwr,56,53,0.556,0.66,us,us7000pfks,2025-05-06T21:39:19.040Z,"35 km SE of Tena, Ecuador",earthquake,3.75,1.874,0.065,23,reviewed,us,us
+2025-02-23T12:18:03.487Z,10.4623,-86.2218,9.6,4.8,mb,95,155,0.899,0.76,us,us7000pflk,2025-05-06T21:39:19.040Z,"45 km WNW of Tamarindo, Costa Rica",earthquake,7.03,5.842,0.05,125,reviewed,us,us
+2025-02-24T00:30:05.710Z,17.9638,-83.1728,10,4.9,mww,70,79,4.807,0.75,us,us7000pfpx,2025-05-06T21:39:19.040Z,"239 km SW of George Town, Cayman Islands",earthquake,8.14,1.887,0.061,26,reviewed,us,us
+2025-02-24T01:14:49.703Z,-29.3467,-111.6652,10,5.2,mww,135,48,2.935,0.52,us,us7000pfqd,2025-05-06T21:39:19.040Z,"Easter Island region",earthquake,11.4,1.787,0.093,11,reviewed,us,us
+2025-02-24T12:26:00.881Z,-45.7286,-77.296,10,5.1,mww,110,142,2.726,0.86,us,us7000pfsi,2025-05-06T21:39:20.040Z,"Off the coast of Aisen, Chile",earthquake,8.41,1.827,0.063,24,reviewed,us,us
+2025-02-24T12:30:42.398Z,-45.6926,-77.5378,10,4.6,mb,40,141,2.886,0.76,us,us7000pfsl,2025-05-06T21:39:20.040Z,"Off the coast of Aisen, Chile",earthquake,8.62,1.907,0.101,29,reviewed,us,us
+2025-02-24T20:08:37.428Z,17.5702,-82.7176,10,5.4,mww,85,34,4.978,0.93,us,us6000pv78,2025-05-06T21:39:12.040Z,"237 km SW of George Town, Cayman Islands",earthquake,7,1.842,0.041,57,reviewed,us,us
+2025-02-25T05:41:00.002Z,-12.0643,-71.5358,10,4.6,mb,84,90,4.458,0.95,us,us6000pvah,2025-05-06T21:39:13.040Z,"87 km NNW of Salvación, Peru",earthquake,7.7,1.879,0.053,108,reviewed,us,us
+2025-02-25T05:48:55.100Z,19.4565,-68.0846,46,5.85,ml,21,230,0.9882,0.71,pr,pr2025056002,2026-02-25T05:58:57.294Z,"102 km NNE of Punta Cana, Dominican Republic",earthquake,4.89,23.19,0.02,11,reviewed,pr,pr
+2025-02-25T10:25:00.719Z,-11.1402,-74.5607,10,4.6,mb,53,72,2.389,0.61,us,us6000pvbp,2025-05-06T21:39:13.040Z,"15 km NE of Satipo, Peru",earthquake,8.63,1.843,0.084,42,reviewed,us,us
+2025-02-25T20:41:15.255Z,-33.3259,-72.9705,10,4.6,mb,55,147,1.15,0.73,us,us6000pvfs,2025-05-06T21:39:13.040Z,"129 km WSW of Valparaíso, Chile",earthquake,5.82,1.905,0.102,29,reviewed,us,us
+2025-02-25T21:10:34.266Z,-27.5244,-69.6524,112.172,4.5,mb,15,75,1.144,0.62,us,us6000pvfy,2025-05-06T21:39:13.040Z,"69 km ESE of Copiapó, Chile",earthquake,7.28,3.596,0.204,7,reviewed,us,us
+2025-02-26T22:46:23.037Z,-36.2279,-99.8654,10,5.1,mww,77,82,21.803,0.79,us,us6000pvq6,2025-05-08T19:24:41.040Z,"southeast of Easter Island",earthquake,13.59,1.896,0.089,12,reviewed,us,us
+2025-02-27T01:30:29.817Z,-14.5518,-77.241,10,4.6,mb,53,153,2.578,0.94,us,us6000pvqt,2025-05-08T19:24:41.040Z,"129 km SW of Paracas, Peru",earthquake,9.37,1.912,0.084,42,reviewed,us,us
+2025-02-27T10:23:24.441Z,12.5155,-89.7936,10.881,4.5,mb,36,145,1.378,1.31,us,us6000pvsq,2025-05-08T19:24:42.040Z,"119 km SSW of La Libertad, El Salvador",earthquake,6.56,6.206,0.062,77,reviewed,us,us
+2025-02-28T13:19:11.423Z,8.7999,-40.4444,10,4.6,mb,44,71,12.651,0.39,us,us6000pxgg,2025-05-08T19:24:48.040Z,"central Mid-Atlantic Ridge",earthquake,11.89,1.885,0.09,37,reviewed,us,us
+2025-02-28T16:22:28.837Z,8.0759,-38.4266,10,4.6,mb,34,43,14.038,0.73,us,us6000pxgn,2025-05-08T19:24:48.040Z,"central Mid-Atlantic Ridge",earthquake,11.75,1.887,0.105,31,reviewed,us,us
+2025-02-28T16:25:11.126Z,-42.6731,-83.3087,10,4.9,mb,32,71,7.495,0.56,us,us6000pxgp,2025-05-08T19:24:48.040Z,"West Chile Rise",earthquake,11.65,1.819,0.071,69,reviewed,us,us
+2025-02-28T19:33:24.297Z,32.37,-101.926,6.8115,4.8,ml,43,41,0,0,tx,tx2025edml,2026-07-17T17:19:47.974Z,"26 km SW of Ackerly, Texas",earthquake,0.48900832804111,1.4946286777463,0.2,45,reviewed,tx,tx
+2025-02-28T19:39:28.430Z,18.2972,-99.3687,65.162,5,mww,215,52,1.039,0.47,us,us6000pw5b,2026-01-02T17:41:45.977Z,"3 km NE of Pololcingo, Mexico",earthquake,5.15,5.29,0.069,20,reviewed,us,us
+2025-02-28T20:18:57.609Z,-35.0357,-111.3815,10,4.5,mb,68,158,8.077,0.38,us,us6000pxgt,2025-05-08T19:24:48.040Z,"southern East Pacific Rise",earthquake,13.56,1.919,0.07,65,reviewed,us,us
+2025-03-01T09:38:49.850Z,2.871,-79.4812,10,5,mww,71,138,2.729,0.91,us,us6000pw9c,2025-05-21T02:06:42.645Z,"121 km WNW of Mosquera, Colombia",earthquake,7.91,1.879,0.073,18,reviewed,us,us
+2025-03-02T03:45:44.281Z,16.0337,-94.9161,60.053,4.8,mww,89,127,2.682,1.06,us,us6000pwe1,2025-05-08T19:24:44.040Z,"20 km SSE of San Mateo del Mar, Mexico",earthquake,5.05,5.894,0.083,14,reviewed,us,us
+2025-03-02T12:40:21.670Z,19.4435,-67.869,7,4.52,md,25,225,1.0615,0.36,pr,pr2025061002,2025-05-08T19:24:44.040Z,"110 km NNE of Punta Cana, Dominican Republic",earthquake,2.18,1.75,0.11,21,reviewed,pr,pr
+2025-03-02T22:23:18.415Z,-20.701,-69.5885,89.351,4.6,mb,46,52,0.353,0.63,us,us6000pwi1,2025-05-08T19:24:45.040Z,"41 km S of La Tirana, Chile",earthquake,3.89,5.085,0.067,67,reviewed,us,us
+2025-03-03T04:40:34.305Z,-22.7866,-66.951,200.505,4.6,mb,32,71,1.144,1.21,us,us6000pwjp,2025-05-08T19:24:45.040Z,"129 km W of Abra Pampa, Argentina",earthquake,9.12,8.017,0.111,24,reviewed,us,us
+2025-03-03T09:30:08.269Z,-16.7402,-69.6685,163.009,4.6,mb,63,118,1.542,0.73,us,us6000pwks,2025-05-08T19:24:45.040Z,"5 km E of Mazo Cruz, Peru",earthquake,5.76,7.66,0.072,58,reviewed,us,us
+2025-03-03T11:01:51.803Z,11.0844,-86.9761,10,4.9,mb,157,128,1.276,1.33,us,us6000pwl7,2025-05-08T19:24:45.040Z,"92 km SSW of Masachapa, Nicaragua",earthquake,6.95,1.895,0.026,458,reviewed,us,us
+2025-03-03T15:18:05.331Z,11.0977,-86.9358,10,4.6,mb,62,120,1.243,0.66,us,us6000pwmg,2025-05-08T19:24:45.040Z,"89 km SSW of Masachapa, Nicaragua",earthquake,8.85,1.913,0.056,95,reviewed,us,us
+2025-03-03T15:18:32.869Z,-12.4827,-77.2118,47.341,4.6,mb,39,148,0.611,0.51,us,us6000pwn2,2025-09-16T23:55:39.734Z,"44 km SSW of Santiago de Surco, Peru",earthquake,9.53,4.95,0.094,34,reviewed,us,us
+2025-03-03T17:39:07.829Z,-22.5048,-114.4281,10,4.5,mb,49,103,6.484,0.43,us,us6000pyf6,2025-05-08T19:24:49.040Z,"Easter Island region",earthquake,13.44,1.912,0.084,41,reviewed,us,us
+2025-03-03T22:44:38.283Z,15.9224,-60.9354,37.66,4.5,mwr,82,56,0.335,0.77,us,us6000pwq0,2025-05-08T19:24:46.040Z,"40 km E of Grand-Bourg, Guadeloupe",earthquake,3.61,4.544,0.056,31,reviewed,us,us
+2025-03-05T07:36:37.411Z,-7.9498,-74.4115,153.628,4.5,mb,54,107,1.705,0.66,us,us6000pwzz,2025-05-16T17:30:01.040Z,"50 km NNE of Pucallpa, Peru",earthquake,8.63,4.712,0.05,120,reviewed,us,us
+2025-03-05T09:43:12.169Z,15.6001,-95.0945,28.681,5.5,mww,112,114,0.991,0.64,us,us6000px0a,2025-05-16T17:30:01.040Z,"60 km SSE of Santa Gertrudis Miramar, Mexico",earthquake,5.34,4.687,0.042,55,reviewed,us,us
+2025-03-05T10:01:59.466Z,-31.5462,-71.4709,49.791,4.8,mwr,78,137,0.528,0.61,us,us6000px0b,2025-05-16T17:30:01.040Z,"30 km WNW of Illapel, Chile",earthquake,3.95,5.205,0.053,34,reviewed,us,us
+2025-03-05T11:29:00.613Z,10.8002,-62.7577,10,4.5,mb,36,79,1.71,0.59,us,us6000pymk,2025-05-16T17:30:05.040Z,"26 km NNE of Yaguaraparo, Venezuela",earthquake,7.86,1.953,0.124,19,reviewed,us,us
+2025-03-05T15:51:02.696Z,17.3961,-83.2997,10,4.6,mb,93,60,5.065,0.99,us,us6000pymn,2025-05-16T17:30:05.040Z,"205 km NNE of Barra Patuca, Honduras",earthquake,5.18,1.776,0.061,80,reviewed,us,us
+2025-03-05T20:13:08.429Z,2.3317,-98.7959,10,5.3,mww,106,73,8.299,0.57,us,us6000px3f,2025-05-16T17:30:01.040Z,"west of the Galapagos Islands",earthquake,11.38,1.837,0.075,17,reviewed,us,us
+2025-03-06T02:59:58.374Z,-5.7903,-109.3245,10,4.7,mb,86,147,27.55,0.77,us,us6000px57,2025-05-16T17:30:01.040Z,"central East Pacific Rise",earthquake,14.86,1.891,0.051,118,reviewed,us,us
+2025-03-06T16:21:39.333Z,-23.3399,-69.0636,96,6,mww,137,26,0.786,0.81,us,us6000px89,2025-05-16T17:30:02.040Z,"98 km S of Calama, Chile",earthquake,6.32,1.836,0.037,72,reviewed,us,us
+2025-03-06T19:56:08.244Z,11.5055,-87.3594,28.947,4.6,mb,41,182,1.229,0.64,us,us6000pxb4,2025-05-16T17:30:02.040Z,"97 km WSW of Masachapa, Nicaragua",earthquake,4.98,4.375,0.059,85,reviewed,us,us
+2025-03-07T04:27:52.636Z,-23.8444,-66.658,187.052,4.9,mww,90,36,1.656,1.24,us,us6000pxcz,2025-05-16T17:30:02.040Z,"53 km NW of San Antonio de los Cobres, Argentina",earthquake,6.45,6.238,0.068,21,reviewed,us,us
+2025-03-07T12:17:52.410Z,-14.5617,-72.0456,114.325,5.4,mww,133,54,4.125,1.16,us,us6000pxeb,2025-05-16T17:30:02.040Z,"12 km NNW of Cayarani, Peru",earthquake,7.83,4.221,0.049,40,reviewed,us,us
+2025-03-08T00:13:31.223Z,-17.6306,-69.6521,152.365,4.7,mb,50,91,0.986,0.72,us,us6000pxk5,2025-05-16T17:30:02.040Z,"36 km ENE of Palca, Peru",earthquake,7.57,6.362,0.058,90,reviewed,us,us
+2025-03-08T05:37:41.913Z,-1.3443,-77.5464,191.941,5.3,mww,176,72,0.501,0.77,us,us6000pxlb,2025-05-16T17:30:02.040Z,"48 km SE of Tena, Ecuador",earthquake,9.23,5.694,0.06,27,reviewed,us,us
+2025-03-09T03:34:20.368Z,-36.4065,-99.1961,10,4.9,mb,37,153,21.379,0.74,us,us6000pxr6,2025-05-16T17:30:03.040Z,"southeast of Easter Island",earthquake,15.6,1.91,0.095,35,reviewed,us,us
+2025-03-09T08:06:32.935Z,-17.9698,-70.0764,107.738,4.7,mb,42,129,0.472,1.05,us,us6000pxry,2025-05-16T17:30:03.040Z,"12 km ESE of Calana, Peru",earthquake,9.01,6.477,0.07,63,reviewed,us,us
+2025-03-09T21:59:11.627Z,-15.8213,-69.573,259.892,4.5,mb,19,127,1.462,0.7,us,us6000pxus,2025-05-16T17:30:04.040Z,"13 km ESE of Taquile, Peru",earthquake,12.22,9.501,0.127,18,reviewed,us,us
+2025-03-10T05:04:53.262Z,-30.8579,-71.4622,59.472,4.7,mb,88,136,0.236,0.76,us,us6000pxwh,2025-05-16T17:30:04.040Z,"38 km SW of Ovalle, Chile",earthquake,5.03,4.882,0.061,81,reviewed,us,us
+2025-03-10T07:57:09.421Z,4.5564,-76.6012,122.305,4.5,mb,54,61,1.943,0.58,us,us6000pxx4,2025-05-16T17:30:04.040Z,"11 km SSE of Sipí, Colombia",earthquake,7.6,8.6,0.079,47,reviewed,us,us
+2025-03-10T22:53:13.832Z,-24.1022,-66.886,181.984,4.8,mb,118,52,1.649,0.67,us,us6000py1p,2025-05-16T17:30:05.040Z,"59 km WNW of San Antonio de los Cobres, Argentina",earthquake,7.77,4.86,0.036,245,reviewed,us,us
+2025-03-11T02:28:10.943Z,-22.8133,-63.7787,530.579,4.7,mb,121,39,4.06,0.64,us,us6000py2e,2025-05-16T17:30:05.040Z,"24 km S of General Mosconi, Argentina",earthquake,10.97,4.094,0.058,91,reviewed,us,us
+2025-03-11T08:32:13.466Z,11.4145,-81.6185,10,5.4,mww,99,46,2.671,0.85,us,us6000py3p,2025-05-16T17:30:05.040Z,"Western Caribbean Sea",earthquake,4.71,1.806,0.036,75,reviewed,us,us
+2025-03-11T14:08:08.434Z,-10.479,-70.6352,648.298,5.6,mww,226,34,3.411,0.68,us,us6000py4l,2025-05-16T17:30:05.040Z,"126 km WNW of Iñapari, Peru",earthquake,9.11,4.749,0.048,42,reviewed,us,us
+2025-03-12T15:14:24.793Z,-8.3635,-73.9883,183.395,4.5,mb,59,76,1.418,0.52,us,us6000pybx,2025-05-17T19:19:57.040Z,"60 km E of San Fernando, Peru",earthquake,10.19,8.138,0.072,56,reviewed,us,us
+2025-03-12T20:23:45.848Z,17.4238,-46.3685,10,4.5,mb,15,153,20.402,0.71,us,us7000plk2,2025-05-17T19:20:02.040Z,"northern Mid-Atlantic Ridge",earthquake,14.2,1.798,0.171,10,reviewed,us,us
+2025-03-14T04:04:40.421Z,-14.0067,-72.8231,91.567,4.8,mb,63,77,4.401,1.06,us,us6000pyr6,2025-05-17T19:19:57.040Z,"15 km SSE of Circa, Peru",earthquake,8.74,6.488,0.046,147,reviewed,us,us
+2025-03-15T03:19:27.274Z,17.3361,-97.4253,62,5.6,mww,114,73,1.112,1.22,us,us6000pyyq,2025-05-17T19:19:58.040Z,"5 km W of San Pedro Tidaá, Mexico",earthquake,7.61,1.899,0.041,58,reviewed,us,us
+2025-03-15T03:36:38.701Z,-21.8461,-68.4767,118.278,4.6,mwr,60,43,0.713,0.97,us,us6000pyz7,2025-05-17T19:19:58.040Z,"72 km SSW of Ollagüe, Chile",earthquake,6.75,5.425,0.066,22,reviewed,us,us
+2025-03-15T05:11:13.830Z,16.8428,-85.7957,10,4.8,mww,177,51,3.114,0.54,us,us6000pyzt,2025-05-17T19:19:58.040Z,"43 km N of Savannah Bight, Honduras",earthquake,7.21,1.913,0.083,14,reviewed,us,us
+2025-03-15T09:19:12.076Z,6.6997,-73.1497,160.676,4.5,mb,57,113,0.805,0.87,us,us6000pz0i,2025-05-17T19:19:58.040Z,"4 km NE of Villanueva, Colombia",earthquake,10.83,7.185,0.034,253,reviewed,us,us
+2025-03-15T12:20:30.481Z,-35.9616,-101.9229,10,4.6,mb,45,155,24.189,0.84,us,us7000pm9t,2025-05-17T19:20:02.040Z,"southeast of Easter Island",earthquake,15.99,1.675,0.084,43,reviewed,us,us
+2025-03-15T13:02:32.100Z,-35.5357,-105.2302,10,4.6,mb,29,93,9.086,0.67,us,us7000pm9v,2025-05-17T19:20:02.040Z,"southern East Pacific Rise",earthquake,6.7,1.848,0.128,21,reviewed,us,us
+2025-03-15T14:09:41.952Z,-24.1412,-67.4669,192.792,4.5,mb,19,164,1.352,0.69,us,us6000pz1f,2025-05-17T19:19:58.040Z,"116 km W of San Antonio de los Cobres, Argentina",earthquake,11.65,10.173,0.156,12,reviewed,us,us
+2025-03-16T00:16:08.395Z,-27.6058,-66.0228,10,4.5,mb,46,44,3.856,0.94,us,us6000pz3g,2025-05-17T19:19:59.040Z,"29 km E of Andalgalá, Argentina",earthquake,7.33,1.899,0.164,11,reviewed,us,us
+2025-03-16T01:27:09.144Z,-20.1839,-69.2154,102.502,4.8,mww,55,82,0.072,0.94,us,us6000pz3q,2025-05-17T19:19:59.040Z,"49 km ENE of La Tirana, Chile",earthquake,5.27,4.535,0.086,13,reviewed,us,us
+2025-03-16T02:20:52.177Z,-16.0227,-73.3889,84.259,4.6,mb,45,139,3.733,0.83,us,us6000pz40,2025-05-17T19:19:59.040Z,"23 km W of Urasqui, Peru",earthquake,10.06,8.304,0.06,82,reviewed,us,us
+2025-03-16T21:50:23.560Z,-29.2657,-69.5687,104.6,4.8,mwr,120,58,0.844,0.7,us,us6000pz83,2025-05-17T19:19:59.040Z,"134 km NW of San José de Jáchal, Argentina",earthquake,6.22,4.064,0.073,18,reviewed,us,us
+2025-03-17T07:40:27.905Z,19.6989,-109.1753,10,5.1,mww,155,91,1.889,0.67,us,us6000pza2,2025-05-17T19:20:00.040Z,"Revilla Gigedo Islands region",earthquake,7.97,1.886,0.048,42,reviewed,us,us
+2025-03-17T08:14:38.644Z,7.222,-34.1213,10,4.7,mb,29,62,13.083,0.85,us,us7000pmsk,2025-05-17T19:20:03.040Z,"central Mid-Atlantic Ridge",earthquake,12.95,1.897,0.11,25,reviewed,us,us
+2025-03-17T09:50:24.150Z,19.4443,-109.0828,10,5.5,mww,110,104,1.863,1.23,us,us6000pzam,2025-05-17T19:20:00.040Z,"Revilla Gigedo Islands region",earthquake,6.68,1.788,0.039,63,reviewed,us,us
+2025-03-18T02:27:34.578Z,-55.7425,-34.3458,10,5,mb,62,64,1.913,0.78,us,us6000pzhi,2025-05-17T19:20:00.040Z,"South Georgia Island region",earthquake,9.89,1.828,0.077,54,reviewed,us,us
+2025-03-18T05:30:55.010Z,-22.1115,-67.2329,184.688,4.6,mb,87,30,1.21,0.95,us,us6000pzif,2025-05-17T19:20:00.040Z,"133 km NE of San Pedro de Atacama, Chile",earthquake,6.56,6.415,0.043,158,reviewed,us,us
+2025-03-18T12:28:56.070Z,-24.0493,-115.1734,10,4.6,mb,38,114,6.035,0.54,us,us7000pn38,2025-05-17T19:20:03.040Z,"southern East Pacific Rise",earthquake,12.79,1.896,0.097,32,reviewed,us,us
+2025-03-18T12:49:22.079Z,-24.0447,-115.4298,10,4.7,mb,54,123,6.238,0.66,us,us7000pn33,2025-05-17T19:20:03.040Z,"southern East Pacific Rise",earthquake,13.06,1.923,0.081,47,reviewed,us,us
+2025-03-18T20:25:38.494Z,-28.405,-69.1048,98.524,4.8,mb,100,40,1.521,0.88,us,us6000pzn1,2025-05-17T19:20:01.040Z,"96 km WNW of Vinchina, Argentina",earthquake,6.6,5.29,0.075,56,reviewed,us,us
+2025-03-18T21:17:48.760Z,-30.0662,-71.283,68.436,5.3,mww,129,64,0.152,0.83,us,us6000pzn5,2025-05-17T19:20:01.040Z,"13 km SSE of Coquimbo, Chile",earthquake,4.61,3.532,0.068,21,reviewed,us,us
+2025-03-18T22:10:21.418Z,12.2042,-88.1641,35,4.6,mb,72,142,1.219,0.64,us,us6000pzn9,2025-05-17T19:20:01.040Z,"97 km SW of Jiquilillo, Nicaragua",earthquake,3.2,1.938,0.071,59,reviewed,us,us
+2025-03-19T02:47:45.667Z,13.7206,-89.0896,149.611,4.9,mb,164,121,0.148,1.05,us,us6000pzpd,2025-05-29T17:36:23.040Z,"2 km NE of Ilopango, El Salvador",earthquake,6.4,5.463,0.049,132,reviewed,us,us
+2025-03-19T05:04:25.995Z,1.1722,-85.1543,10,4.8,mww,35,157,5.524,0.97,us,us6000pzpr,2025-05-29T17:36:23.040Z,"off the coast of Ecuador",earthquake,4,1.95,0.066,22,reviewed,us,us
+2025-03-20T08:15:18.714Z,13.0126,-88.8131,68.651,5,mww,108,133,0.658,0.8,us,us6000pzy8,2025-05-29T17:36:25.040Z,"41 km SW of Puerto El Triunfo, El Salvador",earthquake,5.58,6.761,0.075,17,reviewed,us,us
+2025-03-20T18:14:47.329Z,7.0073,-82.7554,10,4.8,mww,107,143,2.292,0.48,us,us7000ple0,2025-05-29T17:36:27.040Z,"114 km S of Burica, Panama",earthquake,5.73,1.669,0.073,18,reviewed,us,us
+2025-03-21T01:04:18.465Z,-15.658,-71.7564,10,4.6,mb,33,125,3.018,1.06,us,us7000plh1,2025-05-29T17:36:27.040Z,"2 km SE of Maca, Peru",earthquake,7.63,1.926,0.097,32,reviewed,us,us
+2025-03-21T13:59:03.311Z,-20.4447,-69.0793,101.265,4.5,mwr,55,72,0.31,1.13,us,us7000pllj,2025-05-29T17:36:27.040Z,"61 km E of La Tirana, Chile",earthquake,5.52,2.826,0.078,16,reviewed,us,us
+2025-03-21T14:50:51.364Z,6.9863,-82.4666,10,6.2,mww,266,92,2.389,0.82,us,us7000pllt,2025-05-29T17:36:28.040Z,"124 km SSE of Burica, Panama",earthquake,6.96,1.86,0.034,83,reviewed,us,us
+2025-03-24T03:16:13.272Z,6.266,-82.5083,10,4.9,mww,49,96,3.065,0.73,us,us7000pm52,2025-05-29T17:36:30.040Z,"199 km SSE of Burica, Panama",earthquake,9.22,1.906,0.049,40,reviewed,us,us
+2025-03-24T04:35:09.150Z,-29.7106,-71.3044,79.842,5.1,mww,200,70,0.215,0.67,us,us7000pm5f,2025-05-29T17:36:30.040Z,"22 km NNW of La Serena, Chile",earthquake,5.98,3.915,0.063,24,reviewed,us,us
+2025-03-24T05:46:50.338Z,6.2383,-82.5564,10,4.5,mb,50,137,3.081,0.82,us,us7000pm64,2025-05-29T17:36:30.040Z,"201 km S of Burica, Panama",earthquake,7.92,1.907,0.122,20,reviewed,us,us
+2025-03-24T12:11:14.351Z,-23.6743,-111.6576,10,4.8,mb,67,75,4.011,0.75,us,us7000pm89,2025-05-29T17:36:31.040Z,"Easter Island region",earthquake,11.17,1.818,0.05,123,reviewed,us,us
+2025-03-24T17:17:21.440Z,-40.0437,-74.9994,15.872,4.5,mb,40,149,1.22,0.51,us,us7000pmak,2025-05-29T17:36:31.040Z,"135 km W of Corral, Chile",earthquake,7.43,4.888,0.14,15,reviewed,us,us
+2025-03-25T04:53:54.023Z,14.9485,-60.9975,116.055,4.9,mb,163,84,0.225,0.51,us,us7000pmfx,2025-05-29T17:36:32.040Z,"14 km NNE of Le Lorrain, Martinique",earthquake,6.34,4.826,0.047,140,reviewed,us,us
+2025-03-25T14:36:17.358Z,-11.1336,-106.4135,10,4.5,mb,40,115,33.902,0.65,us,us6000q3r4,2025-05-29T17:36:25.040Z,"central East Pacific Rise",earthquake,16.06,1.902,0.092,35,reviewed,us,us
+2025-03-25T22:08:06.816Z,2.5566,-78.869,10,4.5,mb,36,136,2.124,0.94,us,us6000q3rc,2025-05-29T17:36:25.040Z,"46 km W of Mosquera, Colombia",earthquake,5.69,1.898,0.136,16,reviewed,us,us
+2025-03-25T22:55:53.097Z,-20.2166,-69.1246,99.584,5.3,mww,107,43,0.08,0.61,us,us7000pmm9,2025-05-29T17:36:33.040Z,"57 km ENE of La Tirana, Chile",earthquake,4.94,3.505,0.06,27,reviewed,us,us
+2025-03-26T07:16:17.809Z,-52.3996,-71.6814,13.919,4.5,mb,26,164,0.463,0.87,us,us7000pmpf,2025-06-06T21:12:24.040Z,"93 km SE of Puerto Natales, Chile",earthquake,5.15,5.051,0.121,20,reviewed,us,us
+2025-03-26T13:28:02.681Z,-6.1493,-75.2977,10,4.6,mb,115,118,3.015,0.51,us,us7000pmr4,2025-06-06T21:12:24.040Z,"54 km ENE of Navarro, Peru",earthquake,6.93,1.843,0.055,98,reviewed,us,us
+2025-03-27T21:33:13.778Z,-22.9829,-113.1135,10,5,mb,60,107,5.331,0.63,us,us7000pn66,2025-06-06T21:12:25.040Z,"Easter Island region",earthquake,10.92,1.84,0.063,82,reviewed,us,us
+2025-03-28T10:35:10.562Z,10.0563,-103.7043,10,4.8,mb,177,182,8.975,0.36,us,us7000pnbl,2025-06-06T21:12:26.040Z,"northern East Pacific Rise",earthquake,6.93,1.92,0.038,216,reviewed,us,us
+2025-03-31T12:14:17.416Z,-25.7365,-71.0501,19.149,4.5,mb,37,133,0.577,0.67,us,us7000pp0k,2025-06-06T21:12:29.040Z,"67 km WSW of Taltal, Chile",earthquake,5.25,4.711,0.116,22,reviewed,us,us
+2025-03-31T15:58:26.800Z,-23.7114,-66.7717,203.712,4.5,mb,52,52,1.498,1.14,us,us7000pp14,2025-06-06T21:12:29.040Z,"72 km NW of San Antonio de los Cobres, Argentina",earthquake,9.25,7.397,0.06,83,reviewed,us,us
+2025-04-01T02:04:04.952Z,4.7022,-76.0962,99.649,4.5,mb,89,99,4.136,0.76,us,us7000pp5r,2025-06-06T21:12:29.040Z,"3 km SE of Argelia, Colombia",earthquake,8.65,7.939,0.061,79,reviewed,us,us
+2025-04-03T05:16:44.609Z,12.1925,-87.8157,24.943,4.5,mb,30,179,0.924,0.69,us,us6000q3l6,2025-06-09T13:38:39.040Z,"72 km SSW of Jiquilillo, Nicaragua",earthquake,4.33,7.64,0.091,35,reviewed,us,us
+2025-04-03T07:02:15.932Z,-5.8637,-50.5199,10,4.7,mb,55,69,0.765,0.57,us,us6000q3lw,2025-06-09T13:38:39.040Z,"72 km WNW of Parauapebas, Brazil",earthquake,4.76,1.618,0.077,51,reviewed,us,us
+2025-04-03T20:58:01.971Z,-22.0429,-68.5919,112.773,4.8,mwr,82,38,0.651,0.89,us,us6000q3t7,2025-06-09T13:38:39.040Z,"57 km NE of Calama, Chile",earthquake,5.17,4.76,0.065,23,reviewed,us,us
+2025-04-04T01:37:04.622Z,-16.2093,-72.6003,81.611,4.9,mb,47,145,3.045,0.98,us,us6000q3ux,2025-06-09T13:38:39.040Z,"39 km S of Iray, Peru",earthquake,10.71,7.672,0.087,42,reviewed,us,us
+2025-04-04T08:31:10.379Z,3.9989,-82.6219,10,4.8,mb,63,131,5.265,1.03,us,us6000q3wg,2025-06-09T13:38:40.040Z,"south of Panama",earthquake,10.81,1.889,0.031,312,reviewed,us,us
+2025-04-05T16:06:11.242Z,-36.3179,-97.0271,10,4.6,mb,98,113,13.904,0.49,us,us6000q49p,2025-06-09T13:38:41.040Z,"West Chile Rise",earthquake,13.29,1.896,0.05,117,reviewed,us,us
+2025-04-06T11:59:06.453Z,11.83,-87.5828,40.878,4.9,mb,155,140,1.021,1.25,us,us6000q4dq,2025-06-09T13:38:42.040Z,"84 km SSW of Corinto, Nicaragua",earthquake,4.31,8.076,0.024,560,reviewed,us,us
+2025-04-08T10:28:42.869Z,-17.9112,-69.8159,135.305,4.8,mb,151,87,0.678,0.78,us,us6000q4q9,2025-06-09T13:38:44.040Z,"21 km SE of Palca, Peru",earthquake,7.08,5.874,0.032,296,reviewed,us,us
+2025-04-08T11:30:25.314Z,-20.3357,-105.2462,10,5.2,mb,122,106,7.727,0.42,us,us6000q4ql,2025-06-09T13:38:44.040Z,"southeast central Pacific Ocean",earthquake,11.76,1.832,0.027,457,reviewed,us,us
+2025-04-08T16:44:10.670Z,8.9568,-39.5514,10,4.8,mb,97,74,13.543,0.73,us,us7000pu99,2025-06-09T13:38:49.040Z,"central Mid-Atlantic Ridge",earthquake,6.64,1.844,0.062,88,reviewed,us,us
+2025-04-08T22:30:44.413Z,-21.0931,-68.3874,120.995,5,mww,115,40,1.028,0.69,us,us6000q4ui,2025-06-09T13:38:44.040Z,"20 km NW of Ollagüe, Chile",earthquake,5.76,3.344,0.062,25,reviewed,us,us
+2025-04-09T00:58:28.561Z,-35.0973,-74.036,10,4.5,mb,29,193,2.239,0.47,us,us6000q4uw,2025-06-14T18:26:38.040Z,"150 km W of Constitución, Chile",earthquake,7.77,1.955,0.18,9,reviewed,us,us
+2025-04-09T07:39:54.327Z,8.0867,-38.0993,10,5.4,mww,84,35,13.994,0.95,us,us6000q4vv,2025-06-14T18:26:38.040Z,"central Mid-Atlantic Ridge",earthquake,9.85,1.802,0.062,25,reviewed,us,us
+2025-04-09T07:40:43.530Z,-5.9103,-81.3068,26.075,4.5,mb,35,156,5.475,0.83,us,us6000q4vu,2025-06-14T18:26:38.040Z,"66 km SW of Sechura, Peru",earthquake,10.07,6.967,0.097,32,reviewed,us,us
+2025-04-10T05:26:53.718Z,-29.4766,-112.2139,10,5.4,mww,105,79,3.366,0.43,us,us6000q526,2025-06-14T18:26:39.040Z,"Easter Island region",earthquake,11.77,1.889,0.11,8,reviewed,us,us
+2025-04-10T07:54:08.396Z,29.7303,-42.6089,10,4.9,mb,66,85,19.103,0.6,us,us6000q52n,2025-06-14T18:26:39.040Z,"northern Mid-Atlantic Ridge",earthquake,13.07,1.916,0.072,61,reviewed,us,us
+2025-04-10T15:40:22.364Z,-22.2228,-71.6357,10,4.5,mb,30,137,1.626,1.02,us,us6000q54q,2025-06-14T18:26:40.040Z,"149 km W of Tocopilla, Chile",earthquake,6.2,1.805,0.135,16,reviewed,us,us
+2025-04-12T12:09:09.059Z,-29.6615,-72.0685,10,4.6,mwr,39,148,0.766,1.08,us,us6000q5m7,2025-06-14T18:26:41.040Z,"77 km WNW of Coquimbo, Chile",earthquake,2.33,1.852,0.042,55,reviewed,us,us
+2025-04-12T22:49:57.342Z,-31.5208,-71.4935,41.917,4.5,mb,44,138,0.527,0.8,us,us6000q5nv,2025-06-14T18:26:41.040Z,"33 km WNW of Illapel, Chile",earthquake,5.12,7.174,0.131,17,reviewed,us,us
+2025-04-13T15:32:29.180Z,-21.6764,-70.2921,60.044,4.5,mwr,48,133,0.512,1.11,us,us6000q5sj,2025-06-14T18:26:42.040Z,"47 km NNW of Tocopilla, Chile",earthquake,5.41,5.404,0.058,29,reviewed,us,us
+2025-04-13T17:15:02.778Z,-44.1216,-82.0566,10,5.1,mww,51,143,6.183,0.82,us,us6000q5t8,2025-06-14T18:26:42.040Z,"West Chile Rise",earthquake,10.81,1.904,0.066,22,reviewed,us,us
+2025-04-13T21:30:25.822Z,10.4185,-86.1985,10,5.1,mb,92,80,0.858,0.62,us,us6000q5ue,2025-06-14T18:26:42.040Z,"41 km WNW of Tamarindo, Costa Rica",earthquake,8.08,1.802,0.025,502,reviewed,us,us
+2025-04-15T00:45:42.748Z,11.2922,-62.1521,135.772,4.5,mb,21,68,0.967,0.54,us,us7000pw47,2025-06-14T18:26:47.040Z,"80 km NNE of Güiria, Venezuela",earthquake,4.88,8.294,0.145,14,reviewed,us,us
+2025-04-15T10:29:06.134Z,-22.3822,-68.822,117.7,4.5,mb,58,45,0.701,1.15,us,us6000q64k,2025-06-14T18:26:44.040Z,"13 km NE of Calama, Chile",earthquake,4.44,5.197,0.064,72,reviewed,us,us
+2025-04-15T23:13:03.747Z,2.2237,-96.2821,10,4.5,mb,22,179,5.94,0.61,us,us7000pw56,2025-06-14T18:26:48.040Z,"west of the Galapagos Islands",earthquake,15.62,1.96,0.131,17,reviewed,us,us
+2025-04-15T23:49:52.967Z,2.5647,-96.5898,10,4.5,mb,23,201,7.075,0.73,us,us7000pw51,2025-06-14T18:26:48.040Z,"west of the Galapagos Islands",earthquake,14.04,1.974,0.124,19,reviewed,us,us
+2025-04-16T00:29:19.533Z,2.0628,-96.6306,10,4.5,mb,85,139,15.031,0.83,us,us6000q6ci,2025-06-27T00:34:08.040Z,"west of the Galapagos Islands",earthquake,14.76,1.871,0.063,73,reviewed,us,us
+2025-04-16T05:52:29.093Z,19.47,-103.4049,10,4.5,mb,38,195,2.061,1.31,us,us6000q6du,2025-06-27T00:34:09.040Z,"5 km N of La Higuera, Mexico",earthquake,4.99,1.91,0.042,163,reviewed,us,us
+2025-04-17T09:45:31.045Z,2.1626,-96.5398,10,5.2,mww,69,88,6.145,1.06,us,us6000q6q4,2025-06-27T00:34:17.040Z,"west of the Galapagos Islands",earthquake,12.94,1.873,0.055,32,reviewed,us,us
+2025-04-18T00:10:18.965Z,-23.4826,-67.9999,137,5.6,mww,135,65,0.553,0.75,us,us6000q6xh,2025-06-27T00:34:21.040Z,"66 km SSE of San Pedro de Atacama, Chile",earthquake,9.39,1.876,0.039,62,reviewed,us,us
+2025-04-18T03:59:39.018Z,-36.3892,-70.9651,128.364,4.7,mb,56,107,0.369,0.82,us,us6000q6yn,2025-06-27T00:34:22.040Z,"69 km NNW of Las Ovejas, Argentina",earthquake,7.99,5.249,0.064,74,reviewed,us,us
+2025-04-18T08:48:41.271Z,6.8098,-73.0927,157.841,4.7,mww,80,82,2.303,0.9,us,us6000q6zq,2025-06-27T00:34:23.040Z,"8 km N of Jordán, Colombia",earthquake,7.56,6.797,0.093,11,reviewed,us,us
+2025-04-18T10:31:44.505Z,6.7231,-73.1046,171.903,4.8,mww,178,46,2.224,0.6,us,us6000q6zz,2025-06-27T00:34:24.040Z,"1 km SW of Jordán, Colombia",earthquake,8.26,5.434,0.078,16,reviewed,us,us
+2025-04-18T16:50:05.696Z,-38.5752,-74.1854,22.365,4.5,mb,27,194,1.43,0.71,us,us6000q720,2025-06-27T00:34:26.040Z,"90 km W of Carahue, Chile",earthquake,7.59,8.03,0.191,8,reviewed,us,us
+2025-04-18T19:18:23.488Z,16.2932,-98.6536,10,4.6,mb,136,156,0.635,0.59,us,us6000q72t,2025-06-27T00:34:27.040Z,"19 km WSW of Montecillos, Mexico",earthquake,4.69,1.889,0.034,260,reviewed,us,us
+2025-04-19T02:20:17.032Z,-3.4875,-77.6433,10,4.6,mb,39,144,2.017,0.91,us,us6000q75b,2025-06-27T00:34:29.040Z,"104 km E of Gualaquiza, Ecuador",earthquake,6.67,1.907,0.094,34,reviewed,us,us
+2025-04-19T04:51:56.457Z,-21.3991,-66.7918,216.93,4.6,mb,44,68,2.01,0.83,us,us6000q75s,2025-06-27T00:34:30.040Z,"78 km SW of Atocha, Bolivia",earthquake,8.57,8.406,0.093,35,reviewed,us,us
+2025-04-19T11:56:15.034Z,-9.4483,-76.1437,112.549,4.9,mww,81,124,2.615,0.96,us,us6000q77r,2025-06-27T00:34:31.040Z,"23 km SW of Tingo María, Peru",earthquake,8.48,6.844,0.11,8,reviewed,us,us
+2025-04-19T12:42:23.681Z,1.8796,-96.6982,10,4.8,mb,42,218,6.179,0.69,us,us6000q77w,2025-06-27T00:34:32.040Z,"west of the Galapagos Islands",earthquake,6.45,1.972,0.043,167,reviewed,us,us
+2025-04-19T13:50:22.145Z,7.2218,-34.3576,10,5.6,mww,79,55,13.053,0.61,us,us6000q787,2025-06-27T00:34:33.040Z,"central Mid-Atlantic Ridge",earthquake,10.53,1.554,0.073,18,reviewed,us,us
+2025-04-20T12:48:58.135Z,-42.5007,-74.1944,44.807,4.5,mb,18,161,1.325,0.61,us,us6000q7dw,2025-06-27T00:34:39.040Z,"34 km W of Castro, Chile",earthquake,7.17,7.833,0.171,10,reviewed,us,us
+2025-04-21T22:23:17.999Z,-5.3915,-76.2563,10,4.8,mb,121,96,4.224,0.61,us,us7000pu39,2025-06-27T00:34:46.040Z,"58 km NNW of Yurimaguas, Peru",earthquake,7.57,1.815,0.057,95,reviewed,us,us
+2025-04-22T05:54:04.542Z,-27.528,-69.329,101.002,4.5,mb,99,70,0.927,0.88,us,us7000pu4z,2025-06-27T00:34:48.040Z,"100 km E of Copiapó, Chile",earthquake,5.81,7.042,0.049,125,reviewed,us,us
+2025-04-23T09:06:38.293Z,-21.9353,-68.5518,127.972,4.6,mb,51,54,0.656,1.25,us,us7000puff,2025-07-11T15:46:18.040Z,"69 km NNE of Calama, Chile",earthquake,5.71,5.33,0.086,40,reviewed,us,us
+2025-04-23T16:25:47.551Z,-35.4064,-105.1749,10,5.2,mww,39,140,8.987,0.97,us,us7000puqk,2025-07-11T15:46:19.040Z,"southern East Pacific Rise",earthquake,11.8,1.896,0.093,11,reviewed,us,us
+2025-04-23T22:44:32.680Z,4.5795,-77.6254,38.263,4.8,mb,146,62,3.304,0.6,us,us7000pum1,2025-07-11T15:46:19.040Z,"45 km NW of Santa Genoveva de Docordó, Colombia",earthquake,7.22,5.762,0.047,142,reviewed,us,us
+2025-04-24T03:20:08.685Z,-30.7311,-71.8782,28.582,5.1,mww,69,145,0.217,0.78,us,us7000pun2,2025-07-11T15:46:19.040Z,"66 km WSW of Ovalle, Chile",earthquake,3.9,4.462,0.062,25,reviewed,us,us
+2025-04-25T07:36:14.154Z,3.3461,-83.0044,10,4.8,mb,53,161,4.627,1.1,us,us7000puz7,2025-07-11T15:46:20.040Z,"off the coast of Central America",earthquake,9.93,1.921,0.032,293,reviewed,us,us
+2025-04-25T11:44:52.634Z,1.0835,-79.5319,18,6.3,mww,208,32,0.715,1.12,us,us7000pv06,2025-07-11T15:46:20.040Z,"19 km NE of Esmeraldas, Ecuador",earthquake,5.62,1.724,0.032,96,reviewed,us,us
+2025-04-25T14:11:02.824Z,13.1086,-89.4678,60.635,4.8,mb,104,142,0.792,0.88,us,us7000pv0u,2025-07-11T15:46:20.040Z,"44 km SSW of La Libertad, El Salvador",earthquake,6.03,8.369,0.025,502,reviewed,us,us
+2025-04-25T19:25:03.699Z,-9.5148,-79.2544,62.31,4.5,mb,40,157,3.414,0.4,us,us7000pyaa,2025-07-11T15:46:25.040Z,"87 km SW of Chimbote, Peru",earthquake,9.68,9.338,0.101,30,reviewed,us,us
+2025-04-27T11:36:18.754Z,-34.0359,-68.8467,10,4.5,mwr,49,93,1.232,1.01,us,us7000pve6,2025-07-11T15:46:21.040Z,"80 km NW of San Rafael, Argentina",earthquake,5.03,1.88,0.066,22,reviewed,us,us
+2025-04-27T20:10:21.930Z,-30.9147,-71.4415,48.003,4.5,mb,34,140,0.292,0.33,us,us7000pvg1,2025-07-11T15:46:22.040Z,"41 km SW of Ovalle, Chile",earthquake,6.39,6.923,0.221,6,reviewed,us,us
+2025-04-28T02:18:32.668Z,-21.6365,-66.8577,225.112,4.5,mb,27,68,1.792,0.98,us,us7000pvhc,2025-07-11T15:46:22.040Z,"101 km SW of Atocha, Bolivia",earthquake,9.89,11.375,0.145,14,reviewed,us,us
+2025-04-29T07:51:23.036Z,-20.7896,-68.7709,100.347,4.8,mb,56,50,0.716,0.92,us,us7000pvrq,2025-07-11T15:46:23.040Z,"72 km NW of Ollagüe, Chile",earthquake,6.25,6.366,0.034,272,reviewed,us,us
+2025-04-29T15:11:07.922Z,-41.2437,-87.131,10,4.9,mb,68,146,10.681,0.69,us,us7000pvuy,2025-07-11T15:46:24.040Z,"West Chile Rise",earthquake,12.03,1.894,0.068,71,reviewed,us,us
+2025-04-29T16:11:25.750Z,18.2983,-68.28,96,4.55,md,28,191,0.2383,0.1,pr,pr2025119001,2025-07-11T15:46:24.040Z,"34 km SSE of Punta Cana, Dominican Republic",earthquake,2.02,0.73,0.09,18,reviewed,pr,pr
+2025-04-30T00:39:50.233Z,11.3736,-62.2766,148.12,4.5,mb,62,54,0.97,0.76,us,us7000pw07,2025-07-12T16:30:39.040Z,"88 km N of Güiria, Venezuela",earthquake,7.24,5.682,0.051,115,reviewed,us,us
+2025-04-30T05:14:06.991Z,9.9716,-104.4833,10,4.7,mb,56,187,10.119,0.73,us,us7000pw14,2025-07-12T16:30:39.040Z,"northern East Pacific Rise",earthquake,13.35,1.937,0.046,142,reviewed,us,us
+2025-04-30T09:00:13.646Z,10.0455,-104.5639,10,5.2,mww,131,185,9.472,0.63,us,us7000pw1p,2025-07-12T16:30:39.040Z,"northern East Pacific Rise",earthquake,12.05,1.944,0.063,24,reviewed,us,us
+2025-05-01T00:11:20.797Z,-23.9725,-66.7777,201.061,4.8,mww,146,41,1.639,0.83,us,us7000pw9w,2025-07-12T16:30:40.040Z,"54 km WNW of San Antonio de los Cobres, Argentina",earthquake,8.56,6.278,0.069,20,reviewed,us,us
+2025-05-01T10:24:18.552Z,-24.147,-66.9081,189.438,4.5,mb,40,74,1.666,0.71,us,us7000pwc5,2025-07-12T16:30:40.040Z,"60 km W of San Antonio de los Cobres, Argentina",earthquake,8.7,9.304,0.172,14,reviewed,us,us
+2025-05-01T16:04:52.814Z,-28.5676,-67.4699,11,5.4,mww,126,18,2.822,0.83,us,us7000pwdl,2025-07-12T16:30:41.040Z,"56 km S of Tinogasta, Argentina",earthquake,6.38,1.731,0.083,14,reviewed,us,us
+2025-05-01T17:00:43.689Z,15.0451,-94.156,35,5.2,mww,87,131,1.858,0.95,us,us7000pwdx,2025-07-12T16:30:41.040Z,"104 km SW of Manuel Ávila Camacho (Ponte Duro), Mexico",earthquake,5.02,1.687,0.048,41,reviewed,us,us
+2025-05-02T04:11:50.612Z,31.7558,-40.9258,10,5.1,mww,83,63,20.15,0.69,us,us7000pwi4,2025-07-12T16:30:41.040Z,"northern Mid-Atlantic Ridge",earthquake,11.53,1.899,0.062,25,reviewed,us,us
+2025-05-02T15:24:10.764Z,-28.9988,-71.657,26.015,4.8,mb,93,140,0.838,0.83,us,us7000pwml,2025-07-12T16:30:42.040Z,"99 km WSW of Vallenar, Chile",earthquake,4.1,5.044,0.059,92,reviewed,us,us
+2025-05-02T21:18:55.588Z,-10.9839,-76.5221,99.826,4.6,mb,61,126,1.046,0.71,us,us7000pws8,2025-07-12T16:30:43.040Z,"24 km E of Jucul, Peru",earthquake,7.26,7.81,0.061,80,reviewed,us,us
+2025-05-03T02:36:44.607Z,-54.3373,-48.7448,10,5,mb,47,75,7.173,0.81,us,us7000pwti,2025-07-12T16:30:43.040Z,"South Atlantic Ocean",earthquake,10.78,1.828,0.077,54,reviewed,us,us
+2025-05-03T14:50:14.676Z,-0.628,-77.9905,1.702,4.5,mwr,69,50,0.222,0.69,us,us7000pwwy,2025-07-12T16:30:43.040Z,"37 km NNW of Archidona, Ecuador",earthquake,6.6,5.066,0.083,14,reviewed,us,us
+2025-05-04T01:47:05.553Z,31.647,-104.458,7.5354,5.4,ml,12,69,0,0.1,tx,tx2025iqwk,2026-05-04T01:57:09.962Z,"59 km S of Whites City, New Mexico",earthquake,2.0135156122329,0.63320682144029,0.1,35,reviewed,tx,tx
+2025-05-04T06:58:24.280Z,18.9858,-64.316,20,5.63,ml,28,228,0.646,0.39,pr,pr2025124000,2025-07-12T16:30:44.040Z,"88 km NE of Cruz Bay, U.S. Virgin Islands",earthquake,2.08,32.57,0.22,26,reviewed,pr,pr
+2025-05-04T14:59:29.996Z,-22.0725,-68.6977,113.326,4.6,mwr,45,39,0.575,0.82,us,us7000px3i,2025-07-12T16:30:44.040Z,"48 km NNE of Calama, Chile",earthquake,5.5,5.071,0.075,17,reviewed,us,us
+2025-05-04T15:56:10.379Z,-33.4047,-72.2629,18.006,4.5,mwr,42,159,0.597,0.63,us,us7000px3w,2025-07-12T16:30:45.040Z,"63 km WNW of Cartagena, Chile",earthquake,4.23,4.283,0.04,60,reviewed,us,us
+2025-05-04T17:52:54.402Z,7.3789,-77.1646,41.437,4.5,mb,52,96,1.667,0.85,us,us7000px4d,2025-07-12T16:30:45.040Z,"8 km SW of Riosucio, Colombia",earthquake,6.83,8.024,0.086,39,reviewed,us,us
+2025-05-05T02:17:48.611Z,-31.8815,-70.8971,96.805,4.7,mb,89,120,0.174,0.62,us,us7000px6k,2025-07-12T16:30:45.040Z,"12 km SSE of Salamanca, Chile",earthquake,4.98,5.448,0.069,65,reviewed,us,us
+2025-05-05T03:55:39.960Z,-35.1429,-107.4203,10,6,mww,139,65,28.091,0.85,us,us7000px6v,2025-07-12T16:30:45.040Z,"southern East Pacific Rise",earthquake,13.19,1.824,0.059,28,reviewed,us,us
+2025-05-05T05:01:31.383Z,-34.8555,-107.6775,10,4.9,mb,49,118,7.834,0.33,us,us7000px73,2025-07-12T16:30:45.040Z,"southern East Pacific Rise",earthquake,12.93,1.897,0.085,45,reviewed,us,us
+2025-05-05T08:28:13.833Z,16.5292,-92.5534,261,5.8,mww,174,75,0.469,0.63,us,us7000px7i,2025-07-12T16:30:45.040Z,"5 km NNE of Nuevo León, Mexico",earthquake,8.28,1.905,0.028,126,reviewed,us,us
+2025-05-05T08:30:39.603Z,12.5119,-88.2428,52.589,4.8,mb,54,154,0.954,0.82,us,us6000qhs3,2025-07-12T16:30:38.040Z,"78 km SSW of Intipucá, El Salvador",earthquake,5.2,8.236,0.087,41,reviewed,us,us
+2025-05-05T09:46:46.882Z,-29.4675,-71.9242,22.933,5.1,mww,125,71,0.747,0.98,us,us7000px85,2025-07-12T16:30:45.040Z,"78 km NW of Coquimbo, Chile",earthquake,4.03,3.521,0.083,14,reviewed,us,us
+2025-05-05T19:49:01.030Z,8.6942,-39.7656,10,4.6,mb,49,41,13.27,0.59,us,us7000pxbz,2025-07-12T16:30:46.040Z,"central Mid-Atlantic Ridge",earthquake,10.59,1.875,0.08,47,reviewed,us,us
+2025-05-06T18:15:10.547Z,-4.0452,-104.1959,10,5.7,mww,156,44,13.686,0.62,us,us7000pxjh,2025-07-12T16:30:47.040Z,"central East Pacific Rise",earthquake,11.57,1.804,0.049,40,reviewed,us,us
+2025-05-08T08:58:15.015Z,-35.4083,-103.7898,10,5.4,mww,130,153,9.519,0.71,us,us7000pxwq,2025-07-24T21:30:11.040Z,"southeast of Easter Island",earthquake,13.38,1.913,0.068,21,reviewed,us,us
+2025-05-08T11:22:40.880Z,-3.8399,-80.7011,45,5.4,mww,109,31,1.985,0.82,us,us7000pxx7,2025-07-24T21:30:11.040Z,"12 km NNW of Cañaveral, Peru",earthquake,7.87,1.888,0.053,34,reviewed,us,us
+2025-05-08T16:16:58.829Z,-24.3097,-67.0909,168.776,4.5,mb,30,66,1.68,0.82,us,us7000pxzj,2025-07-24T21:30:12.040Z,"79 km W of San Antonio de los Cobres, Argentina",earthquake,6.03,9.629,0.144,14,reviewed,us,us
+2025-05-08T20:50:37.072Z,-22.7835,-112.3863,10,4.5,mb,43,151,5.135,0.52,us,us7000q13h,2025-07-24T21:30:18.040Z,"Easter Island region",earthquake,7.99,1.919,0.09,36,reviewed,us,us
+2025-05-10T03:34:07.470Z,-15.9025,-74.4726,19.118,5.1,mww,99,71,4.521,0.82,us,us7000pydf,2025-07-24T21:30:13.040Z,"16 km SW of Atiquipa, Peru",earthquake,9.54,3.992,0.089,12,reviewed,us,us
+2025-05-10T18:36:56.450Z,12.8659,-88.8594,63.989,4.6,mwr,101,139,0.795,0.83,us,us7000pygb,2025-07-24T21:30:13.040Z,"57 km SW of Puerto El Triunfo, El Salvador",earthquake,5.53,7.007,0.075,17,reviewed,us,us
+2025-05-10T18:50:27.708Z,11.4894,-86.5096,69.57,4.5,mb,155,84,0.704,0.64,us,us7000pygc,2025-07-24T21:30:13.040Z,"32 km S of Masachapa, Nicaragua",earthquake,2.36,7.467,0.037,217,reviewed,us,us
+2025-05-11T01:29:58.305Z,-3.9693,-80.8004,40.959,4.7,mb,64,108,2.145,1.1,us,us7000pyhr,2025-07-24T21:30:14.040Z,"13 km NNW of Papayal, Peru",earthquake,7.06,7.081,0.045,147,reviewed,us,us
+2025-05-11T02:07:09.460Z,-3.9323,-80.808,35,4.7,mb,64,108,2.126,1.03,us,us7000pyhv,2025-07-24T21:30:14.040Z,"17 km W of Cañaveral, Peru",earthquake,6.85,1.902,0.04,184,reviewed,us,us
+2025-05-11T05:16:48.782Z,-3.986,-80.9703,26.134,4.6,mb,53,139,2.281,0.86,us,us7000pyii,2025-07-24T21:30:14.040Z,"15 km NNE of Máncora, Peru",earthquake,8.28,5.258,0.033,276,reviewed,us,us
+2025-05-11T06:43:27.110Z,-33.7941,-71.5126,53.057,4.6,mb,48,144,0.161,0.66,us,us7000pyiu,2025-07-24T21:30:14.040Z,"23 km SSE of San Antonio, Chile",earthquake,3.25,3.91,0.111,24,reviewed,us,us
+2025-05-11T09:46:51.568Z,-24.3058,-67.1976,166.252,4.5,mb,26,72,1.62,1.36,us,us7000pymb,2025-07-24T21:30:14.040Z,"89 km W of San Antonio de los Cobres, Argentina",earthquake,9.27,9.105,0.121,20,reviewed,us,us
+2025-05-11T10:41:50.463Z,7.327,-73.7849,91.758,4.6,mb,229,72,1.587,0.96,us,us7000pymq,2025-07-24T21:30:14.040Z,"12 km E of Puerto Wilches, Colombia",earthquake,5.85,7.176,0.027,415,reviewed,us,us
+2025-05-11T17:05:24.538Z,-44.3418,-82.2968,10,4.7,mb,47,137,6.309,0.63,us,us7000pypd,2025-07-24T21:30:14.040Z,"West Chile Rise",earthquake,11.71,1.903,0.078,49,reviewed,us,us
+2025-05-12T00:41:44.614Z,10.8661,-62.3886,89.172,5,mww,107,22,1.45,0.71,us,us7000pyqv,2025-07-24T21:30:15.040Z,"33 km NNW of Güiria, Venezuela",earthquake,7.9,2.365,0.062,25,reviewed,us,us
+2025-05-12T06:49:18.727Z,10.9734,-62.3724,93.251,4.5,mb,83,84,1.35,0.63,us,us7000pysc,2025-07-24T21:30:15.040Z,"44 km N of Güiria, Venezuela",earthquake,6.84,5.437,0.056,93,reviewed,us,us
+2025-05-12T10:10:22.326Z,-23.0723,-114.4821,10,4.6,mb,25,159,32.053,0.45,us,us6000qg7q,2025-07-24T21:30:09.040Z,"Easter Island region",earthquake,16.98,1.914,0.125,19,reviewed,us,us
+2025-05-12T14:34:02.183Z,13.8229,-90.9285,69.462,4.5,mb,90,107,0.819,0.64,us,us7000pytk,2025-07-24T21:30:15.040Z,"16 km SW of Puerto San José, Guatemala",earthquake,7.9,6.789,0.047,134,reviewed,us,us
+2025-05-12T14:57:50.921Z,-18.299,-69.2257,137.81,5,mww,123,45,0.27,0.78,us,us7000pytn,2025-07-24T21:30:15.040Z,"96 km WSW of Curahuara de Carangas, Bolivia",earthquake,6.75,3.631,0.069,20,reviewed,us,us
+2025-05-12T20:10:29.819Z,22.7425,-45.1214,10,4.6,mb,54,53,16.327,0.95,us,us6000qg8c,2025-07-24T21:30:09.040Z,"northern Mid-Atlantic Ridge",earthquake,11.02,1.877,0.079,48,reviewed,us,us
+2025-05-13T00:48:00.569Z,-51.3717,-71.8409,10,5.2,mww,72,100,1.497,0.64,us,us7000pyxf,2025-07-24T21:30:16.040Z,"35 km NE of 28 de Noviembre, Argentina",earthquake,7.73,1.686,0.083,14,reviewed,us,us
+2025-05-13T14:32:14.522Z,-13.407,-111.3525,10,5.2,mww,147,85,23.941,0.5,us,us7000pyzd,2025-07-24T21:30:16.040Z,"central East Pacific Rise",earthquake,12.53,1.8,0.11,8,reviewed,us,us
+2025-05-13T20:43:04.081Z,18.6822,-107.2678,11.902,5.9,mww,136,102,5.789,0.76,us,us7000pz23,2025-07-24T21:30:16.040Z,"240 km SW of La Cruz de Loreto, Mexico",earthquake,9.38,4.106,0.039,63,reviewed,us,us
+2025-05-14T16:19:32.806Z,12.7304,-88.1166,71.714,4.7,mb,127,168,0.761,0.87,us,us7000pz6y,2025-07-25T17:06:15.040Z,"52 km S of Intipucá, El Salvador",earthquake,7.13,8.546,0.05,120,reviewed,us,us
+2025-05-14T20:13:24.200Z,-5.8972,-81.1057,10,5.2,mww,156,65,3.875,0.68,us,us7000pz8t,2025-07-25T17:06:15.040Z,"49 km SW of Sechura, Peru",earthquake,8.33,1.775,0.066,22,reviewed,us,us
+2025-05-16T05:17:22.115Z,-34.8714,-110.997,10,4.7,mb,38,156,31.641,0.56,us,us7000pzis,2025-07-25T17:06:16.040Z,"southern East Pacific Rise",earthquake,15.94,1.916,0.049,128,reviewed,us,us
+2025-05-16T19:15:12.359Z,-35.5066,-105.6565,10,4.9,mb,157,143,8.925,0.56,us,us7000pzpi,2025-07-25T17:06:17.040Z,"southern East Pacific Rise",earthquake,12.63,1.895,0.046,153,reviewed,us,us
+2025-05-17T08:01:04.539Z,-35.0762,-107.1542,10,5,mb,99,151,8.141,0.37,us,us7000pzt7,2025-07-25T17:06:17.040Z,"southern East Pacific Rise",earthquake,12.82,1.891,0.045,161,reviewed,us,us
+2025-05-17T10:22:14.394Z,-14.7608,-74.1437,101,5.9,mww,106,65,3.807,0.69,us,us7000pztw,2025-07-25T17:06:17.040Z,"5 km W of San Pedro, Peru",earthquake,8.63,1.943,0.04,61,reviewed,us,us
+2025-05-17T13:31:53.757Z,17.7113,-83.6415,10,4.6,mb,36,161,5.04,0.82,us,us7000pzup,2025-07-25T17:06:17.040Z,"222 km NNE of Barra Patuca, Honduras",earthquake,9.92,1.944,0.068,70,reviewed,us,us
+2025-05-18T00:10:30.386Z,9.0645,-81.4596,10,4.5,mb,48,113,1.605,0.85,us,us7000pzx6,2025-07-25T17:06:18.040Z,"38 km N of Loma Yuca, Panama",earthquake,5.88,1.91,0.11,24,reviewed,us,us
+2025-05-18T02:40:32.198Z,-53.1062,-47.1594,10,4.9,mb,31,116,6.448,1.07,us,us7000pzy6,2025-07-25T17:06:18.040Z,"South Atlantic Ocean",earthquake,12.95,1.855,0.125,20,reviewed,us,us
+2025-05-19T11:17:01.893Z,-35.7217,-102.9882,10,5.4,mww,110,70,24.503,0.79,us,us7000q053,2025-07-25T17:06:19.040Z,"southeast of Easter Island",earthquake,13.04,1.811,0.083,14,reviewed,us,us
+2025-05-19T22:27:47.535Z,-23.9974,-66.862,199.784,4.5,mb,28,69,1.595,0.83,us,us7000q08s,2025-07-25T17:06:20.040Z,"60 km WNW of San Antonio de los Cobres, Argentina",earthquake,10.64,8.5,0.119,21,reviewed,us,us
+2025-05-21T11:51:26.600Z,-23.1003,-114.9789,10,4.5,mb,23,171,40.191,0.56,us,us6000qi5p,2025-08-13T15:14:27.040Z,"Easter Island region",earthquake,18.19,1.939,0.115,22,reviewed,us,us
+2025-05-22T06:51:30.667Z,19.0152,-102.1122,107.464,4.8,mb,42,172,1.045,0.48,us,us7000q0r0,2025-08-13T15:14:30.040Z,"2 km WSW of Nueva Italia de Ruiz, Mexico",earthquake,8.91,6.408,0.04,196,reviewed,us,us
+2025-05-22T11:13:13.756Z,-9.0839,-79.1531,59.583,4.6,mb,52,155,3.672,0.93,us,us7000q0sn,2025-08-13T15:14:30.040Z,"56 km W of Puerto Santa, Peru",earthquake,10.24,8.648,0.046,143,reviewed,us,us
+2025-05-22T18:32:02.401Z,12.9288,-88.5923,67.918,5,mww,89,141,0.597,0.99,us,us7000q0vi,2025-08-13T15:14:30.040Z,"39 km S of Puerto El Triunfo, El Salvador",earthquake,4.96,4.802,0.062,25,reviewed,us,us
+2025-05-22T19:57:36.534Z,-9.4965,-74.8584,10,5.1,mb,61,101,3.151,0.55,us,us7000q0wc,2025-08-13T15:14:30.040Z,"19 km NE of Yuyapichis, Peru",earthquake,9.15,1.806,0.033,298,reviewed,us,us
+2025-05-23T04:56:45.663Z,3.3141,-77.507,35,4.8,mwr,53,101,2.413,0.92,us,us7000q10j,2025-08-13T15:14:30.040Z,"62 km NNE of Timbiquí, Colombia",earthquake,5.48,1.924,0.083,14,reviewed,us,us
+2025-05-23T13:50:08.839Z,-22.2016,-68.8202,120.811,4.5,mb,46,45,0.562,1.04,us,us7000q12c,2025-08-13T15:14:31.040Z,"30 km NNE of Calama, Chile",earthquake,3.56,4.877,0.096,32,reviewed,us,us
+2025-05-25T04:11:25.356Z,15.9807,-55.7288,10,4.9,mb,61,96,4.659,0.68,us,us7000q1cl,2025-08-13T15:14:32.040Z,"North Atlantic Ocean",earthquake,9.49,1.888,0.029,358,reviewed,us,us
+2025-05-26T03:50:25.655Z,-19.6168,-69.4505,105,5.7,mww,276,34,0.247,0.85,us,us7000q1h3,2025-08-13T15:14:32.040Z,"33 km S of Camiña, Chile",earthquake,5.77,1.778,0.041,58,reviewed,us,us
+2025-05-27T07:11:31.888Z,13.6429,-91.3666,35,4.5,mb,185,154,0.93,1.17,us,us7000q1ql,2025-08-13T15:14:33.040Z,"59 km SW of La Gomera, Guatemala",earthquake,9.07,1.942,0.027,393,reviewed,us,us
+2025-05-27T21:59:11.398Z,19.688,-109.194,10,5.8,mww,88,47,1.868,0.84,us,us6000qga6,2025-08-13T15:14:25.040Z,"Revilla Gigedo Islands region",earthquake,7.6,1.782,0.03,109,reviewed,us,us
+2025-05-28T01:30:37.701Z,19.5611,-109.1593,10,5.8,mww,94,96,6.93,0.83,us,us6000qgb5,2025-08-16T21:54:08.040Z,"Revilla Gigedo Islands region",earthquake,9.37,1.87,0.029,113,reviewed,us,us
+2025-05-28T01:57:44.758Z,-14.9242,-75.7626,35,5.1,mb,100,131,3.102,0.69,us,us6000qgb9,2025-08-16T21:54:08.040Z,"64 km WSW of Changuillo, Peru",earthquake,8.75,1.909,0.038,221,reviewed,us,us
+2025-05-28T09:01:39.229Z,19.7156,-109.3426,10,5.4,mww,143,107,1.761,0.72,us,us6000qgdb,2025-08-16T21:54:09.040Z,"Revilla Gigedo Islands region",earthquake,6.77,1.885,0.061,26,reviewed,us,us
+2025-05-28T09:14:39.771Z,11.4966,-87.1129,35,4.6,mb,114,175,1.066,0.74,us,us6000qgdh,2025-08-16T21:54:09.040Z,"72 km WSW of Masachapa, Nicaragua",earthquake,5.28,1.949,0.045,145,reviewed,us,us
+2025-05-28T14:34:19.236Z,-14.8801,-75.7267,37.337,5.1,mww,209,68,3.073,0.67,us,us6000qgf5,2025-08-16T21:54:09.040Z,"59 km WSW of Changuillo, Peru",earthquake,7.73,4.748,0.093,11,reviewed,us,us
+2025-05-28T23:11:36.450Z,-20.9301,-67.4047,187.696,4.6,mb,45,51,1.817,1.13,us,us6000qgja,2025-08-16T21:54:09.040Z,"79 km SW of Uyuni, Bolivia",earthquake,7.1,7.433,0.093,35,reviewed,us,us
+2025-05-29T08:39:55.275Z,-21.8039,-68.4989,124.019,4.6,mb,102,61,0.69,1.18,us,us6000qglj,2025-08-16T21:54:10.040Z,"68 km SSW of Ollagüe, Chile",earthquake,5.99,5.794,0.055,98,reviewed,us,us
+2025-05-29T16:27:04.634Z,13.0578,-89.0383,71.926,4.6,mb,69,129,0.659,0.96,us,us6000qgpv,2025-08-16T21:54:10.040Z,"48 km S of El Rosario, El Salvador",earthquake,5.6,6.733,0.041,178,reviewed,us,us
+2025-05-29T16:48:10.498Z,-21.3603,-66.7017,218.337,4.9,mww,73,49,2.094,0.96,us,us6000qgpx,2025-08-16T21:54:10.040Z,"68 km SW of Atocha, Bolivia",earthquake,8.29,6.171,0.073,18,reviewed,us,us
+2025-05-30T10:50:50.511Z,23.5239,-45.1242,10,4.5,mb,98,52,16.609,0.61,us,us6000qk3s,2025-08-16T21:54:18.040Z,"northern Mid-Atlantic Ridge",earthquake,11.02,1.904,0.052,111,reviewed,us,us
+2025-06-01T07:33:48.353Z,-32.0064,-69.265,118.123,4.5,mb,58,41,0.683,0.92,us,us6000qh7k,2025-08-16T21:54:12.040Z,"71 km SW of Villa Basilio Nievas, Argentina",earthquake,4.97,5.805,0.056,95,reviewed,us,us
+2025-06-02T23:54:28.427Z,16.5897,-93.93,132.014,4.6,mb,70,118,0.753,0.74,us,us6000qhix,2025-08-16T21:54:14.040Z,"6 km W of Pomposo Castellanos, Mexico",earthquake,5.92,5.95,0.039,198,reviewed,us,us
+2025-06-05T00:09:18.730Z,5.3502,-82.6724,10,5.6,mww,242,62,3.928,0.63,us,us6000qi0w,2025-08-20T16:08:55.040Z,"297 km S of Burica, Panama",earthquake,8.21,1.784,0.04,59,reviewed,us,us
+2025-06-05T03:26:21.403Z,27.6867,-102.7938,4,4.9,mww,115,44,1.176,0.69,us,us6000qi1q,2025-08-20T16:08:55.040Z,"56 km NW of Ocampo, Mexico",earthquake,4.13,1.846,0.063,24,reviewed,us,us
+2025-06-06T00:07:10.735Z,15.0734,-91.2919,192.348,4.5,mb,64,83,0.571,1.08,us,us6000qibj,2025-08-20T16:08:56.040Z,"6 km NE of Santa María Chiquimula, Guatemala",earthquake,5.85,5.225,0.044,152,reviewed,us,us
+2025-06-06T09:06:52.599Z,14.9325,-61.4045,150.42,4.5,mb,112,37,0.308,0.68,us,us6000qidh,2025-08-20T16:08:56.040Z,"31 km WNW of Basse-Pointe, Martinique",earthquake,6.25,5.699,0.035,235,reviewed,us,us
+2025-06-06T17:15:06.807Z,-26.639,-70.4039,75,6.4,mww,320,16,0.519,0.67,us,us6000qigd,2025-08-20T16:08:56.040Z,"45 km SW of Diego de Almagro, Chile",earthquake,6.38,1.804,0.036,73,reviewed,us,us
+2025-06-07T02:08:31.447Z,13.1213,-81.1784,10,5.1,mww,80,51,0.311,0.77,us,us6000qilg,2025-08-20T16:08:57.040Z,"33 km SE of Mountain, Colombia",earthquake,4.67,1.768,0.056,31,reviewed,us,us
+2025-06-07T02:34:58.690Z,-42.6422,-74.2493,36.411,4.5,mwr,44,148,1.847,1.13,us,us6000qiln,2025-08-20T16:08:57.040Z,"38 km W of Chonchi, Chile",earthquake,6.24,7.068,0.053,34,reviewed,us,us
+2025-06-07T04:06:32.240Z,8.6957,-83.2685,10,4.7,mwr,68,137,0.563,0.86,us,us6000qim8,2025-08-20T16:08:57.040Z,"19 km WNW of Golfito, Costa Rica",earthquake,5,1.87,0.086,13,reviewed,us,us
+2025-06-07T14:01:36.101Z,-21.0683,-68.9398,114.043,4.7,mb,98,46,0.512,0.83,us,us6000qiqd,2025-08-20T16:08:57.040Z,"73 km WNW of Ollagüe, Chile",earthquake,5.16,5.146,0.034,278,reviewed,us,us
+2025-06-08T08:39:07.105Z,16.9241,-85.5567,10,4.6,mb,93,152,3.296,0.75,us,us6000qiwx,2025-08-20T16:08:58.040Z,"61 km NNE of Savannah Bight, Honduras",earthquake,8.72,1.947,0.033,271,reviewed,us,us
+2025-06-08T13:08:05.797Z,4.4852,-73.1248,9,6.3,mww,163,21,1.245,0.89,us,us6000qixr,2026-08-28T21:49:59.026Z,"15 km NE of Paratebueno, Colombia",earthquake,7.45,1.738,0.032,96,reviewed,us,us
+2025-06-08T13:37:18.982Z,4.3802,-73.1981,10,4.7,mb,65,63,1.211,1.15,us,us6000qiy2,2025-08-20T16:08:58.040Z,"1 km ENE of Paratebueno, Colombia",earthquake,8.19,0.579,0.072,59,reviewed,us,us
+2025-06-08T16:30:58.151Z,4.4323,-73.328,10,4.9,mb,102,69,1.071,0.71,us,us6000qiys,2025-08-20T16:08:58.040Z,"8 km SSE of Medina, Colombia",earthquake,8.59,1.868,0.025,485,reviewed,us,us
+2025-06-08T17:45:12.875Z,4.3699,-73.2403,10,4.5,mb,59,62,1.176,0.7,us,us6000qizg,2025-08-20T16:08:58.040Z,"2 km WSW of Paratebueno, Colombia",earthquake,7.65,1.898,0.087,39,reviewed,us,us
+2025-06-08T19:46:14.879Z,-27.8354,-66.9033,147.458,4.7,mb,64,43,3.1,0.72,us,us6000qizy,2025-08-20T16:08:58.040Z,"26 km ESE of Londres, Argentina",earthquake,7.18,7.309,0.032,304,reviewed,us,us
+2025-06-08T22:43:22.289Z,4.5116,-73.0916,10,4.8,mb,53,106,1.269,0.86,us,us6000qj2c,2025-08-20T16:08:59.040Z,"15 km WSW of Barranca de Upía, Colombia",earthquake,4.54,1.846,0.044,158,reviewed,us,us
+2025-06-09T12:03:48.706Z,4.4519,-73.1153,10,4.5,mb,66,75,1.264,0.71,us,us7000q8gi,2025-08-20T16:09:02.040Z,"13 km NE of Paratebueno, Colombia",earthquake,7.16,1.897,0.073,54,reviewed,us,us
+2025-06-10T10:17:22.063Z,-31.7788,-69.3489,111.909,4.5,mwr,74,60,0.623,0.71,us,us6000qjc1,2025-08-20T16:09:00.040Z,"49 km S of Calingasta, Argentina",earthquake,4.96,4.248,0.062,25,reviewed,us,us
+2025-06-11T07:10:10.077Z,16.2678,-98.0991,20.402,4.8,mww,96,134,0.127,1.37,us,us6000qji4,2025-08-22T20:25:58.040Z,"7 km WNW of El Carrizo, Mexico",earthquake,3.69,4.284,0.098,10,reviewed,us,us
+2025-06-12T03:36:11.880Z,-6.3254,-79.9277,67.657,5,mb,75,130,3.892,0.79,us,us6000qjqv,2025-08-22T20:25:59.040Z,"13 km WNW of Jayanca, Peru",earthquake,10.97,5.918,0.029,387,reviewed,us,us
+2025-06-13T04:30:13.823Z,-36.4262,-111.0316,10,4.6,mb,12,177,33.015,0.5,us,us7000q93h,2025-08-22T20:26:04.040Z,"southern East Pacific Rise",earthquake,18.85,1.853,0.181,9,reviewed,us,us
+2025-06-13T14:25:09.074Z,-23.0448,-114.7045,10,4.6,mb,38,150,6.341,0.64,us,us7000q93t,2025-08-22T20:26:04.040Z,"Easter Island region",earthquake,6.18,1.905,0.094,34,reviewed,us,us
+2025-06-13T17:26:34.795Z,-22.8289,-112.3636,10,4.5,mb,93,68,5.085,0.59,us,us7000q93z,2025-08-22T20:26:04.040Z,"Easter Island region",earthquake,10.51,1.857,0.06,88,reviewed,us,us
+2025-06-13T18:29:07.113Z,-36.5407,-110.0689,10,4.5,mb,59,156,29.797,0.48,us,us7000q944,2025-08-22T20:26:04.040Z,"southern East Pacific Rise",earthquake,15.16,1.898,0.071,58,reviewed,us,us
+2025-06-14T00:38:43.253Z,-22.8542,-112.5302,10,4.5,mb,23,74,39.641,0.91,us,us7000q94c,2025-08-22T20:26:05.040Z,"Easter Island region",earthquake,12.65,1.846,0.144,15,reviewed,us,us
+2025-06-14T03:10:59.726Z,-36.397,-110.8137,10,5.7,mww,56,117,30.196,0.94,us,us6000qk7h,2025-08-22T20:26:00.040Z,"southern East Pacific Rise",earthquake,14.63,1.902,0.086,13,reviewed,us,us
+2025-06-14T03:31:36.618Z,-1.2913,-80.8907,10,4.6,mb,40,170,1.602,0.8,us,us6000qk7i,2025-08-22T20:26:00.040Z,"35 km W of Jipijapa, Ecuador",earthquake,8.13,1.924,0.07,62,reviewed,us,us
+2025-06-14T06:43:33.708Z,-36.5978,-110.5689,10,5.6,mww,76,158,30.75,0.52,us,us6000qk90,2025-08-22T20:26:00.040Z,"southern East Pacific Rise",earthquake,15.26,1.909,0.08,15,reviewed,us,us
+2025-06-14T08:14:25.374Z,-36.5405,-110.6876,10,5.4,mww,148,114,30.033,0.33,us,us6000qk9a,2025-08-22T20:26:00.040Z,"southern East Pacific Rise",earthquake,14.81,1.901,0.089,12,reviewed,us,us
+2025-06-14T19:16:15.974Z,-36.5332,-110.6034,10,5,mb,54,115,9.44,0.72,us,us6000qkc5,2025-08-22T20:26:01.040Z,"southern East Pacific Rise",earthquake,12.35,1.88,0.038,218,reviewed,us,us
+2025-06-15T05:42:39.232Z,-20.875,-66.7739,217.89,4.5,mb,44,66,2.347,1.02,us,us6000qke5,2025-08-22T20:26:01.040Z,"46 km S of Uyuni, Bolivia",earthquake,7.89,8.724,0.048,125,reviewed,us,us
+2025-06-15T06:02:54.738Z,-36.3787,-110.3703,10,4.5,mb,39,131,32.825,0.77,us,us7000q9iw,2025-08-22T20:26:05.040Z,"southern East Pacific Rise",earthquake,15.57,1.908,0.089,37,reviewed,us,us
+2025-06-15T07:04:11.012Z,11.1935,-87.1054,10,4.6,mb,38,190,1.267,0.91,us,us6000qkef,2025-08-22T20:26:01.040Z,"92 km SW of Masachapa, Nicaragua",earthquake,6.11,1.939,0.041,177,reviewed,us,us
+2025-06-15T16:35:29.241Z,-12.1764,-77.4434,40,5.6,mww,102,44,0.617,1.04,us,us6000qkg7,2026-11-01T21:54:26.070Z,"37 km WSW of Callao, Peru",earthquake,7.35,1.897,0.075,17,reviewed,us,us
+2025-06-15T17:31:03.307Z,-24.4489,-66.8963,170.88,5.2,mww,90,41,1.898,0.98,us,us6000qkge,2025-08-22T20:26:01.040Z,"63 km WSW of San Antonio de los Cobres, Argentina",earthquake,7.05,5.938,0.054,33,reviewed,us,us
+2025-06-16T07:44:58.933Z,-38.9228,-91.3771,10,4.5,mb,44,80,11.411,0.54,us,us7000q9kp,2025-08-22T20:26:05.040Z,"West Chile Rise",earthquake,13.11,1.889,0.084,42,reviewed,us,us
+2025-06-16T09:07:25.334Z,-23.028,-66.0735,241.227,4.6,mb,52,49,1.941,0.9,us,us6000qkjx,2025-08-22T20:26:02.040Z,"45 km WNW of El Aguilar, Argentina",earthquake,6.49,5.964,0.114,23,reviewed,us,us
+2025-06-16T12:34:54.595Z,-49.9573,-113.3065,10,4.9,mb,55,113,27.794,1.07,us,us6000qkky,2025-08-22T20:26:02.040Z,"southern East Pacific Rise",earthquake,15.54,1.908,0.078,52,reviewed,us,us
+2025-06-16T21:38:25.918Z,15.4975,-94.8874,38.665,4.9,mwr,62,127,1.945,0.86,us,us6000qkq2,2025-08-22T20:26:03.040Z,"79 km S of San Mateo del Mar, Mexico",earthquake,6.14,6.217,0.078,16,reviewed,us,us
+2025-06-17T02:46:26.793Z,-0.9126,-78.2111,10,5,mww,95,87,0.209,0.78,us,us6000qkr0,2025-08-22T20:26:03.040Z,"44 km ENE of San Miguel de Salcedo, Ecuador",earthquake,7.67,1.874,0.066,22,reviewed,us,us
+2025-06-17T14:44:06.654Z,-36.3897,-98.1644,10,5.1,mww,41,113,13.241,0.53,us,us7000q9t4,2025-08-22T20:26:06.040Z,"southeast of Easter Island",earthquake,9.82,1.693,0.089,12,reviewed,us,us
+2025-06-18T09:49:22.518Z,14.7728,-94.0883,9,5.8,mww,266,124,1.825,0.78,us,us6000qkzh,2025-09-02T21:23:37.040Z,"123 km SW of El Palmarcito, Mexico",earthquake,5.62,1.861,0.039,64,reviewed,us,us
+2025-06-18T10:07:19.944Z,14.8447,-94.114,10,4.7,mb,91,124,1.837,0.75,us,us6000qkzm,2025-09-02T21:23:37.040Z,"120 km SW of El Palmarcito, Mexico",earthquake,6.01,1.888,0.042,177,reviewed,us,us
+2025-06-18T11:57:24.407Z,13.0775,-88.5694,79.464,5.4,mww,143,133,0.457,0.99,us,us6000ql02,2025-09-02T21:23:37.040Z,"22 km S of Puerto El Triunfo, El Salvador",earthquake,5.98,5.732,0.055,32,reviewed,us,us
+2025-06-19T03:37:03.930Z,13.1197,-81.1436,10,4.8,mww,79,41,0.333,0.66,us,us6000ql63,2025-09-02T21:23:38.040Z,"36 km SE of Mountain, Colombia",earthquake,7.31,1.893,0.06,27,reviewed,us,us
+2025-06-19T06:08:22.488Z,-32.4483,-68.071,144.202,4.6,mb,57,72,1.034,0.59,us,us6000ql6l,2025-09-02T21:23:38.040Z,"79 km NNE of San Martín, Argentina",earthquake,6.39,6.884,0.098,31,reviewed,us,us
+2025-06-19T13:02:40.431Z,12.0909,-88.2878,10,4.7,mb,48,174,1.37,0.94,us,us6000ql7u,2025-09-02T21:23:38.040Z,"116 km SW of Jiquilillo, Nicaragua",earthquake,6.3,1.941,0.046,146,reviewed,us,us
+2025-06-20T10:01:23.207Z,14.075,-91.3428,76.758,4.6,mwr,147,164,0.525,0.55,us,us6000qlei,2025-09-02T21:23:39.040Z,"14 km SSW of Nueva Concepción, Guatemala",earthquake,3.27,5.839,0.08,15,reviewed,us,us
+2025-06-21T01:18:41.927Z,-13.0353,-74.503,76.246,4.6,mb,45,114,2.51,0.68,us,us6000qlju,2025-09-02T21:23:39.040Z,"6 km WSW of Julcamarca, Peru",earthquake,8.96,7.691,0.064,73,reviewed,us,us
+2025-06-21T19:18:48.533Z,-2.6158,-79.6742,49.966,5.2,mww,83,126,0.442,0.93,us,us6000qlnk,2025-09-02T21:23:40.040Z,"8 km NW of Naranjal, Ecuador",earthquake,8.01,5.104,0.073,18,reviewed,us,us
+2025-06-22T14:46:06.106Z,-31.6817,-69.3335,121.016,4.7,mb,52,41,0.582,0.81,us,us6000qlti,2025-09-02T21:23:40.040Z,"39 km SSE of Calingasta, Argentina",earthquake,5.1,5.376,0.047,137,reviewed,us,us
+2025-06-22T20:46:16.575Z,-21.7213,-68.8386,122.143,4.5,mb,27,38,0.382,0.63,us,us6000qlug,2025-09-02T21:23:41.040Z,"81 km SW of Ollagüe, Chile",earthquake,6.03,4.825,0.118,21,reviewed,us,us
+2025-06-23T09:18:46.390Z,4.5768,-73.2685,10,4.5,mb,12,112,1.082,1,us,us7000qapj,2025-09-02T21:23:46.040Z,"11 km NE of Medina, Colombia",earthquake,8.19,1.344,0.204,7,reviewed,us,us
+2025-06-23T13:06:02.703Z,-12.5691,-71.1653,10,4.7,mb,78,53,4.723,0.75,us,us6000qly4,2025-09-02T21:23:41.040Z,"36 km NE of Salvación, Peru",earthquake,8.58,1.808,0.047,140,reviewed,us,us
+2025-06-23T21:10:17.591Z,-23.8589,-67.7832,152.805,4.5,mb,24,73,0.973,1.07,us,us7000q89v,2025-09-02T21:23:42.040Z,"113 km SSE of San Pedro de Atacama, Chile",earthquake,7.71,7.8,0.135,16,reviewed,us,us
+2025-06-23T22:52:24.053Z,-8.8521,-74.5921,144.588,4.6,mb,136,104,2.175,0.74,us,us7000q8ai,2025-09-02T21:23:42.040Z,"15 km NE of Tournavista, Peru",earthquake,8.83,7.394,0.049,125,reviewed,us,us
+2025-06-24T00:21:09.050Z,-3.8526,-102.6551,10,4.6,mb,40,143,30.745,0.55,us,us7000qaw4,2025-09-02T21:23:47.040Z,"central East Pacific Rise",earthquake,14.43,1.764,0.093,35,reviewed,us,us
+2025-06-24T01:53:16.206Z,-29.2746,-68.3171,51.587,4.8,mww,101,28,1.698,0.46,us,us7000q8bc,2025-09-02T21:23:42.040Z,"58 km S of Vinchina, Argentina",earthquake,6.64,5.558,0.098,10,reviewed,us,us
+2025-06-24T02:45:43.620Z,19.2245,-68.1103,68,5.7,mw,26,189,0.7606,0.62,pr,pr2025175000,2026-06-24T02:55:49.004Z,"77 km NNE of Punta Cana, Dominican Republic",earthquake,2.52,5.97,0.02,8,reviewed,pr,pr
+2025-06-24T22:49:04.884Z,-21.3096,-67.1753,192.127,4.6,mb,51,62,1.881,0.68,us,us7000q8js,2025-09-02T21:23:44.040Z,"100 km SSW of Uyuni, Bolivia",earthquake,7.4,6.957,0.052,109,reviewed,us,us
+2025-06-27T06:31:53.768Z,-2.1982,-80.0324,61.56,4.7,mb,54,142,0.477,1.11,us,us7000q91v,2025-09-04T20:40:00.040Z,"3 km WSW of Santa Lucía, Ecuador",earthquake,5.7,6.304,0.038,204,reviewed,us,us
+2025-06-28T05:41:50.041Z,14.7315,-94.1948,10,4.5,mb,148,155,2.115,0.64,us,us7000q9ai,2025-09-04T20:40:00.040Z,"135 km SW of El Palmarcito, Mexico",earthquake,7.88,1.91,0.047,132,reviewed,us,us
+2025-06-28T05:47:49.587Z,14.683,-94.2466,10,4.7,mb,143,156,1.993,1.15,us,us7000q9aj,2025-09-04T20:40:00.040Z,"142 km SW of El Palmarcito, Mexico",earthquake,6.09,1.899,0.032,301,reviewed,us,us
+2025-06-28T09:58:40.077Z,-29.7175,-71.2545,50.446,4.8,mb,50,123,0.201,0.7,us,us7000q9cc,2025-12-15T09:29:11.026Z,"20 km N of La Serena, Chile",earthquake,3.34,5.935,0.032,296,reviewed,us,us
+2025-06-28T19:35:22.701Z,13.7159,-90.8717,66.31,5,mww,63,80,0.888,0.99,us,us7000q9e7,2025-09-04T20:40:01.040Z,"24 km SSW of Puerto San José, Guatemala",earthquake,6.19,5.363,0.05,38,reviewed,us,us
+2025-06-29T05:46:35.266Z,3.864,-82.6341,10,5.1,mww,74,144,4.564,0.64,us,us7000q9h4,2025-09-04T20:40:01.040Z,"south of Panama",earthquake,10.24,1.908,0.053,34,reviewed,us,us
+2025-06-29T11:37:42.024Z,11.2303,-85.6205,184.702,4.5,mb,71,134,0.463,0.81,us,us7000q9ic,2025-09-04T20:40:02.040Z,"12 km WNW of Cárdenas, Nicaragua",earthquake,7.85,6.014,0.05,118,reviewed,us,us
+2025-06-30T08:12:28.959Z,-31.9438,-71.342,49.072,4.5,mb,80,128,0.327,0.65,us,us7000q9pn,2025-09-04T20:40:02.040Z,"38 km SSW of Illapel, Chile",earthquake,4.35,6.369,0.072,57,reviewed,us,us
+2025-06-30T08:44:08.122Z,-12.7592,-73.9049,84.212,4.5,mb,64,93,2.97,0.71,us,us7000q9pv,2025-09-04T20:40:02.040Z,"12 km S of Ayna, Peru",earthquake,4.66,7.533,0.071,58,reviewed,us,us
+2025-07-01T19:44:13.317Z,-30.8453,-71.233,59.005,4.5,mb,53,105,0.386,0.77,us,us7000qa1z,2025-09-04T20:40:04.040Z,"27 km S of Ovalle, Chile",earthquake,4.26,4.29,0.125,19,reviewed,us,us
+2025-07-02T01:39:39.205Z,-33.6025,-72.5628,10,5.5,mww,91,132,0.793,1.09,us,us7000qa3y,2025-09-12T16:23:04.040Z,"88 km W of San Antonio, Chile",earthquake,4.13,1.824,0.071,19,reviewed,us,us
+2025-07-02T23:13:33.183Z,26.9904,-44.3588,10,4.5,mb,36,131,21.984,0.49,us,us7000qc3x,2025-09-12T16:23:05.040Z,"northern Mid-Atlantic Ridge",earthquake,13.18,1.914,0.102,28,reviewed,us,us
+2025-07-03T05:41:43.206Z,-21.3567,-67.2971,194.757,5.4,mww,121,44,1.786,1.11,us,us7000qad7,2025-09-12T16:23:06.040Z,"100 km E of Ollagüe, Chile",earthquake,8.22,5.792,0.05,38,reviewed,us,us
+2025-07-03T06:13:57.017Z,-27.2389,-63.2084,552.378,5,mb,123,45,5.201,0.75,us,us7000qade,2025-09-12T16:23:06.040Z,"23 km S of El Hoyo, Argentina",earthquake,11.82,8.309,0.042,178,reviewed,us,us
+2025-07-03T22:42:57.095Z,-20.6062,-66.723,231.896,4.6,mb,54,43,2.326,1.04,us,us7000qajk,2025-09-12T16:23:06.040Z,"19 km SSE of Uyuni, Bolivia",earthquake,7.84,7.393,0.057,92,reviewed,us,us
+2025-07-04T05:31:11.331Z,-23.207,-67.8723,135.65,4.5,mb,41,83,0.38,0.9,us,us7000qal4,2025-09-12T16:23:07.040Z,"47 km SE of San Pedro de Atacama, Chile",earthquake,9.22,4.477,0.053,103,reviewed,us,us
+2025-07-04T08:55:11.713Z,-14.5639,-76.5587,10,5,mww,51,153,2.576,1.06,us,us7000qalz,2025-09-12T16:23:07.040Z,"83 km SSW of Paracas, Peru",earthquake,9.38,1.897,0.093,11,reviewed,us,us
+2025-07-05T14:47:33.593Z,-24.8235,-70.2634,61.143,4.5,mwr,33,134,0.698,0.91,us,us7000qaud,2025-09-12T16:23:08.040Z,"68 km NNE of Taltal, Chile",earthquake,6.45,6.048,0.055,32,reviewed,us,us
+2025-07-06T11:27:43.745Z,-5.5489,-77.0114,10,5.1,mww,138,55,3.794,0.73,us,us7000qazs,2025-09-12T16:23:09.040Z,"53 km N of Moyobamba, Peru",earthquake,7.9,1.747,0.089,12,reviewed,us,us
+2025-07-06T19:59:59.379Z,9.6741,-84.2519,43.795,4.7,mwr,68,119,0.252,0.97,us,us7000qb1x,2025-09-12T16:23:10.040Z,"7 km SSW of Tejar, Costa Rica",earthquake,4.41,4.113,0.061,26,reviewed,us,us
+2025-07-07T17:18:36.028Z,-19.2936,-66.8751,245.363,4.5,mb,59,57,2.219,0.81,us,us7000qb7e,2025-09-12T16:23:11.040Z,"44 km SSW of Challapata, Bolivia",earthquake,8.04,7.016,0.039,190,reviewed,us,us
+2025-07-07T19:45:48.888Z,7.7293,-37.0934,10,4.8,mb,59,109,13.519,0.67,us,us7000qb85,2025-09-12T16:23:11.040Z,"central Mid-Atlantic Ridge",earthquake,8.92,1.88,0.061,83,reviewed,us,us
+2025-07-07T23:30:58.260Z,-15.9149,-69.6124,222.783,4.7,mb,67,104,1.472,0.87,us,us7000qb8z,2025-09-12T16:23:11.040Z,"18 km SSE of Taquile, Peru",earthquake,9.5,5.559,0.029,361,reviewed,us,us
+2025-07-08T11:40:06.707Z,-13.6775,-76.4345,47.252,5,mb,103,137,1.726,0.7,us,us7000qbba,2025-09-12T16:23:12.040Z,"25 km W of Pisco, Peru",earthquake,6.85,7.287,0.03,367,reviewed,us,us
+2025-07-08T17:36:09.023Z,0.8665,-79.7091,42.703,4.6,mb,119,57,0.96,0.85,us,us7000qbe7,2025-09-12T16:23:12.040Z,"11 km SSW of Esmeraldas, Ecuador",earthquake,6.84,2.698,0.058,89,reviewed,us,us
+2025-07-08T21:11:30.114Z,14.4566,-90.6756,10,4.8,mww,55,69,0.188,0.57,us,us7000qbfm,2025-09-12T16:23:12.040Z,"4 km WSW of Amatitlán, Guatemala",earthquake,4.37,1.57,0.073,18,reviewed,us,us
+2025-07-08T21:32:53.740Z,-14.762,-75.4116,53.337,4.5,mb,20,137,3.089,0.47,us,us7000qbfs,2025-09-12T16:23:12.040Z,"22 km WSW of Changuillo, Peru",earthquake,8.63,8.798,0.115,22,reviewed,us,us
+2025-07-08T21:41:31.063Z,14.4503,-90.6483,10,5.7,mww,124,39,0.167,0.55,us,us7000qbfv,2026-09-12T02:34:47.010Z,"3 km SSW of Amatitlán, Guatemala",earthquake,5.44,1.778,0.056,31,reviewed,us,us
+2025-07-08T21:54:18.996Z,14.4503,-90.7496,5.39,4.8,mb,59,97,0.257,0.52,us,us7000qbfw,2025-09-12T16:23:12.040Z,"6 km SW of Santa María de Jesús, Guatemala",earthquake,5.46,5.045,0.05,125,reviewed,us,us
+2025-07-09T19:11:59.442Z,-27.1666,-63.3263,575.164,5.2,mww,151,30,5.424,0.78,us,us7000qbn2,2025-09-20T22:27:50.040Z,"17 km SSW of El Hoyo, Argentina",earthquake,10.15,5.29,0.086,13,reviewed,us,us
+2025-07-10T09:26:05.437Z,-18.9676,-69.059,122.615,5,mww,105,38,0.709,1.41,us,us7000qbrz,2026-01-30T19:55:13.286Z,"54 km NE of Camiña, Chile",earthquake,5.68,3.019,0.066,22,reviewed,us,us
+2025-07-10T09:46:09.623Z,-5.8278,-50.5412,10,4.6,mb,29,70,0.799,1.03,us,us6000qu6v,2025-09-20T22:27:05.040Z,"75 km WNW of Parauapebas, Brazil",earthquake,4.13,1.902,0.078,49,reviewed,us,us
+2025-07-10T13:19:21.997Z,15.7167,-93.8596,81.638,5,mww,70,85,1.616,0.78,us,us7000qbsz,2025-11-28T20:41:32.690Z,"25 km SW of Doctor Belisario Dom?nguez (La Barra), Mexico",earthquake,6.24,5.844,0.046,45,reviewed,us,us
+2025-07-10T14:38:29.261Z,14.0764,-90.2605,150.201,4.8,mww,55,88,0.498,1.1,us,us7000qbuf,2025-11-28T20:42:15.377Z,"1 km SE of San Juan Tecuaco, Guatemala",earthquake,7.29,5.203,0.071,19,reviewed,us,us
+2025-07-11T17:18:49.405Z,-10.6655,-74.9361,35,4.6,mb,84,63,2.285,0.82,us,us7000qc4v,2025-11-28T20:54:07.777Z,"28 km NNW of Santa Rosa, Peru",earthquake,6.32,1.843,0.069,66,reviewed,us,us
+2025-07-12T06:52:33.631Z,-32.1158,-68.3992,126.63,4.9,mb,201,42,0.614,0.6,us,us7000qc7z,2025-11-28T20:58:35.107Z,"Mendoza, Argentina",earthquake,7.1,5.814,0.038,214,reviewed,us,us
+2025-07-13T05:56:58.916Z,-24.1879,-66.7496,182.238,5,mb,75,48,1.798,1.11,us,us7000qcd6,2025-11-28T21:03:51.047Z,"43 km W of San Antonio de los Cobres, Argentina",earthquake,8.94,6.031,0.022,663,reviewed,us,us
+2025-07-13T08:51:49.675Z,10.8128,-86.6771,10,4.6,mb,47,178,1.328,1.01,us,us7000qcdn,2025-11-28T21:04:31.820Z,"100 km WSW of San Juan del Sur, Nicaragua",earthquake,7.23,1.931,0.039,196,reviewed,us,us
+2025-07-13T12:28:20.722Z,7.065,-34.181,10,4.7,mb,70,62,12.921,0.61,us,us7000qcep,2025-11-28T21:06:10.592Z,"central Mid-Atlantic Ridge",earthquake,11.29,1.875,0.051,118,reviewed,us,us
+2025-07-13T20:10:59.456Z,-22.5717,-67.6221,164.474,4.5,mb,60,41,0.638,0.76,us,us7000qcgs,2025-11-28T21:08:09.319Z,"70 km ENE of San Pedro de Atacama, Chile",earthquake,6.42,4.954,0.064,71,reviewed,us,us
+2025-07-14T17:16:49.051Z,6.1706,-82.7372,10,6.2,mww,108,84,3.113,0.72,us,us7000qclp,2025-11-28T21:14:11.510Z,"206 km S of Burica, Panama",earthquake,5.57,1.87,0.033,89,reviewed,us,us
+2025-07-14T17:44:35.717Z,-13.3198,-111.7371,10,5.1,mb,94,158,13.919,0.58,us,us7000qcmt,2025-11-28T21:14:32.543Z,"central East Pacific Rise",earthquake,13.96,1.917,0.057,100,reviewed,us,us
+2025-07-14T19:37:04.482Z,-17.7979,-70.1269,112.26,4.6,mb,61,120,0.605,0.71,us,us7000qcn7,2025-11-28T21:14:51.997Z,"17 km NNE of Calana, Peru",earthquake,8.48,5.484,0.067,68,reviewed,us,us
+2025-07-15T21:53:50.965Z,-24.31,-67.2445,187.979,4.5,mb,23,67,1.601,0.73,us,us7000qcvy,2025-11-28T21:23:07.583Z,"94 km W of San Antonio de los Cobres, Argentina",earthquake,10.94,10.213,0.128,18,reviewed,us,us
+2025-07-16T12:42:47.470Z,-28.1395,-70.8273,60.1,4.7,mwr,103,68,0.227,0.69,us,us7000qcz9,2025-10-03T18:42:21.040Z,"48 km N of Vallenar, Chile",earthquake,5.31,5.16,0.071,19,reviewed,us,us
+2025-07-17T20:31:30.957Z,-24.2908,-69.552,83.535,5.1,mww,79,89,0.869,1.1,us,us7000qdaj,2025-10-03T18:42:31.040Z,"111 km SE of Antofagasta, Chile",earthquake,2.4,5.361,0.073,18,reviewed,us,us
+2025-07-18T06:49:17.349Z,13.0165,-90.9706,10,5.1,mww,71,158,1.455,1.27,us,us7000qdd4,2025-10-03T18:42:33.040Z,"102 km S of Puerto San José, Guatemala",earthquake,6.99,1.899,0.045,47,reviewed,us,us
+2025-07-18T16:16:42.915Z,-27.8088,-66.3085,143.072,4.7,mb,51,46,3.619,0.72,us,us7000qdgt,2025-10-03T18:42:35.040Z,"25 km S of Andalgalá, Argentina",earthquake,7.8,6.782,0.043,162,reviewed,us,us
+2025-07-18T23:19:26.678Z,14.1458,-93.0676,10,4.9,mww,91,156,1.258,1.34,us,us7000qdkj,2025-10-03T18:42:36.040Z,"94 km SW of Puerto Madero, Mexico",earthquake,6.53,1.938,0.071,19,reviewed,us,us
+2025-07-19T03:18:14.007Z,14.1868,-92.9772,10,4.9,mww,64,142,1.426,1.16,us,us7000qdlf,2025-10-03T18:42:37.040Z,"84 km SW of Puerto Madero, Mexico",earthquake,7.57,1.904,0.058,29,reviewed,us,us
+2025-07-19T14:41:08.722Z,14.8244,-94.1944,35.789,4.5,mb,46,133,1.917,0.92,us,us7000qdtw,2025-10-03T18:42:52.040Z,"126 km SSW of Manuel Ávila Camacho (Ponte Duro), Mexico",earthquake,6.59,7.995,0.039,196,reviewed,us,us
+2025-07-19T15:28:45.340Z,8.515,-102.8357,10,5.4,mww,299,36,9.907,0.64,us,us7000qdu5,2025-10-03T18:42:52.040Z,"northern East Pacific Rise",earthquake,9.58,1.653,0.05,39,reviewed,us,us
+2025-07-19T15:55:07.768Z,8.3465,-103.0158,10,5.6,mww,293,33,10.133,0.69,us,us7000qdue,2025-10-03T18:42:52.040Z,"northern East Pacific Rise",earthquake,9.63,1.757,0.052,35,reviewed,us,us
+2025-07-19T21:26:39.667Z,8.2601,-102.9954,10,5.2,mww,75,197,11.448,1.09,us,us7000qdw8,2025-10-03T18:42:53.040Z,"northern East Pacific Rise",earthquake,12.85,1.948,0.08,15,reviewed,us,us
+2025-07-20T02:43:12.565Z,-46.2484,-75.5636,10,4.5,mb,29,141,1.809,0.89,us,us7000qdx9,2025-10-03T18:42:54.040Z,"230 km WSW of Puerto Chacabuco, Chile",earthquake,6.87,1.913,0.118,21,reviewed,us,us
+2025-07-20T05:14:00.002Z,13.2889,-90.9944,11.649,4.5,mb,128,88,1.326,0.96,us,us7000qdxq,2025-10-03T18:42:55.040Z,"73 km SSW of Puerto San José, Guatemala",earthquake,6.99,4.389,0.038,207,reviewed,us,us
+2025-07-20T08:31:00.521Z,-29.2558,-112.2399,10,5.2,mb,171,114,3.328,0.63,us,us7000qdzs,2025-10-03T18:42:58.040Z,"Easter Island region",earthquake,12.21,1.888,0.034,281,reviewed,us,us
+2025-07-20T12:36:23.768Z,-22.8648,-68.8907,102.385,4.5,mb,48,68,0.662,0.88,us,us7000qe1a,2025-10-03T18:43:00.040Z,"45 km S of Calama, Chile",earthquake,4.86,6.228,0.063,75,reviewed,us,us
+2025-07-21T01:37:05.666Z,-19.5757,-68.9497,122.804,4.5,mb,27,63,0.248,0.97,us,us7000qe64,2025-10-03T18:43:08.040Z,"46 km SW of Colchane, Chile",earthquake,3.94,4.324,0.14,15,reviewed,us,us
+2025-07-21T02:55:57.753Z,15.5563,-47.1137,10,4.5,mb,29,149,11.717,0.5,us,us6000qy9l,2025-10-03T18:41:52.040Z,"northern Mid-Atlantic Ridge",earthquake,14.71,1.943,0.128,18,reviewed,us,us
+2025-07-21T16:03:34.200Z,-41.195,-89.1036,10,4.8,mb,89,141,12.049,0.47,us,us6000qtwe,2025-10-03T18:41:22.040Z,"southeast of Easter Island",earthquake,10.77,1.88,0.043,167,reviewed,us,us
+2025-07-22T23:22:04.960Z,-28.9838,-112.3195,10,4.6,mb,23,153,3.222,0.61,us,us6000qyji,2025-10-03T18:42:01.040Z,"Easter Island region",earthquake,7.96,1.923,0.129,18,reviewed,us,us
+2025-07-23T15:25:36.719Z,-21.4368,-66.7089,226.33,4.7,mb,114,55,2.032,1.13,us,us6000qudg,2025-10-11T20:57:03.040Z,"75 km SW of Atocha, Bolivia",earthquake,7.55,6.974,0.041,178,reviewed,us,us
+2025-07-24T00:46:20.620Z,-22.1968,-68.648,106.106,5.2,mww,174,70,0.68,0.69,us,us6000quiv,2025-10-11T20:57:05.040Z,"40 km NE of Calama, Chile",earthquake,5.97,4.616,0.068,21,reviewed,us,us
+2025-07-25T09:38:27.818Z,15.179,-45.7693,10,4.8,mb,123,47,12.075,0.45,us,us6000qv0j,2025-10-11T20:57:12.040Z,"northern Mid-Atlantic Ridge",earthquake,8.28,1.849,0.042,174,reviewed,us,us
+2025-07-27T03:06:55.199Z,12.4439,-88.7541,35,4.8,mb,50,166,1.102,0.95,us,us6000qvf2,2025-10-11T20:57:20.040Z,"95 km SSW of Puerto El Triunfo, El Salvador",earthquake,6.74,1.604,0.03,341,reviewed,us,us
+2025-07-27T04:11:40.629Z,-26.8262,-71.0132,22.223,4.7,mwr,75,140,0.332,1.04,us,us6000qvfe,2025-10-11T20:57:20.040Z,"90 km NW of Copiapó, Chile",earthquake,3.09,4.587,0.036,75,reviewed,us,us
+2025-07-27T08:03:30.143Z,-20.7057,-68.7581,128.91,4.5,mb,25,61,0.673,0.88,us,us6000qvgf,2025-10-11T20:57:22.040Z,"77 km NW of Ollagüe, Chile",earthquake,6.5,6.241,0.115,22,reviewed,us,us
+2025-07-27T10:37:03.405Z,-29.2807,-71.833,18.954,4.6,mwr,86,133,0.82,0.87,us,us6000qvh8,2025-10-11T20:57:22.040Z,"88 km NNW of Coquimbo, Chile",earthquake,3.82,3.524,0.048,42,reviewed,us,us
+2025-07-28T20:55:23.299Z,11.1451,-86.7945,44.034,4.9,mb,80,141,1.132,0.63,us,us6000qvrw,2025-10-11T20:57:28.040Z,"77 km SSW of Masachapa, Nicaragua",earthquake,6.3,8.063,0.025,504,reviewed,us,us
+2025-07-29T01:43:03.541Z,-31.7668,-69.7166,113.316,4.5,mb,46,61,0.919,0.95,us,us6000qvuz,2025-10-11T20:57:29.040Z,"55 km SSW of Calingasta, Argentina",earthquake,4.59,6.758,0.125,19,reviewed,us,us
+2025-07-29T07:18:04.171Z,13.967,-92.5853,22.359,4.6,mb,71,157,1.158,1.25,us,us6000qvw8,2025-10-11T20:57:31.040Z,"73 km SW of Ocós, Guatemala",earthquake,6.19,7.071,0.03,329,reviewed,us,us
+2025-07-29T20:36:13.084Z,-23.7033,-66.7788,195.353,4.5,mb,57,60,1.488,0.81,us,us6000qw4s,2025-10-11T20:57:34.040Z,"73 km NW of San Antonio de los Cobres, Argentina",earthquake,8.48,6.028,0.108,25,reviewed,us,us
+2025-07-29T21:21:47.885Z,14.0993,-89.791,11.913,5.6,mww,110,61,0.196,0.55,us,us6000qw58,2025-10-11T20:57:34.040Z,"4 km WNW of Jerez, Guatemala",earthquake,7.38,3.615,0.078,16,reviewed,us,us
+2025-07-29T21:25:23.916Z,14.0663,-89.8711,10,5.7,mww,126,38,0.186,0.81,us,us6000qw59,2025-10-11T20:57:34.040Z,"6 km SE of Comapa, Guatemala",earthquake,7.3,0.967,0.044,50,reviewed,us,us
+2025-07-29T21:42:26.973Z,14.0639,-89.9381,10,4.8,mb,62,60,0.222,0.39,us,us6000qw5c,2025-10-11T20:57:34.040Z,"5 km SSW of Comapa, Guatemala",earthquake,4.3,1.818,0.045,155,reviewed,us,us
+2025-07-29T23:05:21.056Z,14.0537,-89.8537,10,5.2,mww,99,60,0.167,0.65,us,us6000qw5x,2025-10-11T20:57:35.040Z,"9 km SE of Comapa, Guatemala",earthquake,4.46,1.777,0.059,28,reviewed,us,us
+2025-07-30T03:49:14.275Z,-17.4206,-69.4571,168.518,4.7,mb,66,97,0.169,0.79,us,us6000qw9m,2025-10-17T22:51:42.040Z,"61 km ENE of Estique, Peru",earthquake,7.37,4.112,0.031,311,reviewed,us,us
+2025-07-30T12:32:07.141Z,-24.0951,-66.7639,192.487,4.7,mb,90,58,1.727,1.1,us,us6000qwh7,2025-10-17T22:51:42.040Z,"47 km WNW of San Antonio de los Cobres, Argentina",earthquake,9.25,6.916,0.033,275,reviewed,us,us
+2025-08-01T18:32:31.086Z,12.1239,-86.6872,121.963,4.8,mb,139,147,0.43,0.82,us,us6000qxg4,2025-10-17T22:51:42.040Z,"20 km SW of Nagarote, Nicaragua",earthquake,6.03,5.266,0.043,165,reviewed,us,us
+2025-08-01T19:33:11.811Z,10.3608,-84.4112,117.228,4.8,mb,128,84,0.463,1.02,us,us6000qxhc,2025-10-17T22:51:42.040Z,"4 km NNE of Quesada, Costa Rica",earthquake,4.9,3.699,0.03,342,reviewed,us,us
+2025-08-01T20:30:34.544Z,-23.1525,-114.2437,10,4.5,mb,27,154,43.799,0.51,us,us6000r34n,2025-10-17T22:51:42.040Z,"Easter Island region",earthquake,19.82,1.92,0.106,27,reviewed,us,us
+2025-08-01T22:03:21.715Z,-21.6202,-68.7253,107.557,4.5,mb,23,70,0.511,0.85,us,us6000qxj0,2025-10-17T22:51:42.040Z,"65 km SW of Ollagüe, Chile",earthquake,6.08,5.583,0.15,13,reviewed,us,us
+2025-08-01T23:52:30.935Z,10.7143,-62.8249,109.287,4.7,mb,60,84,1.818,0.97,us,us6000qxjl,2025-10-17T22:51:42.040Z,"16 km N of Yaguaraparo, Venezuela",earthquake,9.83,7.775,0.035,246,reviewed,us,us
+2025-08-02T17:58:45.419Z,17.1124,-96.2645,62.566,5.8,mww,275,42,0.45,0.93,us,us6000qxpd,2025-10-17T22:51:42.040Z,"4 km S of Xagacía, Mexico",earthquake,4.68,3.909,0.034,82,reviewed,us,us
+2025-08-03T11:42:52.497Z,-9.183,-71.2911,481.669,5,mb,142,37,2.01,0.96,us,us6000qxuq,2025-10-17T22:51:42.040Z,"126 km SSW of Tarauacá, Brazil",earthquake,10.5,6.15,0.019,896,reviewed,us,us
+2025-08-04T23:06:49.409Z,12.2091,-87.6562,35,4.6,mb,192,137,1.411,0.82,us,us6000qy49,2025-10-17T22:51:42.040Z,"60 km WSW of Corinto, Nicaragua",earthquake,7.17,1.936,0.042,173,reviewed,us,us
+2025-08-05T04:59:07.633Z,-21.9866,-68.6449,104.358,4.6,mwr,49,63,0.586,0.89,us,us6000qy6e,2025-10-17T22:51:42.040Z,"59 km NNE of Calama, Chile",earthquake,5.6,5.045,0.078,16,reviewed,us,us
+2025-08-05T06:02:47.085Z,-38.6796,-74.9114,10,4.5,mb,29,148,1.663,0.73,us,us6000qy6n,2025-10-17T22:51:42.040Z,"152 km W of Carahue, Chile",earthquake,9.64,1.921,0.139,15,reviewed,us,us
+2025-08-05T09:23:51.280Z,18.1665,-68.3226,168,5.7,ml,29,184,0.3523,0.46,pr,pr2025217000,2025-10-17T22:51:42.040Z,"38 km SE of Boca de Yuma, Dominican Republic",earthquake,4.76,1.86,0.12,23,reviewed,pr,pr
+2025-08-06T14:09:05.584Z,12.6049,-89.8876,10,4.5,mb,96,179,1.294,0.6,us,us6000qyld,2025-10-25T13:40:28.040Z,"109 km S of Acajutla, El Salvador",earthquake,6.06,1.959,0.053,103,reviewed,us,us
+2025-08-06T16:40:42.557Z,-23.9343,-66.7161,195.058,4.5,mb,31,58,1.662,0.92,us,us6000qymz,2025-10-25T13:40:29.040Z,"51 km NW of San Antonio de los Cobres, Argentina",earthquake,4.69,8.338,0.121,20,reviewed,us,us
+2025-08-06T22:40:18.913Z,-41.2658,-88.2075,10,4.6,mb,35,149,13.352,0.34,us,us7000qry6,2025-10-25T13:40:29.040Z,"West Chile Rise",earthquake,14.84,1.688,0.097,32,reviewed,us,us
+2025-08-07T02:10:19.385Z,-41.6242,-83.5423,10,4.6,mb,29,139,9.837,0.97,us,us7000qt1k,2025-10-25T13:40:30.040Z,"West Chile Rise",earthquake,6.97,1.923,0.105,27,reviewed,us,us
+2025-08-07T02:12:45.129Z,-41.7988,-83.9195,10,5.3,mb,59,138,10.123,0.93,us,us6000qys2,2025-10-25T13:40:30.040Z,"West Chile Rise",earthquake,8.17,1.771,0.037,240,reviewed,us,us
+2025-08-08T00:31:47.803Z,2.5724,-79.7378,10,4.9,mww,47,139,1.552,0.92,us,us6000qyzv,2025-10-25T13:40:31.040Z,"133 km WNW of Salahonda, Colombia",earthquake,7.01,1.69,0.069,20,reviewed,us,us
+2025-08-08T01:24:04.764Z,12.4011,-55.7232,10,4.5,mb,35,129,3.814,0.99,us,us7000qta6,2025-10-25T13:40:31.040Z,"North Atlantic Ocean",earthquake,12.29,1.938,0.115,22,reviewed,us,us
+2025-08-08T18:02:20.314Z,-24.2075,-67.2333,169.312,4.7,mb,39,66,1.521,0.94,us,us6000qz7k,2025-10-25T13:40:33.040Z,"92 km W of San Antonio de los Cobres, Argentina",earthquake,7.98,7.148,0.121,21,reviewed,us,us
+2025-08-09T00:04:30.489Z,-24.1663,-115.4342,10,4.5,mb,35,164,39.546,0.9,us,us6000r03k,2025-10-25T13:40:34.040Z,"southern East Pacific Rise",earthquake,15.12,1.91,0.094,33,reviewed,us,us
+2025-08-09T04:44:08.869Z,-7.6841,-74.7589,153.529,4.5,mb,28,113,2.036,1.13,us,us6000qzex,2025-10-25T13:40:34.040Z,"48 km SE of Contamana, Peru",earthquake,9.02,9.186,0.106,26,reviewed,us,us
+2025-08-09T20:40:57.876Z,13.48,-92.3994,9,5.9,mww,128,86,1.35,0.99,us,us6000qzin,2025-10-25T13:40:36.040Z,"104 km SSW of Champerico, Guatemala",earthquake,7.43,1.861,0.031,99,reviewed,us,us
+2025-08-10T06:14:29.699Z,13.4243,-92.402,10,4.6,mb,44,233,1.396,0.98,us,us6000qzkr,2025-10-25T13:40:37.040Z,"109 km SSW of Champerico, Guatemala",earthquake,10.16,1.985,0.036,227,reviewed,us,us
+2025-08-10T14:31:58.255Z,13.6674,-92.347,10,4.6,mb,41,181,1.173,0.97,us,us6000qzn0,2025-10-25T13:40:38.040Z,"83 km SW of Champerico, Guatemala",earthquake,8.81,1.955,0.04,188,reviewed,us,us
+2025-08-10T16:59:52.617Z,-11.7076,-90.5634,10,4.5,mb,19,156,10.965,0.6,us,us7000qtua,2025-10-25T13:40:38.040Z,"southeast of the Galapagos Islands",earthquake,9.1,1.922,0.097,31,reviewed,us,us
+2025-08-10T20:37:49.849Z,13.5682,-92.4025,10,4.7,mb,59,164,1.283,0.83,us,us6000qzpg,2025-10-25T13:40:38.040Z,"96 km SSW of Champerico, Guatemala",earthquake,7.69,1.925,0.031,305,reviewed,us,us
+2025-08-10T21:49:44.867Z,13.5155,-92.4205,10,4.5,mb,44,177,1.334,0.88,us,us6000qzpn,2025-10-25T13:40:39.040Z,"102 km SSW of Champerico, Guatemala",earthquake,7.71,1.958,0.041,178,reviewed,us,us
+2025-08-11T00:16:32.147Z,4.3578,-76.1928,150.107,4.7,mww,74,106,1.927,0.87,us,us6000qzq9,2025-10-25T13:40:39.040Z,"2 km NNW of Bolívar, Colombia",earthquake,8.24,6.887,0.11,8,reviewed,us,us
+2025-08-11T02:20:59.773Z,14.8228,-94.3855,9,5.8,mww,222,88,2.608,0.64,us,us6000qzqn,2025-10-25T13:40:39.040Z,"138 km SW of Manuel Ávila Camacho (Ponte Duro), Mexico",earthquake,7.82,1.765,0.029,111,reviewed,us,us
+2025-08-11T11:10:46.158Z,-21.7698,-68.5327,115.129,4.7,mwr,42,40,0.66,0.72,us,us6000qzsd,2025-10-25T13:40:40.040Z,"66 km SSW of Ollagüe, Chile",earthquake,5.39,5.094,0.089,12,reviewed,us,us
+2025-08-11T11:41:26.170Z,-14.4624,-76.4447,10,4.5,mb,50,139,2.49,0.76,us,us6000qzsi,2025-10-25T13:40:40.040Z,"68 km SSW of Paracas, Peru",earthquake,9.43,1.908,0.084,41,reviewed,us,us
+2025-08-11T17:46:42.615Z,14.841,-94.4289,10,4.5,mb,69,144,2.139,0.73,us,us6000qzum,2025-10-25T13:40:41.040Z,"139 km SW of Doctor Belisario Domínguez (La Barra), Mexico",earthquake,6.48,1.915,0.055,99,reviewed,us,us
+2025-08-11T19:36:39.548Z,-26.8737,-71.1662,21.244,4.8,mwr,49,137,0.374,0.93,us,us6000qzvz,2025-10-25T13:40:41.040Z,"99 km WNW of Copiapó, Chile",earthquake,4.47,4.704,0.042,54,reviewed,us,us
+2025-08-12T09:53:49.774Z,-7.3346,-111.1817,10,4.5,mb,61,122,37.165,0.49,us,us7000qu5u,2025-10-25T13:40:42.040Z,"central East Pacific Rise",earthquake,7.4,1.9,0.067,64,reviewed,us,us
+2025-08-13T00:54:34.154Z,-8.9291,-78.9696,68.021,5,mww,57,95,3.69,0.41,us,us6000r08a,2025-11-04T16:43:30.040Z,"36 km W of Puerto Santa, Peru",earthquake,11.26,6.005,0.098,10,reviewed,us,us
+2025-08-16T10:47:02.299Z,-0.589,-78.3584,10,4.6,mb,49,98,0.196,1.02,us,us6000r1kx,2025-11-04T16:43:47.040Z,"24 km ESE of Machachi, Ecuador",earthquake,6.98,1.878,0.047,137,reviewed,us,us
+2025-08-17T05:59:51.245Z,13.1891,-91.1097,10,5.4,mww,68,150,1.43,0.98,us,us6000r1p8,2025-11-04T16:43:50.040Z,"87 km SSW of Puerto San José, Guatemala",earthquake,6.89,1.895,0.04,60,reviewed,us,us
+2025-08-17T07:55:58.716Z,25.842,-110.2577,10,4.9,mww,53,139,2.306,0.84,us,us6000r1pq,2025-11-04T16:43:50.040Z,"92 km W of Las Grullas Margen Derecha, Mexico",earthquake,6.59,1.844,0.043,52,reviewed,us,us
+2025-08-17T19:09:40.604Z,-22.6794,-66.311,241.728,5,mww,76,50,1.745,0.73,us,us6000r1ri,2025-11-04T16:43:52.040Z,"63 km W of Abra Pampa, Argentina",earthquake,8.01,6.566,0.071,19,reviewed,us,us
+2025-08-18T07:10:12.806Z,-44.7541,-79.9408,10,5.6,mww,94,135,4.581,0.6,us,us6000r1ud,2025-11-04T16:43:54.040Z,"Off the coast of Aisen, Chile",earthquake,11.8,1.889,0.046,46,reviewed,us,us
+2025-08-18T12:47:03.040Z,-15.8161,-72.4661,98.716,4.8,mb,63,121,3.253,0.8,us,us6000r1vl,2025-11-04T16:43:56.040Z,"10 km SSW of Uñon, Peru",earthquake,9.12,7.248,0.062,80,reviewed,us,us
+2025-08-18T18:22:28.423Z,-44.4413,-80.2321,10,4.7,mb,31,84,4.835,0.64,us,us6000r1x1,2025-11-04T16:43:57.040Z,"Off the coast of Aisen, Chile",earthquake,7.37,1.873,0.112,24,reviewed,us,us
+2025-08-19T00:22:56.191Z,-29.7113,-71.3402,41.074,4.5,mb,33,150,0.225,0.53,us,us6000r1z2,2025-11-04T16:43:58.040Z,"23 km NNW of La Serena, Chile",earthquake,4.58,7.569,0.205,7,reviewed,us,us
+2025-08-19T08:05:39.440Z,14.3815,-90.5566,188.205,4.6,mb,53,141,0.16,1.02,us,us6000r20h,2025-11-04T16:43:59.040Z,"9 km ESE of San Vicente Pacaya, Guatemala",earthquake,8.13,7.398,0.038,206,reviewed,us,us
+2025-08-20T15:06:59.764Z,-3.8222,-76.2677,112.687,4.9,mb,105,55,2.904,0.55,us,us6000r2by,2025-11-12T16:25:34.040Z,"42 km SSE of Alianza Cristiana, Peru",earthquake,10.54,6.23,0.031,327,reviewed,us,us
+2025-08-21T03:49:35.848Z,14.6936,-94.5322,10,4.7,mb,41,194,1.859,1.35,us,us7000qurb,2025-11-12T16:25:45.040Z,"159 km SSW of Cabeza de Toro, Mexico",earthquake,6.22,1.978,0.102,29,reviewed,us,us
+2025-08-22T06:10:52.804Z,-23.9974,-66.5944,194.469,4.5,mb,45,69,1.789,1.23,us,us6000r2zf,2025-11-12T16:25:37.040Z,"37 km NW of San Antonio de los Cobres, Argentina",earthquake,9.64,7.639,0.046,141,reviewed,us,us
+2025-08-22T09:27:22.151Z,-38.9301,-75.175,10,4.5,mb,13,154,1.654,0.42,us,us6000r306,2025-11-12T16:25:37.040Z,"176 km W of Carahue, Chile",earthquake,6.19,1.918,0.27,4,reviewed,us,us
+2025-08-22T20:42:25.831Z,-30.2701,-67.4064,30.9,4.9,mww,103,31,1.673,0.7,us,us6000r37j,2025-11-12T16:25:37.040Z,"40 km N of San Agustín de Valle Fértil, Argentina",earthquake,5.28,4.025,0.089,12,reviewed,us,us
+2025-08-23T09:07:59.056Z,-32.4859,-71.4911,47.457,4.5,mwr,50,130,0.551,0.53,us,us6000r3as,2025-11-12T16:25:38.040Z,"24 km W of La Ligua, Chile",earthquake,3.33,4.554,0.083,14,reviewed,us,us
+2025-08-23T09:14:22.210Z,13.0601,-90.4343,17,6,mww,76,120,1.052,1.34,us,us6000r3at,2025-11-12T16:25:38.040Z,"88 km SW of Acajutla, El Salvador",earthquake,6.08,1.801,0.032,95,reviewed,us,us
+2025-08-24T03:44:08.461Z,-19.3882,-69.3331,97.707,4.6,mwr,65,108,0.308,0.98,us,us6000r3fa,2025-11-12T16:25:39.040Z,"12 km SE of Camiña, Chile",earthquake,6.51,4.237,0.089,12,reviewed,us,us
+2025-08-24T10:14:17.845Z,27.096,-44.4686,10,4.5,mb,45,145,21.401,0.53,us,us7000qx0c,2025-11-12T16:25:48.040Z,"northern Mid-Atlantic Ridge",earthquake,14.89,1.941,0.064,72,reviewed,us,us
+2025-08-24T10:50:32.963Z,-2.3844,-79.0147,94.391,4.8,mb,61,71,0.256,1.21,us,us6000r3gp,2025-11-12T16:25:40.040Z,"21 km NNW of Cañar, Ecuador",earthquake,9.51,6.583,0.06,86,reviewed,us,us
+2025-08-25T06:54:51.918Z,14.0785,-91.3783,86.886,4.6,mb,78,94,0.509,0.79,us,us6000r3l9,2025-11-12T16:25:41.040Z,"15 km SSW of Nueva Concepción, Guatemala",earthquake,7.63,6.925,0.044,151,reviewed,us,us
+2025-08-25T18:01:03.381Z,-21.7903,-68.5845,120.568,4.6,mb,56,43,0.611,1,us,us7000qqvr,2025-11-12T16:25:44.040Z,"71 km SSW of Ollagüe, Chile",earthquake,5.31,4.289,0.049,126,reviewed,us,us
+2025-08-25T18:10:57.293Z,2.1354,-79.9559,10,4.9,mww,61,140,1.389,0.56,us,us7000qqvw,2025-11-12T16:25:44.040Z,"134 km NNW of Esmeraldas, Ecuador",earthquake,6.16,1.873,0.071,19,reviewed,us,us
+2025-08-25T21:47:05.759Z,18.5829,-47.3495,10,4.6,mb,19,142,12.928,0.65,us,us7000qxc2,2025-11-12T16:25:49.040Z,"northern Mid-Atlantic Ridge",earthquake,13.72,1.94,0.137,16,reviewed,us,us
+2025-08-26T12:25:28.568Z,13.0947,-91.0654,31.699,5.1,mww,82,147,1.486,1.03,us,us7000qr03,2025-11-12T16:25:44.040Z,"95 km SSW of Puerto San José, Guatemala",earthquake,6.62,5.243,0.045,47,reviewed,us,us
+2025-08-28T07:03:09.780Z,7.0369,-82.1321,10,4.5,mb,60,148,2.47,0.76,us,us7000qri3,2025-11-19T21:59:42.040Z,"115 km SW of Río Grande, Panama",earthquake,12.43,1.928,0.076,51,reviewed,us,us
+2025-08-28T14:46:05.928Z,13.2104,-90.9184,35,4.6,mb,35,156,1.303,1.27,us,us7000qrjv,2025-11-19T21:59:42.040Z,"80 km S of Puerto San José, Guatemala",earthquake,6.83,1.957,0.038,204,reviewed,us,us
+2025-08-28T17:02:59.786Z,-22.3676,-65.8268,270.762,4.8,mb,95,59,2.249,0.97,us,us7000qrkh,2025-11-19T21:59:42.040Z,"37 km SW of La Quiaca, Argentina",earthquake,9.02,6.93,0.03,347,reviewed,us,us
+2025-08-29T21:48:43.165Z,-18.9533,-69.4163,112.094,4.6,mb,55,102,0.621,1.13,us,us7000qs9z,2025-11-19T21:59:43.040Z,"39 km N of Camiña, Chile",earthquake,4.89,2.783,0.078,50,reviewed,us,us
+2025-08-30T21:50:34.213Z,6.885,-73.1159,147.324,4.5,mb,38,127,0.987,0.66,us,us7000qsn0,2025-11-19T21:59:45.040Z,"13 km SSW of Piedecuesta, Colombia",earthquake,8.4,9.579,0.09,36,reviewed,us,us
+2025-08-31T00:35:13.185Z,3.323,-84.304,10,4.7,mww,34,190,5.766,0.98,us,us6000rckt,2025-11-19T21:59:35.040Z,"off the coast of Central America",earthquake,12.37,1.972,0.078,16,reviewed,us,us
+2025-08-31T00:44:04.215Z,3.35,-84.1606,10,4.6,mb,70,99,5.673,0.83,us,us7000qsnu,2025-11-19T21:59:45.040Z,"off the coast of Central America",earthquake,9.07,1.948,0.075,52,reviewed,us,us
+2025-08-31T03:59:41.743Z,-15.888,-75.4768,10,4.7,mb,43,139,4.098,1.03,us,us7000qspu,2025-11-19T21:59:45.040Z,"66 km SSW of San Juan, Peru",earthquake,10.2,1.899,0.075,54,reviewed,us,us
+2025-08-31T04:09:01.683Z,-15.9117,-75.5832,10,4.5,mb,15,143,4.088,1.32,us,us7000qspx,2025-11-19T21:59:46.040Z,"75 km SW of San Juan, Peru",earthquake,8.87,1.833,0.204,7,reviewed,us,us
+2025-08-31T13:10:40.267Z,-35.3341,-105.0972,10,4.7,mb,40,79,27.622,0.68,us,us6000rclb,2025-11-19T21:59:36.040Z,"southern East Pacific Rise",earthquake,13.67,1.899,0.056,98,reviewed,us,us
+2025-08-31T15:10:46.879Z,-24.2718,-66.9523,181.723,4.5,mb,34,76,1.73,1.02,us,us7000qstq,2025-11-19T21:59:46.040Z,"64 km W of San Antonio de los Cobres, Argentina",earthquake,8.73,8.363,0.064,71,reviewed,us,us
+2025-09-01T07:38:33.874Z,-24.1923,-66.9878,176.971,4.8,mb,99,46,1.649,0.73,us,us7000qsyz,2025-11-19T21:59:48.040Z,"68 km W of San Antonio de los Cobres, Argentina",earthquake,8.19,6.646,0.025,481,reviewed,us,us
+2025-09-01T13:48:01.348Z,-30.654,-71.2748,56.106,4.6,mb,53,78,0.311,0.64,us,us7000qt0p,2025-11-19T21:59:48.040Z,"9 km SW of Ovalle, Chile",earthquake,4.95,5.684,0.107,26,reviewed,us,us
+2025-09-01T21:38:20.472Z,22.9779,-109.6979,10,4.8,mww,230,61,4.269,0.73,us,us7000qt5b,2025-11-19T21:59:49.040Z,"8 km S of San José del Cabo, Mexico",earthquake,7.53,1.834,0.075,17,reviewed,us,us
+2025-09-03T14:56:45.140Z,-1.5015,-77.856,161.773,5.3,mww,377,25,0.169,0.69,us,us7000qthm,2025-11-30T23:39:38.040Z,"16 km E of Puyo, Ecuador",earthquake,8.91,4.134,0.063,24,reviewed,us,us
+2025-09-04T04:10:08.732Z,-24.3102,-67.0928,172.477,5,mb,89,41,1.679,1.35,us,us7000qtpi,2025-11-30T23:39:46.040Z,"79 km W of San Antonio de los Cobres, Argentina",earthquake,8.61,6.523,0.025,509,reviewed,us,us
+2025-09-04T04:10:19.917Z,-24.1304,-67.1572,182,5.9,mww,117,41,1.502,1.32,us,us7000qtpj,2025-11-30T23:39:47.040Z,"85 km W of San Antonio de los Cobres, Argentina",earthquake,6.86,1.874,0.037,71,reviewed,us,us
+2025-09-04T20:03:03.698Z,11.7318,-87.459,39.674,4.9,mb,71,141,1.05,0.83,us,us7000qtwq,2025-11-30T23:39:57.040Z,"88 km SSW of Corinto, Nicaragua",earthquake,6.61,8.372,0.031,325,reviewed,us,us
+2025-09-05T06:33:13.624Z,15.8388,-96.2319,33.717,4.7,mb,57,149,2.818,0.9,us,us7000qu0w,2025-11-30T23:40:02.040Z,"9 km ENE of Cuapinolito (Azulillo), Mexico",earthquake,9.06,5.658,0.028,373,reviewed,us,us
+2025-09-05T14:27:58.835Z,-7.5618,-79.9607,53.72,4.5,mb,60,122,5.11,0.44,us,us6000rdli,2025-11-30T23:40:07.040Z,"46 km WSW of Pacasmayo, Peru",earthquake,10.66,9.006,0.069,63,reviewed,us,us
+2025-09-05T17:42:32.285Z,-1.821,-81.0466,3.061,5.4,mww,177,39,1.533,0.86,us,us7000qu91,2025-11-30T23:40:09.040Z,"44 km NNW of Salinas, Ecuador",earthquake,5.95,1.103,0.051,37,reviewed,us,us
+2025-09-05T21:48:28.363Z,11.6148,-85.8245,195.012,4.5,mb,40,134,0.674,0.56,us,us7000quax,2025-11-30T23:40:11.040Z,"13 km NNE of Potosí, Nicaragua",earthquake,7.13,6.521,0.087,38,reviewed,us,us
+2025-09-07T04:12:30.874Z,-24.32,-67.1008,167.076,4.5,mb,34,62,1.683,0.62,us,us7000qui5,2025-11-30T23:40:25.040Z,"80 km W of San Antonio de los Cobres, Argentina",earthquake,9.02,8.977,0.135,16,reviewed,us,us
+2025-09-07T05:08:49.716Z,-16.0342,-75.5304,10,4.6,mb,24,193,4.219,0.91,us,us7000quid,2025-11-30T23:40:25.040Z,"83 km SSW of San Juan, Peru",earthquake,12.11,1.974,0.125,19,reviewed,us,us
+2025-09-07T23:49:05.118Z,-20.9612,-69.0134,108.208,4.6,mb,47,48,0.45,0.79,us,us7000qumm,2025-11-30T23:40:37.040Z,"84 km WNW of Ollagüe, Chile",earthquake,5.07,4.448,0.055,99,reviewed,us,us
+2025-09-08T22:33:19.764Z,16.2607,-98.1418,10,5.2,mb,95,126,0.991,0.77,us,us7000quvu,2025-11-30T23:40:52.040Z,"5 km ENE of Corralero, Mexico",earthquake,3.11,1.794,0.028,429,reviewed,us,us
+2025-09-09T02:09:32.914Z,6.2494,-82.4704,10,4.9,mww,116,126,3.09,0.81,us,us7000quwh,2025-11-30T23:40:54.040Z,"202 km SSE of Burica, Panama",earthquake,8.04,1.898,0.066,22,reviewed,us,us
+2025-09-09T13:03:28.206Z,-21.4051,-66.6325,219.565,4.9,mww,174,20,2.103,0.96,us,us7000quzw,2025-11-30T23:41:03.040Z,"67 km SW of Atocha, Bolivia",earthquake,5.33,4.835,0.089,12,reviewed,us,us
+2025-09-09T14:39:03.748Z,7.8807,-38.6405,10,4.6,mb,43,78,13.888,0.88,us,us6000reay,2025-11-30T23:41:04.040Z,"central Mid-Atlantic Ridge",earthquake,12.31,1.899,0.089,38,reviewed,us,us
+2025-09-09T17:35:20.995Z,-24.2893,-67.1581,174.986,4.5,mb,28,72,1.627,0.98,us,us7000qv1g,2025-11-30T23:41:09.040Z,"85 km W of San Antonio de los Cobres, Argentina",earthquake,9.29,9.924,0.181,13,reviewed,us,us
+2025-09-10T05:14:20.710Z,19.2317,-108.6047,10,4.9,mww,85,107,2.241,1.08,us,us7000qv60,2025-12-03T03:57:51.040Z,"Revilla Gigedo Islands region",earthquake,6.41,1.847,0.045,48,reviewed,us,us
+2025-09-10T18:52:45.056Z,-8.1718,-75.8205,10,4.9,mb,65,135,3.117,0.75,us,us7000qvan,2025-12-03T03:57:55.040Z,"77 km E of Tocache, Peru",earthquake,9.33,1.885,0.05,127,reviewed,us,us
+2025-09-11T04:15:57.702Z,8.1028,-38.3825,10,4.5,mb,14,134,14.474,0.36,us,us6000reja,2025-12-03T03:57:59.040Z,"central Mid-Atlantic Ridge",earthquake,15.63,1.971,0.157,12,reviewed,us,us
+2025-09-11T10:08:11.823Z,-3.677,-102.9953,10,4.9,mb,70,146,13.044,0.83,us,us7000qveq,2025-12-03T03:58:01.040Z,"central East Pacific Rise",earthquake,12.83,1.911,0.027,416,reviewed,us,us
+2025-09-12T01:38:39.190Z,-22.9046,-66.6358,217.95,4.5,mb,51,70,1.423,0.89,us,us7000qvlg,2025-12-03T03:58:06.040Z,"98 km WSW of Abra Pampa, Argentina",earthquake,8.36,7.162,0.066,69,reviewed,us,us
+2025-09-12T04:30:06.465Z,-23.9499,-66.9871,173.069,4.5,mb,21,77,1.478,0.94,us,us7000qvm9,2025-12-03T03:58:07.040Z,"74 km WNW of San Antonio de los Cobres, Argentina",earthquake,7.69,8.482,0.14,15,reviewed,us,us
+2025-09-12T23:35:53.501Z,14.649,-94.2682,10,4.6,mb,65,156,2.021,0.82,us,us7000qvvg,2025-12-03T03:58:15.040Z,"147 km SW of El Palmarcito, Mexico",earthquake,7.09,1.923,0.041,177,reviewed,us,us
+2025-09-12T23:49:37.989Z,-24.2635,-67.0219,186.192,4.5,mb,37,70,1.682,0.54,us,us7000qvvh,2025-12-03T03:58:16.040Z,"71 km W of San Antonio de los Cobres, Argentina",earthquake,8.72,8.333,0.094,33,reviewed,us,us
+2025-09-13T03:57:57.423Z,-8.0643,-75.7757,19.437,4.9,mb,100,124,3.06,0.65,us,us7000qvwe,2025-12-03T03:58:17.040Z,"83 km E of Tocache, Peru",earthquake,7.4,4.318,0.051,121,reviewed,us,us
+2025-09-13T11:49:35.535Z,-17.6271,-65.8958,10,4.5,mb,28,43,1.971,1.2,us,us7000qvzb,2025-12-03T03:58:20.040Z,"5 km SE of Cliza, Bolivia",earthquake,3.59,1.888,0.106,28,reviewed,us,us
+2025-09-13T12:52:27.086Z,-24.1662,-66.8788,178.818,4.5,mb,87,70,1.698,1.2,us,us7000qvzk,2025-12-03T03:58:21.040Z,"57 km W of San Antonio de los Cobres, Argentina",earthquake,9.19,7.992,0.055,96,reviewed,us,us
+2025-09-13T23:59:55.076Z,-1.732,-81.1699,10,4.8,mb,75,143,1.675,0.96,us,us7000qw23,2025-12-03T03:58:26.040Z,"58 km NNW of Salinas, Ecuador",earthquake,8.15,1.891,0.07,63,reviewed,us,us
+2025-09-14T02:58:46.038Z,-22.893,-66.3295,226.514,4.7,mb,54,72,1.706,0.96,us,us7000qw2i,2025-12-03T03:58:27.040Z,"67 km WSW of Abra Pampa, Argentina",earthquake,8.35,7.063,0.033,276,reviewed,us,us
+2025-09-14T07:12:12.402Z,6.8248,-76.1391,10,5.4,mww,96,96,2.672,0.76,us,us7000qw4k,2025-12-03T03:58:29.040Z,"5 km N of Frontino, Colombia",earthquake,6.52,1.797,0.046,45,reviewed,us,us
+2025-09-15T01:52:44.693Z,-13.6599,-74.7467,90.914,4.9,mb,119,124,2.634,0.63,us,us7000qw8g,2025-12-03T03:58:35.040Z,"23 km WSW of Vilcanchos, Peru",earthquake,7.96,4.985,0.05,126,reviewed,us,us
+2025-09-15T09:16:21.100Z,16.6949,-61.347,59.336,5,mww,135,50,0.258,0.86,us,us7000qw9p,2025-12-03T03:58:37.040Z,"29 km NE of Anse-Bertrand, Guadeloupe",earthquake,5.23,5.24,0.083,14,reviewed,us,us
+2025-09-15T12:36:31.554Z,16.362,-95.1391,53.49,4.5,mb,91,131,1.345,1.19,us,us7000qwac,2025-12-03T03:58:38.040Z,"6 km NW of Santa Rosa, Mexico",earthquake,6.55,9.322,0.044,153,reviewed,us,us
+2025-09-15T20:07:17.536Z,-17.4649,-70.8409,97.077,4.5,mb,35,128,1.018,0.76,us,us7000qwdf,2025-12-03T03:58:40.040Z,"18 km NNW of Locumba, Peru",earthquake,7.29,6.943,0.082,44,reviewed,us,us
+2025-09-15T20:56:13.174Z,-20.0735,-69.1103,108.936,4.8,mb,64,60,0.078,0.89,us,us7000qwdr,2025-12-03T03:58:40.040Z,"64 km ENE of La Tirana, Chile",earthquake,4.81,2.907,0.032,302,reviewed,us,us
+2025-09-15T23:21:44.659Z,-21.635,-68.4076,121.731,4.5,mb,33,90,0.792,0.83,us,us7000qwea,2025-12-03T03:58:41.040Z,"48 km SSW of Ollagüe, Chile",earthquake,5.41,6.238,0.113,23,reviewed,us,us
+2025-09-16T03:00:17.017Z,23.3055,-44.9733,10,4.7,mb,87,132,19.929,0.43,us,us6000rfu6,2025-12-03T03:58:42.040Z,"northern Mid-Atlantic Ridge",earthquake,14.07,1.912,0.063,76,reviewed,us,us
+2025-09-16T03:41:52.928Z,-5.702,-81.2004,10,5.1,mb,142,62,3.753,0.52,us,us7000qwfa,2025-12-03T03:58:43.040Z,"44 km WSW of Sechura, Peru",earthquake,11.13,4.23,0.048,140,reviewed,us,us
+2025-09-16T03:54:49.142Z,-1.6625,-81.0281,10,4.7,mb,53,155,1.56,0.67,us,us7000qwff,2025-12-03T03:58:43.040Z,"60 km SW of Jipijapa, Ecuador",earthquake,8.89,1.908,0.089,38,reviewed,us,us
+2025-09-16T16:11:25.787Z,14.4193,-92.8007,52.976,4.9,mww,179,139,1.959,0.68,us,us7000qwij,2025-12-03T03:58:45.040Z,"52 km SW of Puerto Madero, Mexico",earthquake,7.46,6.353,0.058,29,reviewed,us,us
+2025-09-18T05:15:08.370Z,11.938,-89.3483,10,4.8,mww,112,158,1.809,0.98,us,us7000qwvk,2025-12-06T16:00:19.040Z,"171 km S of La Libertad, El Salvador",earthquake,7.67,1.92,0.046,45,reviewed,us,us
+2025-09-18T18:03:20.816Z,-32.8568,-69.3216,121.245,4.5,mb,51,40,0.873,0.76,us,us7000qx1v,2025-12-06T16:00:20.040Z,"46 km W of Mendoza, Argentina",earthquake,5.53,5.222,0.067,65,reviewed,us,us
+2025-09-18T23:55:24.175Z,-24.456,-112.0681,10,4.7,mb,29,160,3.625,0.99,us,us7000qx8l,2025-12-06T16:00:22.040Z,"Easter Island region",earthquake,14.46,1.921,0.087,40,reviewed,us,us
+2025-09-19T01:49:50.251Z,-1.4,-80.7338,39.893,4.6,mb,30,164,1.365,1.16,us,us7000qx6e,2025-12-06T16:00:21.040Z,"18 km WSW of Jipijapa, Ecuador",earthquake,9.4,8.549,0.105,27,reviewed,us,us
+2025-09-19T04:55:56.775Z,-20.2393,-69.258,96.269,5.5,mww,78,80,0.139,1.17,us,us7000qx7a,2025-12-06T16:00:21.040Z,"42 km ENE of La Tirana, Chile",earthquake,4.81,3.438,0.083,14,reviewed,us,us
+2025-09-19T09:39:01.822Z,-28.3435,-69.177,102.507,4.6,mb,94,42,1.433,0.64,us,us7000qx9c,2025-12-06T16:00:22.040Z,"105 km WNW of Vinchina, Argentina",earthquake,6.68,6.161,0.046,141,reviewed,us,us
+2025-09-19T22:33:06.743Z,-0.5341,-80.324,34.003,4.9,mb,72,138,0.512,0.73,us,us7000qxh4,2025-12-06T16:00:24.040Z,"13 km ENE of Bahía de Caráquez, Ecuador",earthquake,6.58,5.687,0.035,256,reviewed,us,us
+2025-09-20T05:55:37.992Z,-21.3015,-66.6905,227.673,4.7,mb,34,55,2.145,0.86,us,us7000qxil,2025-12-06T16:00:24.040Z,"63 km SW of Atocha, Bolivia",earthquake,8.76,8.289,0.104,28,reviewed,us,us
+2025-09-20T15:41:49.042Z,-23.4484,-68.581,104.829,4.5,mb,61,100,0.617,0.92,us,us7000qxkg,2025-12-06T16:00:25.040Z,"71 km SSW of San Pedro de Atacama, Chile",earthquake,5.56,5.306,0.073,58,reviewed,us,us
+2025-09-21T09:08:59.364Z,-31.9653,-66.9423,145.674,4.6,mb,105,51,1.53,0.89,us,us7000qxnx,2025-12-06T16:00:26.040Z,"90 km NNW of Villa General Roca, Argentina",earthquake,6.4,5.594,0.034,262,reviewed,us,us
+2025-09-21T16:59:27.246Z,29.5925,-42.5327,10,5.2,mww,39,79,23.835,0.7,us,us7000qxq0,2025-12-06T16:00:27.040Z,"northern Mid-Atlantic Ridge",earthquake,13.82,1.892,0.073,18,reviewed,us,us
+2025-09-21T20:17:56.883Z,6.5236,-76.2637,10,4.9,mb,64,86,2.553,1.1,us,us7000qxqs,2025-12-06T16:00:27.040Z,"25 km WSW of Abriaquí, Colombia",earthquake,7.21,1.883,0.031,319,reviewed,us,us
+2025-09-22T11:30:26.448Z,-15.5806,-69.1962,260.68,4.5,mb,161,127,1.243,0.77,us,us7000qxtc,2025-12-06T16:00:28.040Z,"27 km ESE of Putina, Peru",earthquake,9.91,6.451,0.029,351,reviewed,us,us
+2025-09-22T11:56:32.825Z,10.6395,-86.5681,10,4.6,mb,138,171,1.241,1.07,us,us7000qxte,2025-12-06T16:00:28.040Z,"88 km WNW of Tamarindo, Costa Rica",earthquake,7.13,1.936,0.041,172,reviewed,us,us
+2025-09-22T14:24:09.003Z,18.6883,-106.5503,10,5.4,mww,85,127,5.12,0.86,us,us7000qxtz,2025-12-06T16:00:28.040Z,"180 km SW of José María Morelos, Mexico",earthquake,10.47,1.885,0.042,55,reviewed,us,us
+2025-09-22T15:18:13.084Z,14.1197,-92.9129,10,4.5,mb,67,206,1.189,0.81,us,us6000rc2b,2025-12-06T16:00:07.040Z,"85 km SW of Puerto Madero, Mexico",earthquake,8.57,1.987,0.054,99,reviewed,us,us
+2025-09-22T18:38:36.807Z,-15.9789,-75.4902,10,4.6,mb,29,139,4.179,0.62,us,us6000rhbu,2025-12-06T16:00:16.040Z,"76 km SSW of San Juan, Peru",earthquake,11.47,1.906,0.129,18,reviewed,us,us
+2025-09-22T18:46:39.476Z,-15.7324,-75.1923,19.376,5.1,mb,49,143,4.053,0.77,us,us6000rc51,2025-12-06T16:00:08.040Z,"40 km S of San Juan, Peru",earthquake,9.94,4.923,0.047,148,reviewed,us,us
+2025-09-22T20:48:23.319Z,-8.8757,-75.7111,122.573,4.6,mb,52,119,3.286,0.54,us,us6000rc64,2025-12-06T16:00:08.040Z,"55 km W of San Alejandro, Peru",earthquake,9.77,7.847,0.055,98,reviewed,us,us
+2025-09-22T21:29:14.148Z,-19.5761,-69.4112,104.739,4.5,mb,31,112,0.224,0.64,us,us6000rc69,2025-12-06T16:00:08.040Z,"29 km S of Camiña, Chile",earthquake,5.48,4.024,0.135,16,reviewed,us,us
+2025-09-22T21:42:04.701Z,12.0875,-88.4631,10,4.5,mb,60,176,1.38,0.69,us,us6000rc6t,2025-12-06T16:00:08.040Z,"130 km SSW of Chirilagua, El Salvador",earthquake,7.21,1.976,0.076,51,reviewed,us,us
+2025-09-23T03:36:49.520Z,-40.1528,-74.99,18.248,5.2,mww,152,134,1.232,0.69,us,us6000rc7s,2025-12-06T16:00:09.040Z,"136 km WSW of Corral, Chile",earthquake,7.36,3.767,0.042,55,reviewed,us,us
+2025-09-23T17:39:19.799Z,-15.7737,-75.2969,12,5.6,mww,137,83,4.052,0.7,us,us6000rcdc,2025-12-06T16:00:09.040Z,"47 km SSW of San Juan, Peru",earthquake,8.47,1.772,0.073,18,reviewed,us,us
+2025-09-23T21:52:15.004Z,11.898,-89.3433,10,5,mww,80,61,1.847,0.82,us,us6000rcf5,2025-12-06T16:00:09.040Z,"175 km SSW of Puerto El Triunfo, El Salvador",earthquake,6.08,1.79,0.058,29,reviewed,us,us
+2025-09-24T04:56:59.027Z,-23.8212,-69.1051,104.136,5.2,mww,85,84,1.19,0.9,us,us6000rcgd,2025-12-11T21:40:39.040Z,"132 km E of Antofagasta, Chile",earthquake,2.02,6.14,0.056,31,reviewed,us,us
+2025-09-24T05:06:21.672Z,-22.1056,-68.9843,102.419,4.7,mb,52,48,0.39,1.05,us,us6000rcgf,2025-12-11T21:40:38.040Z,"39 km N of Calama, Chile",earthquake,4.71,4.989,0.05,122,reviewed,us,us
+2025-09-24T07:09:53.200Z,-40.9829,-86.9533,10,4.6,mb,45,121,9.769,1.28,us,us6000rche,2025-12-11T21:40:36.040Z,"West Chile Rise",earthquake,11.83,1.928,0.096,32,reviewed,us,us
+2025-09-24T22:21:55.716Z,9.8668,-70.8781,9,6.2,mww,317,17,1.006,0.67,us,us6000rcnw,2025-12-11T21:40:44.040Z,"5 km ENE of Mene Grande, Venezuela",earthquake,5.41,1.684,0.038,66,reviewed,us,us
+2025-09-24T22:33:10.557Z,9.9192,-70.6755,10,4.9,mb,61,95,1.03,1.11,us,us6000rhlk,2025-12-11T21:40:37.040Z,"28 km ENE of Mene Grande, Venezuela",earthquake,7.28,1.871,0.075,55,reviewed,us,us
+2025-09-24T22:52:14.775Z,9.9265,-70.8178,10,4.6,mb,42,74,1.051,1.08,us,us6000rhll,2025-12-11T21:40:37.040Z,"14 km NE of Mene Grande, Venezuela",earthquake,7.11,1.828,0.089,37,reviewed,us,us
+2025-09-25T02:42:37.878Z,9.7941,-70.7163,10,4.9,mww,59,67,0.908,0.78,us,us6000rcqq,2025-12-11T21:40:42.040Z,"23 km ESE of Mene Grande, Venezuela",earthquake,6.72,1.858,0.083,14,reviewed,us,us
+2025-09-25T03:51:39.565Z,9.9355,-70.7081,14,6.3,mww,113,27,1.048,0.94,us,us6000rcqw,2025-12-11T21:40:39.040Z,"25 km ENE of Mene Grande, Venezuela",earthquake,5.72,1.815,0.027,130,reviewed,us,us
+2025-09-25T04:24:14.330Z,9.825,-70.7393,10,4.5,mb,37,123,0.939,0.72,us,us6000rht7,2025-12-11T21:40:43.040Z,"20 km E of Mene Grande, Venezuela",earthquake,10.97,1.916,0.099,30,reviewed,us,us
+2025-09-25T06:55:38.881Z,9.8621,-70.7516,12.195,5.3,mww,318,28,0.977,0.62,us,us6000rcrj,2025-12-11T21:40:45.040Z,"19 km E of Mene Grande, Venezuela",earthquake,5.68,3.838,0.069,20,reviewed,us,us
+2025-09-25T10:16:24.902Z,17.9793,-105.8786,10,5.7,mww,82,118,2.375,1,us,us6000rcsb,2025-12-11T21:40:38.040Z,"183 km SSW of Emiliano Zapata, Mexico",earthquake,7.71,1.874,0.044,49,reviewed,us,us
+2025-09-25T10:21:20.343Z,18.0806,-105.9027,10,5.3,mww,60,128,2.336,1.03,us,us6000rcse,2025-12-11T21:40:38.040Z,"175 km SW of Emiliano Zapata, Mexico",earthquake,9.2,1.93,0.11,8,reviewed,us,us
+2025-09-25T11:28:22.661Z,9.9307,-70.7656,20.305,4.5,mb,95,79,1.047,0.69,us,us6000rcta,2025-12-11T21:40:44.040Z,"19 km ENE of Mene Grande, Venezuela",earthquake,5.73,4.981,0.048,130,reviewed,us,us
+2025-09-25T18:11:43.774Z,-19.5368,-69.3111,108.677,5.3,mww,77,83,0.171,1.17,us,us6000rcw8,2025-12-11T21:40:37.040Z,"27 km SSE of Camiña, Chile",earthquake,5.55,3.732,0.071,19,reviewed,us,us
+2025-09-25T21:06:50.521Z,-23.0953,-67.9696,155.337,4.6,mb,29,46,0.24,0.93,us,us6000rcxv,2025-12-11T21:40:39.040Z,"31 km SE of San Pedro de Atacama, Chile",earthquake,7.05,3.17,0.123,20,reviewed,us,us
+2025-09-25T21:11:06.024Z,17.6947,-94.2824,182.557,4.7,mb,82,94,0.363,0.92,us,us6000rcxw,2025-12-11T21:40:39.040Z,"27 km S of Cuichapa, Mexico",earthquake,6.58,5.794,0.04,190,reviewed,us,us
+2025-09-26T00:21:31.074Z,6.7494,-72.9982,166.636,4.5,mb,56,80,2.305,0.7,us,us6000rcz9,2025-12-11T21:40:43.040Z,"2 km WSW of Cepitá, Colombia",earthquake,8.82,8.457,0.048,128,reviewed,us,us
+2025-09-26T02:39:09.230Z,-15.2575,-73.3321,87.16,4.9,mb,48,133,4.217,0.86,us,us6000rd0d,2025-12-11T21:40:40.040Z,"8 km SSE of Lampa, Peru",earthquake,9.19,7.141,0.039,201,reviewed,us,us
+2025-09-26T13:44:49.372Z,-14.5097,-73.6093,88.454,4.5,mb,31,123,4.024,0.7,us,us6000rhvl,2025-12-11T21:40:44.040Z,"36 km S of Pampachiri, Peru",earthquake,8.29,7.818,0.11,24,reviewed,us,us
+2025-09-27T22:17:56.992Z,-41.1081,-91.2308,10,4.9,mb,35,143,15.638,0.69,us,us6000rdji,2025-12-11T21:40:44.040Z,"southeast of Easter Island",earthquake,14.64,1.876,0.098,33,reviewed,us,us
+2025-09-28T05:25:43.609Z,-21.1444,-68.6911,117.987,4.6,mb,37,71,0.75,1.02,us,us6000rde6,2025-12-11T21:40:38.040Z,"46 km W of Ollagüe, Chile",earthquake,5.66,5.85,0.071,59,reviewed,us,us
+2025-09-29T05:42:36.212Z,9.0498,-84.049,26.424,4.5,mwr,102,135,0.688,0.6,us,us6000rdjb,2025-12-11T21:40:46.040Z,"43 km SSE of Quepos, Costa Rica",earthquake,6.32,5.583,0.075,17,reviewed,us,us
+2025-09-30T00:33:23.051Z,8.846,-39.9278,10,4.6,mb,19,71,13.155,0.77,us,us6000rint,2025-12-11T21:40:42.040Z,"central Mid-Atlantic Ridge",earthquake,11.66,1.899,0.132,17,reviewed,us,us
+2025-09-30T11:06:21.244Z,9.8894,-70.9702,10,4.5,mb,29,171,1.053,0.87,us,us6000rip9,2025-12-11T21:40:40.040Z,"6 km NW of Mene Grande, Venezuela",earthquake,10.89,1.935,0.118,21,reviewed,us,us
+2025-10-01T02:35:36.413Z,17.0167,-85.6812,10,4.6,mww,64,33,3.318,1.02,us,us6000rdxt,2025-12-19T22:49:34.040Z,"65 km NNE of Savannah Bight, Honduras",earthquake,7.57,1.851,0.089,12,reviewed,us,us
+2025-10-01T11:59:30.042Z,11.3109,-86.9375,35,4.9,mww,135,135,1.072,0.94,us,us6000rdyz,2025-12-19T22:49:37.040Z,"70 km SW of Masachapa, Nicaragua",earthquake,6.6,1.948,0.065,23,reviewed,us,us
+2025-10-02T10:43:56.217Z,-30.6076,-71.8337,25,5.4,mww,87,104,0.183,0.85,us,us6000re62,2025-12-19T22:49:43.040Z,"60 km W of Ovalle, Chile",earthquake,4.58,1.871,0.068,21,reviewed,us,us
+2025-10-02T21:37:57.993Z,-27.0643,-63.3875,559.2,5.7,mww,102,33,5.324,0.62,us,us6000recz,2025-12-19T22:49:46.040Z,"15 km WSW of El Hoyo, Argentina",earthquake,10.11,6.338,0.043,51,reviewed,us,us
+2025-10-03T00:21:26.116Z,1.9897,-102.1989,10,4.8,mb,35,135,20.658,0.62,us,us6000redt,2025-12-19T22:49:47.040Z,"Galapagos Triple Junction region",earthquake,8.93,1.932,0.063,77,reviewed,us,us
+2025-10-03T04:17:51.706Z,28.2537,-43.7754,10,5.1,mb,100,55,17.98,0.74,us,us6000reep,2025-12-19T22:49:48.040Z,"northern Mid-Atlantic Ridge",earthquake,10.5,1.861,0.03,355,reviewed,us,us
+2025-10-03T04:23:43.220Z,28.2717,-43.944,10,4.9,mb,55,113,20.891,1.04,us,us6000rfa7,2025-12-19T22:50:21.040Z,"northern Mid-Atlantic Ridge",earthquake,12.53,1.894,0.058,95,reviewed,us,us
+2025-10-03T14:59:24.980Z,13.5318,-61.2471,139.248,4.8,mb,84,52,0.973,0.67,us,us6000rehv,2025-12-19T22:49:51.040Z,"26 km N of Chateaubelair, Saint Vincent and the Grenadines",earthquake,6.4,6.376,0.034,263,reviewed,us,us
+2025-10-04T07:31:11.783Z,6.2706,-82.7069,10,4.5,mb,38,172,3.68,0.88,us,us6000rerc,2025-12-19T22:49:55.040Z,"195 km S of Burica, Panama",earthquake,9.83,1.952,0.102,28,reviewed,us,us
+2025-10-04T09:02:03.232Z,8.3588,-103.8947,10,5.5,mww,49,199,10.517,0.89,us,us6000rerp,2025-12-19T22:49:56.040Z,"northern East Pacific Rise",earthquake,10.99,1.956,0.048,42,reviewed,us,us
+2025-10-04T20:27:22.639Z,-25.0419,-70.5012,41.399,4.5,mwr,41,142,0.834,1.45,us,us6000reue,2025-12-19T22:49:59.040Z,"40 km N of Taltal, Chile",earthquake,5.52,7.338,0.086,13,reviewed,us,us
+2025-10-04T20:30:53.798Z,-35.5931,-104.0645,10,4.9,mb,51,96,9.564,0.78,us,us6000reul,2025-12-19T22:49:59.040Z,"southeast of Easter Island",earthquake,8.92,1.812,0.058,93,reviewed,us,us
+2025-10-04T21:08:45.771Z,10.5436,-84.9311,10,4.7,mb,41,82,0.252,0.77,us,us6000reun,2025-12-19T22:50:00.040Z,"9 km NNE of Tilarán, Costa Rica",earthquake,5.97,1.923,0.072,58,reviewed,us,us
+2025-10-04T23:42:15.420Z,7.3775,-78.0484,10,4.5,mb,38,104,2.509,1.04,us,us6000rev6,2025-12-19T22:50:00.040Z,"20 km SE of Jaqué, Panama",earthquake,6.72,1.87,0.104,27,reviewed,us,us
+2025-10-06T05:10:03.525Z,13.3398,-44.6913,10,5,mb,117,75,11.331,0.45,us,us6000rf12,2025-12-19T22:50:11.040Z,"northern Mid-Atlantic Ridge",earthquake,8.23,1.897,0.037,233,reviewed,us,us
+2025-10-06T22:19:28.354Z,-45.609,-77.4545,10,4.5,mb,29,192,2.816,0.65,us,us6000rf6v,2025-12-19T22:50:17.040Z,"Off the coast of Aisen, Chile",earthquake,10.06,1.969,0.163,11,reviewed,us,us
+2025-10-07T06:52:14.947Z,18.7861,-46.1404,10,4.6,mb,53,113,19.914,0.72,us,us6000rk6q,2025-12-19T22:50:54.040Z,"northern Mid-Atlantic Ridge",earthquake,15.6,1.917,0.082,44,reviewed,us,us
+2025-10-07T23:00:06.594Z,-15.9688,-75.4697,10,4.5,mb,22,143,4.176,0.58,us,us6000rfhr,2025-12-19T22:50:24.040Z,"74 km SSW of San Juan, Peru",earthquake,7.65,1.912,0.145,14,reviewed,us,us
+2025-10-08T10:16:18.201Z,13.7787,-92.0833,10,5,mww,200,133,0.929,0.97,us,us6000rfkv,2026-01-01T23:11:04.040Z,"59 km SSW of Champerico, Guatemala",earthquake,5.61,1.893,0.071,19,reviewed,us,us
+2025-10-08T11:58:06.263Z,13.8974,-92.0185,36.506,4.6,mb,73,142,0.796,0.54,us,us6000rfl9,2026-01-01T23:11:05.040Z,"45 km SSW of Champerico, Guatemala",earthquake,7.46,9.493,0.035,249,reviewed,us,us
+2025-10-10T06:27:16.861Z,13.1878,-87.852,171.484,4.6,mb,30,145,0.537,0.55,us,us6000rg1i,2026-01-01T23:11:07.040Z,"13 km S of Conchagua, El Salvador",earthquake,8.53,8.512,0.048,130,reviewed,us,us
+2025-10-10T20:11:53.881Z,-13.7044,-72.7506,10,4.6,mb,15,112,4.34,1.14,us,us6000rkn5,2026-01-01T23:11:16.040Z,"16 km ESE of Abancay, Peru",earthquake,7.58,1.927,0.173,10,reviewed,us,us
+2025-10-11T23:03:07.467Z,-10.3795,-78.7742,60.716,4.5,mb,22,149,2.479,0.9,us,us6000rgmp,2026-01-01T23:11:10.040Z,"76 km WSW of Huarmey, Peru",earthquake,5.46,8.828,0.163,11,reviewed,us,us
+2025-10-12T02:26:19.423Z,17.0924,-94.8289,130.741,4.8,mb,52,113,0.69,1.05,us,us6000rgnp,2026-01-01T23:11:10.040Z,"6 km E of Cuauhtémoc, Mexico",earthquake,5.17,6.777,0.044,159,reviewed,us,us
+2025-10-12T16:42:39.440Z,-32.6288,-70.0705,115.751,4.5,mb,33,87,0.427,0.6,us,us6000rgra,2026-01-01T23:11:10.040Z,"54 km ENE of Los Andes, Chile",earthquake,5.51,4.767,0.164,11,reviewed,us,us
+2025-10-13T01:28:07.009Z,-30.6621,-71.8322,26.124,4.9,mwr,101,134,0.17,0.87,us,us6000rgsu,2026-01-01T23:11:11.040Z,"61 km W of Ovalle, Chile",earthquake,4.58,4.432,0.037,69,reviewed,us,us
+2025-10-13T18:58:40.261Z,-32.0649,-69.4448,112.926,4.6,mwr,59,41,0.838,0.98,us,us6000rgxx,2026-01-01T23:11:12.040Z,"81 km S of Calingasta, Argentina",earthquake,4.65,5.009,0.061,26,reviewed,us,us
+2025-10-14T04:24:44.426Z,-22.4554,-113.227,10,4.6,mb,42,161,36.187,0.43,us,us6000rgzs,2026-01-01T23:11:12.040Z,"Easter Island region",earthquake,9.4,1.887,0.088,39,reviewed,us,us
+2025-10-14T04:43:34.804Z,-21.9025,-68.6002,115.771,4.8,mww,121,39,0.605,0.8,us,us6000rgzk,2026-01-01T23:11:12.040Z,"69 km NNE of Calama, Chile",earthquake,5.53,5.778,0.089,12,reviewed,us,us
+2025-10-14T16:20:52.910Z,19.8853,-109.4657,10,4.8,mww,190,181,7.041,0.8,us,us6000rh4j,2026-01-01T23:11:13.040Z,"Revilla Gigedo Islands region",earthquake,8.03,1.915,0.071,19,reviewed,us,us
+2025-10-14T17:10:17.378Z,-20.2302,-68.9489,96.916,5.2,mww,93,28,0.211,1,us,us6000rh4q,2026-01-01T23:11:13.040Z,"74 km E of La Tirana, Chile",earthquake,5.33,3.402,0.071,19,reviewed,us,us
+2025-10-15T10:12:04.411Z,9.9182,-70.7624,10,4.5,mb,89,149,1.036,0.53,us,us6000rh9a,2026-01-09T15:38:36.040Z,"19 km ENE of Mene Grande, Venezuela",earthquake,5.68,1.888,0.061,78,reviewed,us,us
+2025-10-15T11:43:39.780Z,-30.7202,-71.5158,37.151,5.6,mww,183,67,0.113,0.88,us,us6000rh9m,2026-01-09T15:38:37.040Z,"33 km WSW of Ovalle, Chile",earthquake,4.73,6.137,0.073,18,reviewed,us,us
+2025-10-15T13:37:41.488Z,-27.0844,-70.0839,68.743,4.5,mb,48,75,0.363,0.8,us,us6000rha5,2026-01-09T15:38:37.040Z,"39 km NE of Copiapó, Chile",earthquake,3.94,4.794,0.089,37,reviewed,us,us
+2025-10-16T04:56:12.157Z,-44.3879,-81.819,10,4.7,mb,33,142,7.007,0.98,us,us6000rhfy,2026-01-09T15:38:37.040Z,"West Chile Rise",earthquake,12.77,1.916,0.095,34,reviewed,us,us
+2025-10-17T01:14:36.332Z,17.0899,-85.274,10,4.7,mb,59,52,4.649,1.02,us,us6000rhpq,2026-01-09T15:38:38.040Z,"93 km NE of Savannah Bight, Honduras",earthquake,8.29,1.929,0.031,311,reviewed,us,us
+2025-10-17T01:15:10.876Z,-30.7154,-71.436,45.905,4.6,mb,36,99,0.176,0.79,us,us6000rhpp,2026-01-09T15:38:38.040Z,"26 km WSW of Ovalle, Chile",earthquake,4.57,3.986,0.151,13,reviewed,us,us
+2025-10-17T12:14:04.525Z,-41.2714,-91.1289,10,4.5,mb,47,140,15.067,0.53,us,us6000rhs4,2026-01-09T15:38:39.040Z,"southeast of Easter Island",earthquake,13.83,1.901,0.082,44,reviewed,us,us
+2025-10-17T13:35:24.770Z,16.3541,-98.8313,10,4.5,mb,100,163,0.677,0.67,us,us6000rhsb,2026-01-09T15:38:39.040Z,"20 km SSW of Barra de Tecoanapa, Mexico",earthquake,5.37,1.931,0.038,205,reviewed,us,us
+2025-10-18T23:16:10.816Z,-17.3978,-70.5794,10,4.5,mb,29,135,0.994,0.87,us,us6000ri2v,2026-01-09T15:38:40.040Z,"7 km WNW of Ilabaya, Peru",earthquake,5.25,1.875,0.121,20,reviewed,us,us
+2025-10-20T09:14:54.218Z,-52.1341,-61.695,10,4.7,mb,37,60,2.296,0.71,us,us6000ri9l,2026-01-09T15:38:42.040Z,"Falkland Islands region",earthquake,6.86,1.895,0.085,42,reviewed,us,us
+2025-10-20T19:13:46.134Z,18.6375,-70.6249,10,4.7,mww,63,104,0.715,1.01,us,us6000rich,2026-03-21T21:42:56.169Z,"16 km NW of San José de Ocoa, Dominican Republic",earthquake,4.39,1.842,0.089,12,reviewed,us,us
+2025-10-21T05:24:10.010Z,-8.639,-76.1226,10,4.7,mb,58,128,3.402,0.7,us,us6000rief,2026-01-09T15:38:43.040Z,"42 km ESE of Uchiza, Peru",earthquake,10.23,1.88,0.068,65,reviewed,us,us
+2025-10-21T07:32:31.903Z,12.2142,-64.7835,10,4.5,mb,49,65,2.047,0.82,us,us6000rieq,2026-01-09T15:38:43.040Z,"153 km NW of Juan Griego, Venezuela",earthquake,6.99,1.914,0.1,33,reviewed,us,us
+2025-10-21T14:08:37.149Z,-32.3756,-69.7362,118.266,4.8,mww,131,39,0.789,0.82,us,us6000rigb,2026-01-09T15:38:43.040Z,"95 km ENE of Los Andes, Chile",earthquake,4.62,4.615,0.086,13,reviewed,us,us
+2025-10-21T23:06:08.963Z,14.4479,-90.4307,177.934,4.7,mb,35,171,0.832,0.65,us,us6000rijz,2026-01-09T15:38:44.040Z,"2 km SSE of Fraijanes, Guatemala",earthquake,7.55,7.663,0.045,147,reviewed,us,us
+2025-10-22T00:05:44.495Z,-3.6137,-79.8408,77.13,5.5,mww,102,28,1.28,0.53,us,us6000rik7,2026-01-15T22:46:45.040Z,"19 km WNW of Piñas, Ecuador",earthquake,6.32,4.537,0.041,56,reviewed,us,us
+2025-10-22T03:57:05.548Z,9.2522,-84.2408,20,5.9,mww,106,123,0.539,1.36,us,us6000ril5,2026-06-10T03:17:03.877Z,"21 km SSW of Quepos, Costa Rica",earthquake,3.58,1.86,0.034,84,reviewed,us,us
+2025-10-22T11:00:57.079Z,-24.32,-67.3769,176.819,4.6,mb,15,182,1.548,0.81,us,us6000rin0,2026-01-15T22:46:47.040Z,"108 km W of San Antonio de los Cobres, Argentina",earthquake,13.19,11.728,0.151,13,reviewed,us,us
+2025-10-22T18:58:28.256Z,14.3348,-91.8126,85.517,4.7,mb,112,40,1.961,0.92,us,us6000riqw,2026-01-15T22:46:48.040Z,"11 km ENE of Champerico, Guatemala",earthquake,8.99,5.342,0.033,279,reviewed,us,us
+2025-10-23T14:25:13.218Z,-54.0502,-58.1972,10,5,mb,76,137,2.38,0.55,us,us6000rivm,2026-01-15T22:46:49.040Z,"Falkland Islands region",earthquake,12.46,1.836,0.069,68,reviewed,us,us
+2025-10-23T21:22:01.801Z,-31.2417,-68.2875,109.632,4.5,mb,36,74,0.446,1.12,us,us6000rj0i,2026-01-15T22:46:49.040Z,"29 km NE of San Martín, Argentina",earthquake,2.87,5.422,0.172,10,reviewed,us,us
+2025-10-24T20:22:03.132Z,-24.5383,-115.9846,10,4.6,mb,79,160,6.522,0.44,us,us6000rna0,2026-01-15T22:46:51.040Z,"southern East Pacific Rise",earthquake,13.85,1.922,0.066,74,reviewed,us,us
+2025-10-24T21:30:52.388Z,11.3798,-71.8215,96.556,4.7,mb,57,104,2.742,0.49,us,us6000rjb5,2026-01-15T22:46:51.040Z,"45 km E of Maicao, Colombia",earthquake,11.01,8.154,0.037,217,reviewed,us,us
+2025-10-24T23:50:55.935Z,10.8149,-61.9692,79.064,4.8,mww,44,52,3.975,1.07,us,us6000rjbl,2026-01-15T22:46:51.040Z,"44 km NE of Güiria, Venezuela",earthquake,12.03,9.193,0.098,10,reviewed,us,us
+2025-10-25T15:18:22.983Z,-34.8108,-108.6124,10,4.9,mb,82,155,7.685,0.43,us,us6000rjg5,2026-01-15T22:46:53.040Z,"southern East Pacific Rise",earthquake,13.8,1.908,0.055,105,reviewed,us,us
+2025-10-25T17:29:35.799Z,-45.6919,-77.5614,10,5.2,mww,123,100,3.846,0.46,us,us6000rjgm,2026-01-15T22:46:53.040Z,"Off the coast of Aisen, Chile",earthquake,9.21,1.81,0.071,19,reviewed,us,us
+2025-10-25T22:09:35.972Z,-18.3721,-71.3946,34.616,4.6,mb,32,137,1,1.24,us,us6000rjhe,2026-01-15T22:46:53.040Z,"80 km S of Pacocha, Peru",earthquake,6.81,5.57,0.119,23,reviewed,us,us
+2025-10-26T10:05:15.134Z,-31.7665,-69.0077,106.276,4.5,mb,70,49,0.362,0.59,us,us6000rjjj,2026-01-15T22:46:54.040Z,"35 km SW of Villa Basilio Nievas, Argentina",earthquake,5.03,4.958,0.072,57,reviewed,us,us
+2025-10-26T13:29:31.986Z,14.9056,-93.3302,75.536,4.5,mb,33,182,1.151,0.84,us,us6000rjk3,2026-01-15T22:46:54.040Z,"62 km SSW of La Esperanza (El Zapotal), Mexico",earthquake,7.81,11.99,0.05,118,reviewed,us,us
+2025-10-26T19:08:09.278Z,-33.8803,-70.4707,107.73,4.5,mb,48,68,0.206,0.49,us,us6000rjml,2026-01-15T22:46:55.040Z,"26 km ESE of Paine, Chile",earthquake,4.33,4.703,0.08,46,reviewed,us,us
+2025-10-26T23:47:25.131Z,-36.9573,-96.0045,10,5.1,mww,72,102,14.945,0.55,us,us6000rjnc,2026-01-15T22:46:55.040Z,"West Chile Rise",earthquake,12.46,1.812,0.071,19,reviewed,us,us
+2025-10-27T12:38:40.364Z,16.5419,-59.5574,9,6.5,mww,161,21,1.456,0.71,us,us6000rjq8,2026-01-15T22:46:56.040Z,"164 km E of Beauséjour, Guadeloupe",earthquake,6.06,1.83,0.031,101,reviewed,us,us
+2025-10-27T12:46:27.773Z,16.4789,-59.5812,10,5.2,mb,108,58,1.425,0.52,us,us6000rnt6,2026-01-15T22:46:56.040Z,"160 km E of Beauséjour, Guadeloupe",earthquake,6.68,1.876,0.044,174,reviewed,us,us
+2025-10-27T12:54:59.210Z,16.5156,-59.5269,10,5.7,mww,145,28,1.481,0.68,us,us6000rjqj,2026-01-15T22:46:57.040Z,"166 km E of Beauséjour, Guadeloupe",earthquake,6.48,1.75,0.056,31,reviewed,us,us
+2025-10-27T13:26:51.532Z,16.5098,-59.6184,10,5.4,mww,136,37,1.394,0.68,us,us6000rjr7,2026-01-15T22:46:57.040Z,"157 km E of Beauséjour, Guadeloupe",earthquake,6.14,1.735,0.065,23,reviewed,us,us
+2025-10-27T13:52:06.139Z,16.5841,-59.6942,10,4.6,mb,60,146,1.334,0.65,us,us6000rnt2,2026-01-15T22:46:57.040Z,"150 km ENE of Beauséjour, Guadeloupe",earthquake,6.69,1.926,0.061,81,reviewed,us,us
+2025-10-27T16:37:09.647Z,16.5347,-59.5172,10,4.5,mb,43,217,1.493,0.79,us,us6000rnt4,2026-01-15T22:46:57.040Z,"168 km E of Beauséjour, Guadeloupe",earthquake,7.99,1.958,0.109,25,reviewed,us,us
+2025-10-27T18:40:06.652Z,16.501,-59.5122,10,4.9,mb,76,61,1.503,0.73,us,us6000rjsg,2026-01-15T22:46:57.040Z,"168 km E of Beauséjour, Guadeloupe",earthquake,8.24,1.867,0.032,309,reviewed,us,us
+2025-10-27T22:16:03.528Z,16.5462,-59.5533,10,4.5,mb,67,164,1.461,0.59,us,us6000rjtd,2026-01-15T22:46:57.040Z,"164 km E of Beauséjour, Guadeloupe",earthquake,6.4,1.94,0.089,37,reviewed,us,us
+2025-10-27T23:51:36.819Z,16.5243,-59.6954,10,4.6,mb,46,146,1.323,0.51,us,us6000rjtz,2026-01-15T22:46:58.040Z,"149 km E of Beauséjour, Guadeloupe",earthquake,6.1,1.92,0.063,76,reviewed,us,us
+2025-10-28T02:26:02.316Z,16.5187,-59.7045,10,4.6,mb,61,128,1.323,0.52,us,us6000rjuf,2026-01-15T22:46:58.040Z,"148 km E of Beauséjour, Guadeloupe",earthquake,7.13,1.908,0.092,35,reviewed,us,us
+2025-10-28T02:26:14.838Z,16.4546,-59.8077,10,4.5,mb,16,234,1.216,0.65,us,us6000rjui,2026-01-15T22:46:58.040Z,"136 km E of Beauséjour, Guadeloupe",earthquake,6.77,1.952,0.204,7,reviewed,us,us
+2025-10-28T07:57:45.941Z,-23.3662,-68.5651,99.459,4.6,mwr,62,54,0.544,0.82,us,us6000rjvv,2026-01-15T22:46:58.040Z,"62 km SW of San Pedro de Atacama, Chile",earthquake,5.79,4.295,0.066,22,reviewed,us,us
+2025-10-28T08:41:42.053Z,16.4882,-59.5936,10,4.6,mb,52,166,1.415,0.83,us,us6000rjw3,2026-01-15T22:46:59.040Z,"159 km E of Beauséjour, Guadeloupe",earthquake,6.82,1.922,0.044,155,reviewed,us,us
+2025-10-28T08:42:19.076Z,-31.5078,-66.328,147.125,4.9,mb,84,36,1.317,0.94,us,us6000rjw2,2026-01-15T22:46:59.040Z,"77 km NW of Candelaria, Argentina",earthquake,6.52,5.514,0.029,383,reviewed,us,us
+2025-10-28T18:17:46.278Z,-30.9493,-69.4723,108.987,4.7,mb,61,31,0.908,0.63,us,us6000rk0z,2026-01-15T22:46:59.040Z,"42 km N of Calingasta, Argentina",earthquake,4.74,5.577,0.076,52,reviewed,us,us
+2025-10-29T07:33:01.149Z,16.4525,-59.6036,10,4.7,mb,53,151,1.401,0.75,us,us6000rk4p,2026-01-27T17:59:01.040Z,"157 km E of Beauséjour, Guadeloupe",earthquake,6.48,1.917,0.056,95,reviewed,us,us
+2025-10-29T15:45:43.653Z,16.4815,-59.454,10,4.6,mb,31,188,1.547,0.77,us,us6000rp5s,2026-01-27T17:59:09.040Z,"174 km E of Beauséjour, Guadeloupe",earthquake,8.01,1.949,0.146,14,reviewed,us,us
+2025-10-29T16:10:56.543Z,16.5778,-59.56,10,4.8,mb,79,130,1.46,0.88,us,us6000rk5z,2026-01-27T17:59:01.040Z,"164 km E of Beauséjour, Guadeloupe",earthquake,7.43,1.899,0.078,51,reviewed,us,us
+2025-10-30T16:21:29.814Z,16.5002,-59.5129,10,4.6,mb,35,83,1.502,0.64,us,us6000rkee,2026-01-27T17:59:02.040Z,"168 km E of Beauséjour, Guadeloupe",earthquake,6.87,1.766,0.125,19,reviewed,us,us
+2025-10-31T13:04:26.434Z,7.1025,-82.283,10,4.8,mb,83,86,3.127,0.73,us,us6000rkke,2026-01-27T17:59:03.040Z,"121 km SSE of Burica, Panama",earthquake,6.65,1.885,0.044,160,reviewed,us,us
+2025-11-01T17:42:40.941Z,16.8258,-93.795,165.948,4.5,mb,117,100,0.593,0.8,us,us6000rky8,2026-01-27T17:59:04.040Z,"4 km WNW of Francisco I. Madero, Mexico",earthquake,6.83,6.118,0.053,109,reviewed,us,us
+2025-11-02T12:47:41.043Z,-16.5539,-70.9301,116.429,4.9,mb,154,128,1.728,0.72,us,us6000rl1k,2026-01-27T17:59:05.040Z,"13 km SW of Matalaque, Peru",earthquake,9.49,7.171,0.039,208,reviewed,us,us
+2025-11-02T13:16:34.616Z,-19.0071,-69.9601,80.994,4.6,mb,34,140,0.729,0.43,us,us6000rl1p,2026-01-27T17:59:05.040Z,"28 km NE of Cuya, Chile",earthquake,3.11,6.093,0.117,22,reviewed,us,us
+2025-11-02T18:40:20.790Z,-40.9692,-91.9921,10,5.3,mww,39,144,12.768,0.49,us,us6000rpke,2026-01-27T17:59:10.040Z,"West Chile Rise",earthquake,13.01,1.908,0.073,18,reviewed,us,us
+2025-11-02T18:43:50.140Z,-19.9271,-71.0536,12.402,4.5,mwr,28,139,0.932,0.79,us,us6000rl2k,2026-01-27T17:59:05.040Z,"99 km WNW of Puerto, Chile",earthquake,4.64,4.508,0.053,34,reviewed,us,us
+2025-11-02T18:51:46.345Z,-36.947,-74.1043,11.984,4.6,mwr,43,124,2.469,1.4,us,us6000rl2m,2026-01-27T17:59:05.040Z,"77 km WNW of Arauco, Chile",earthquake,7.16,4.964,0.071,19,reviewed,us,us
+2025-11-02T23:19:30.235Z,17.7821,-94.1975,188.331,5,mb,96,94,2.472,0.71,us,us6000rl3p,2026-01-27T17:59:05.040Z,"17 km SW of Las Choapas, Mexico",earthquake,9.96,6.24,0.024,534,reviewed,us,us
+2025-11-03T15:51:54.851Z,-27.4251,-71.4617,24.772,5.5,mww,119,66,0.611,0.76,us,us6000rl7b,2026-01-27T17:59:07.040Z,"111 km W of Copiapó, Chile",earthquake,4.76,3.404,0.073,18,reviewed,us,us
+2025-11-05T00:33:04.808Z,-35.243,-105.9731,10,5.1,mb,77,40,8.584,0.57,us,us6000rlk8,2026-01-29T22:05:23.040Z,"southern East Pacific Rise",earthquake,11.01,1.758,0.04,206,reviewed,us,us
+2025-11-05T01:48:31.492Z,-35.3807,-105.7786,10,5,mb,64,143,8.772,1,us,us6000rlkl,2026-01-29T22:05:31.040Z,"southern East Pacific Rise",earthquake,12.2,1.893,0.073,60,reviewed,us,us
+2025-11-06T05:21:05.693Z,13.09,-88.6169,78.191,4.6,mb,70,142,0.473,0.7,us,us6000rltt,2026-01-29T22:05:27.040Z,"22 km SSW of Puerto El Triunfo, El Salvador",earthquake,7.59,6.649,0.05,122,reviewed,us,us
+2025-11-06T08:48:23.189Z,3.3758,-82.9263,10,4.8,mb,71,146,4.571,0.67,us,us6000rlum,2026-01-29T22:05:32.040Z,"south of Panama",earthquake,8.19,1.834,0.074,56,reviewed,us,us
+2025-11-06T08:55:56.825Z,3.304,-83.0598,10,4.6,mb,33,175,4.659,0.33,us,us6000rlup,2026-01-29T22:05:32.040Z,"off the coast of Central America",earthquake,10.47,1.954,0.122,20,reviewed,us,us
+2025-11-06T12:13:11.985Z,17.3336,-94.2491,170.032,4.7,mb,47,69,0.1,1.31,us,us6000rlv7,2026-01-29T22:05:30.040Z,"9 km NNE of Helio García Alfaro, Mexico",earthquake,6.39,5.965,0.049,124,reviewed,us,us
+2025-11-06T12:14:49.951Z,14.0308,-91.8454,41.85,4.7,mb,106,179,1.143,0.85,us,us6000rlv6,2026-01-29T22:05:24.040Z,"29 km SSE of Champerico, Guatemala",earthquake,10.34,10.862,0.059,88,reviewed,us,us
+2025-11-06T13:25:55.260Z,27.9976,-111.9574,10,4.7,mb,44,158,4.014,0.77,us,us6000rlvh,2026-01-29T22:05:26.040Z,"78 km NNE of Santa Rosalía, Mexico",earthquake,8.13,1.901,0.044,157,reviewed,us,us
+2025-11-06T16:36:09.974Z,27.9155,-111.9365,10,4.8,mww,136,63,0.652,0.83,us,us6000rlvz,2026-01-29T22:05:28.040Z,"71 km NNE of Santa Rosalía, Mexico",earthquake,5.16,1.884,0.05,39,reviewed,us,us
+2025-11-06T23:11:15.301Z,-1.2716,-77.6039,186.918,4.5,mb,75,62,0.475,0.74,us,us6000rm0g,2026-01-29T22:05:32.040Z,"38 km SE of Tena, Ecuador",earthquake,8.05,2.115,0.054,103,reviewed,us,us
+2025-11-07T12:04:30.070Z,27.9293,-111.8864,10,5.6,mww,77,54,0.684,0.46,us,us6000rm2p,2026-01-29T22:05:29.040Z,"75 km NNE of Santa Rosalía, Mexico",earthquake,5.22,2.437,0.032,91,reviewed,us,us
+2025-11-07T12:16:06.963Z,27.8871,-111.887,10,4.9,mb,57,110,0.647,0.8,us,us7000rdyu,2026-01-29T22:05:26.040Z,"71 km NNE of Santa Rosalía, Mexico",earthquake,4.15,1.895,0.074,57,reviewed,us,us
+2025-11-07T12:59:22.537Z,27.9008,-111.921,10,4.7,mww,107,122,0.645,0.41,us,us6000rm33,2026-01-29T22:05:28.040Z,"70 km NNE of Santa Rosalía, Mexico",earthquake,6.62,1.942,0.054,33,reviewed,us,us
+2025-11-07T22:26:27.862Z,16.3742,-59.7104,10,4.9,mb,51,129,1.303,0.66,us,us6000rm77,2026-01-29T22:05:27.040Z,"145 km E of Beauséjour, Guadeloupe",earthquake,7.28,1.934,0.04,199,reviewed,us,us
+2025-11-08T04:31:33.612Z,7.6856,-82.2567,10,4.6,mb,41,248,2.676,0.79,us,us6000rm84,2026-01-29T22:05:27.040Z,"59 km S of Boca Chica, Panama",earthquake,9.75,2.004,0.046,141,reviewed,us,us
+2025-11-09T01:04:21.990Z,16.4847,-59.6373,10,4.6,mb,38,82,1.373,0.81,us,us7000rec1,2026-01-29T22:05:35.040Z,"154 km E of Beauséjour, Guadeloupe",earthquake,5.73,1.493,0.087,40,reviewed,us,us
+2025-11-09T01:49:06.279Z,13.0116,-88.6876,71.643,4.9,mb,57,146,0.577,1.18,us,us6000rmbn,2026-01-29T22:05:29.040Z,"33 km SSW of Puerto El Triunfo, El Salvador",earthquake,6.78,5.478,0.028,398,reviewed,us,us
+2025-11-09T06:08:47.260Z,-8.9619,-108.8322,10,4.9,mb,60,132,19.691,0.9,us,us6000rmel,2026-01-29T22:05:33.040Z,"central East Pacific Rise",earthquake,8.72,1.897,0.06,87,reviewed,us,us
+2025-11-09T07:06:13.520Z,16.9906,-94.3742,118.476,4.5,mb,55,119,0.392,1.12,us,us6000rmds,2026-01-29T22:05:30.040Z,"30 km SW of La Horqueta (Poblado Doce), Mexico",earthquake,7.34,5.344,0.042,165,reviewed,us,us
+2025-11-09T13:42:12.680Z,-8.5607,-79.5675,41.559,4.8,mb,64,139,4.334,1,us,us6000rmfv,2026-01-29T22:05:27.040Z,"73 km SW of Huanchaquito Alto, Peru",earthquake,11.12,8.117,0.043,166,reviewed,us,us
+2025-11-09T16:00:31.804Z,-24.2567,-66.9839,161.926,4.8,mb,63,38,2.536,1,us,us6000rmgl,2026-01-29T22:05:33.040Z,"67 km W of San Antonio de los Cobres, Argentina",earthquake,7.19,7.007,0.032,294,reviewed,us,us
+2025-11-10T04:38:12.977Z,8.9418,-40.5029,10,4.6,mb,23,71,12.636,0.78,us,us7000reev,2026-01-29T22:05:36.040Z,"central Mid-Atlantic Ridge",earthquake,6.88,1.883,0.126,19,reviewed,us,us
+2025-11-10T09:10:21.093Z,-37.595,-69.999,212.402,4.9,mb,69,101,2.297,0.84,us,us6000rmka,2026-01-29T22:05:33.040Z,"34 km SE of Chos Malal, Argentina",earthquake,8.63,6.993,0.068,68,reviewed,us,us
+2025-11-10T10:49:30.720Z,-23.4587,-70.4225,52.408,5.4,mww,110,48,0.132,1.08,us,us6000rmki,2026-01-29T22:05:26.040Z,"21 km N of Antofagasta, Chile",earthquake,6.64,4.319,0.054,33,reviewed,us,us
+2025-11-10T17:37:25.644Z,10.5647,-42.6107,10,4.9,mb,90,34,11.318,0.92,us,us6000rmmu,2026-01-29T22:05:34.040Z,"northern Mid-Atlantic Ridge",earthquake,10.32,1.859,0.053,114,reviewed,us,us
+2025-11-11T03:28:36.653Z,13.7371,-58.4556,10,4.9,mww,124,59,2.409,0.59,us,us6000rmpy,2026-01-29T22:05:29.040Z,"128 km ENE of Crane, Barbados",earthquake,7.54,1.826,0.089,12,reviewed,us,us
+2025-11-11T04:53:40.543Z,27.0516,-44.3397,10,4.5,mb,17,119,42.586,0.7,us,us7000reg9,2026-01-29T22:05:36.040Z,"northern Mid-Atlantic Ridge",earthquake,15.13,1.912,0.163,11,reviewed,us,us
+2025-11-11T07:45:58.806Z,-16.3723,-71.208,134.686,4.8,mb,93,134,2.049,0.65,us,us6000rmqw,2026-01-29T22:05:27.040Z,"20 km E of Chiguata, Peru",earthquake,9.27,7.388,0.03,339,reviewed,us,us
+2025-11-11T10:32:45.241Z,-19.3638,-69.1928,10,4.5,mb,43,113,0.774,0.69,us,us6000rmr9,2026-01-29T22:05:27.040Z,"25 km ESE of Camiña, Chile",earthquake,4.85,1.894,0.093,34,reviewed,us,us
+2025-11-11T10:35:07.785Z,-19.3783,-69.1574,10,4.7,mb,58,111,0.759,0.51,us,us6000rmrc,2026-01-29T22:05:30.040Z,"29 km ESE of Camiña, Chile",earthquake,4.67,1.887,0.079,48,reviewed,us,us
+2025-11-11T18:01:17.783Z,-41.2422,-85.6212,10,4.5,mb,22,132,9.307,0.64,us,us6000rmsi,2026-01-29T22:05:34.040Z,"West Chile Rise",earthquake,7.44,1.863,0.144,14,reviewed,us,us
+2025-11-12T04:38:40.152Z,-41.1294,-91.2628,10,4.8,mb,59,142,13.568,0.66,us,us6000rmwl,2026-02-10T15:55:07.040Z,"southeast of Easter Island",earthquake,13.2,1.898,0.077,52,reviewed,us,us
+2025-11-12T04:52:28.681Z,-41.0183,-91.0404,10,4.6,mb,30,181,14.482,1.23,us,us6000rmx3,2026-02-10T15:55:07.040Z,"southeast of Easter Island",earthquake,11.18,1.94,0.11,25,reviewed,us,us
+2025-11-12T13:12:02.568Z,-19.3168,-69.1207,6.982,4.8,mb,47,118,0.357,0.7,us,us6000rmy6,2026-02-10T15:55:07.040Z,"32 km E of Camiña, Chile",earthquake,4.97,4.559,0.09,38,reviewed,us,us
+2025-11-13T08:33:18.756Z,8.3505,-82.7848,13.425,4.5,mb,39,134,1.834,0.59,us,us6000rn37,2026-02-10T15:55:08.040Z,"2 km ENE of Manaca Norte, Panama",earthquake,9.97,5.728,0.095,32,reviewed,us,us
+2025-11-13T09:04:41.899Z,-16.1216,-73.2617,101.436,4.8,mb,62,139,3.576,0.68,us,us6000rn3c,2026-02-10T15:55:08.040Z,"14 km SW of Urasqui, Peru",earthquake,8.74,7.173,0.049,130,reviewed,us,us
+2025-11-14T00:45:57.884Z,6.9817,-34.0141,10,5,mb,51,63,12.862,0.89,us,us6000rn6f,2026-02-10T15:55:09.040Z,"central Mid-Atlantic Ridge",earthquake,11.07,1.849,0.059,92,reviewed,us,us
+2025-11-14T04:37:37.768Z,-28.0386,-66.7387,157.596,4.5,mb,49,43,3.277,0.84,us,us6000rn73,2026-02-10T15:55:09.040Z,"52 km SE of Londres, Argentina",earthquake,4.8,8.753,0.171,10,reviewed,us,us
+2025-11-14T07:49:01.247Z,16.44,-59.6951,10,4.5,mb,42,160,1.322,0.82,us,us6000rn7r,2026-02-10T15:55:09.040Z,"148 km E of Beauséjour, Guadeloupe",earthquake,7.53,1.937,0.099,30,reviewed,us,us
+2025-11-15T06:13:57.714Z,-28.8239,-71.5282,31.144,5,mww,174,117,0.735,0.7,us,us6000rnf6,2026-02-10T15:55:10.040Z,"79 km WSW of Vallenar, Chile",earthquake,3.75,3.886,0.086,13,reviewed,us,us
+2025-11-15T07:10:02.334Z,-23.6271,-66.6297,214.992,4.5,mb,81,46,1.575,0.99,us,us6000rnfj,2026-02-10T15:55:10.040Z,"72 km NNW of San Antonio de los Cobres, Argentina",earthquake,9.86,7.277,0.062,76,reviewed,us,us
+2025-11-15T15:43:47.955Z,16.3807,-59.5794,10,4.9,mb,139,47,1.42,0.7,us,us6000rngx,2026-02-10T15:55:10.040Z,"159 km E of Beauséjour, Guadeloupe",earthquake,6.25,1.866,0.03,342,reviewed,us,us
+2025-11-15T16:45:10.027Z,-30.6456,-71.7212,21.03,4.6,mwr,162,101,0.833,0.57,us,us6000rnh3,2026-02-10T15:55:10.040Z,"50 km W of Ovalle, Chile",earthquake,4.31,3.928,0.044,50,reviewed,us,us
+2025-11-16T11:51:59.033Z,8.9516,-83.1982,62.114,4.5,mb,58,75,1.118,0.97,us,us6000rnks,2026-02-10T15:55:11.040Z,"28 km SSE of Buenos Aires, Costa Rica",earthquake,8.13,6.964,0.055,96,reviewed,us,us
+2025-11-16T21:44:09.573Z,19.5027,-109.0053,10,5.2,mww,64,111,1.952,0.9,us,us6000rnmy,2026-02-10T15:55:11.040Z,"Revilla Gigedo Islands region",earthquake,6.71,1.76,0.055,32,reviewed,us,us
+2025-11-17T00:46:17.686Z,-11.0486,-106.3259,10,5,mb,76,86,16.242,0.5,us,us6000rnnl,2026-02-10T15:55:11.040Z,"central East Pacific Rise",earthquake,9.33,1.84,0.036,244,reviewed,us,us
+2025-11-17T05:06:08.198Z,-0.3643,-91.5245,10,4.7,mb,55,178,0.562,0.61,us,us6000rnpi,2026-02-10T15:55:12.040Z,"90 km NW of Puerto Villamil, Ecuador",earthquake,7.49,1.9,0.052,113,reviewed,us,us
+2025-11-17T17:23:03.435Z,12.0939,-86.5275,124.311,5.2,mww,75,127,0.769,0.92,us,us6000rnrz,2026-02-10T15:55:12.040Z,"12 km N of Villa El Carmen, Nicaragua",earthquake,7.68,5.919,0.043,52,reviewed,us,us
+2025-11-17T18:30:23.573Z,9.0054,-83.9276,25.007,4.7,mb,56,137,0.735,0.84,us,us6000rntr,2026-02-10T15:55:12.040Z,"44 km W of Puerto Cortés, Costa Rica",earthquake,8.02,6.142,0.08,47,reviewed,us,us
+2025-11-18T07:11:32.343Z,-24.0656,-66.9981,183.36,4.9,mww,105,34,1.55,0.98,us,us6000rnwe,2026-02-10T15:55:13.040Z,"71 km WNW of San Antonio de los Cobres, Argentina",earthquake,9.09,5.463,0.065,23,reviewed,us,us
+2025-11-18T21:25:50.296Z,-40.3837,-91.5178,10,4.7,mb,31,153,14.509,0.81,us,us6000rp0z,2026-02-10T15:55:13.040Z,"West Chile Rise",earthquake,14.3,1.911,0.088,39,reviewed,us,us
+2025-11-18T22:36:33.063Z,8.8279,-84.0117,10,5.5,mww,96,84,0.908,0.79,us,us6000rp1a,2026-02-10T15:55:14.040Z,"55 km WSW of Puerto Cortés, Costa Rica",earthquake,5.01,1.68,0.035,77,reviewed,us,us
+2025-11-19T01:38:54.364Z,10.9296,-62.7828,122.292,5,mww,67,92,3.959,0.97,us,us6000rp2d,2026-02-20T16:07:29.040Z,"40 km N of Yaguaraparo, Venezuela",earthquake,11.02,7.323,0.056,31,reviewed,us,us
+2025-11-19T06:39:00.968Z,-37.9342,-75.3162,10,5,mww,75,101,2.439,1.06,us,us6000rp3h,2026-02-20T16:07:30.040Z,"150 km WSW of Lebu, Chile",earthquake,8.47,1.799,0.052,35,reviewed,us,us
+2025-11-19T08:13:09.788Z,16.3594,-97.9939,32.37,4.6,mb,92,138,0.655,1.31,us,us6000rp3p,2026-02-20T16:07:30.040Z,"3 km NW of Rancho Viejo, Mexico",earthquake,5.85,6.26,0.035,245,reviewed,us,us
+2025-11-19T18:46:21.332Z,-20.7601,-71.9799,10,4.5,mb,36,139,1.71,0.77,us,us6000rp79,2026-02-20T16:07:30.040Z,"199 km WSW of Puerto, Chile",earthquake,6.79,1.904,0.171,10,reviewed,us,us
+2025-11-20T02:55:20.690Z,16.3022,-59.6409,10,4.5,mb,50,150,1.36,0.76,us,us6000rp9y,2026-02-20T16:07:31.040Z,"153 km E of Beauséjour, Guadeloupe",earthquake,7.18,1.919,0.104,27,reviewed,us,us
+2025-11-20T03:44:38.860Z,13.8189,-91.7786,39.778,4.7,mww,54,158,1.364,0.89,us,us6000rpa2,2026-02-20T16:07:31.040Z,"54 km SSE of Champerico, Guatemala",earthquake,8.9,9.11,0.071,19,reviewed,us,us
+2025-11-20T07:26:04.140Z,13.207,-87.7745,196.976,4.6,mb,71,135,2.069,0.82,us,us6000rpb0,2026-02-20T16:07:31.040Z,"14 km SE of Conchagua, El Salvador",earthquake,10.35,10.218,0.064,74,reviewed,us,us
+2025-11-20T13:18:39.147Z,-11.6482,-75.8815,109.205,4.5,mb,25,107,0.999,0.58,us,us6000rpc4,2026-02-20T16:07:31.040Z,"12 km SSE of Santa Rosa de Sacco, Peru",earthquake,13.19,11.882,0.078,48,reviewed,us,us
+2025-11-20T19:45:23.414Z,-31.2384,-68.9387,116.914,4.7,mb,40,46,0.383,1.19,us,us6000rpfi,2026-02-20T16:07:32.040Z,"39 km NNW of Villa Basilio Nievas, Argentina",earthquake,4.46,3.412,0.108,26,reviewed,us,us
+2025-11-21T00:42:38.478Z,-24.0294,-66.7098,199.374,4.6,mww,68,43,1.723,0.99,us,us6000rph4,2026-02-20T16:07:32.040Z,"44 km WNW of San Antonio de los Cobres, Argentina",earthquake,6.5,6.507,0.11,8,reviewed,us,us
+2025-11-21T19:47:06.830Z,9.2728,-84.1423,45.043,4.5,mb,79,133,0.485,0.58,us,us6000rppd,2026-02-20T16:07:33.040Z,"17 km S of Quepos, Costa Rica",earthquake,7.99,8.836,0.062,77,reviewed,us,us
+2025-11-22T10:29:01.638Z,11.0286,-85.1706,218.702,4.5,mb,33,79,0.222,0.64,us,us6000rptb,2026-02-20T16:07:33.040Z,"9 km NNW of San José, Costa Rica",earthquake,9.28,2.886,0.057,90,reviewed,us,us
+2025-11-22T13:46:22.782Z,16.5189,-59.498,10,4.6,mb,41,102,2.468,0.67,us,us6000rpus,2026-02-20T16:07:34.040Z,"169 km E of Beauséjour, Guadeloupe",earthquake,7.32,1.902,0.075,53,reviewed,us,us
+2025-11-22T18:41:20.057Z,8.8416,-84.0883,10.998,5.1,mww,159,108,0.898,0.65,us,us6000rpvb,2026-02-20T16:07:34.040Z,"63 km WSW of Puerto Cortés, Costa Rica",earthquake,5.24,3.743,0.044,50,reviewed,us,us
+2025-11-23T13:56:40.323Z,23.6902,-44.9762,10,4.7,mb,38,104,16.824,0.76,us,us6000rpyb,2026-02-20T16:07:34.040Z,"northern Mid-Atlantic Ridge",earthquake,13.47,1.917,0.092,36,reviewed,us,us
+2025-11-23T16:23:41.233Z,-21.1246,-68.5008,136.078,4.7,mb,35,67,0.925,0.82,us,us6000rpym,2026-02-20T16:07:35.040Z,"27 km WNW of Ollagüe, Chile",earthquake,6.53,5.712,0.087,40,reviewed,us,us
+2025-11-24T02:21:02.818Z,7.5142,-37.0622,10,5.3,mww,212,40,13.303,0.52,us,us6000rq0u,2026-02-20T16:07:35.040Z,"central Mid-Atlantic Ridge",earthquake,10.05,1.806,0.075,17,reviewed,us,us
+2025-11-24T12:03:56.123Z,-8.1285,-73.5609,10,4.6,mb,43,84,5.014,0.8,us,us6000rq2p,2026-02-20T16:07:35.040Z,"91 km W of Porto Walter, Brazil",earthquake,10.22,1.932,0.086,41,reviewed,us,us
+2025-11-24T13:33:18.171Z,-24.1014,-67.1654,196.088,4.5,mb,35,64,1.475,0.75,us,us6000rq31,2026-02-20T16:07:36.040Z,"87 km W of San Antonio de los Cobres, Argentina",earthquake,6.48,8.15,0.145,14,reviewed,us,us
+2025-11-25T02:13:11.498Z,-23.0889,-66.7635,197.346,4.5,mb,55,52,1.311,1.33,us,us7000rdl8,2026-02-20T16:07:41.040Z,"111 km W of El Aguilar, Argentina",earthquake,8.31,6.764,0.079,47,reviewed,us,us
+2025-11-25T09:57:03.155Z,-15.9547,-73.6683,63.994,4.9,mb,77,137,5.004,0.54,us,us7000rdmr,2026-02-20T16:07:41.040Z,"28 km N of Atico, Peru",earthquake,10.44,6.167,0.052,114,reviewed,us,us
+2025-11-26T10:53:45.483Z,-23.8661,-67.9349,117.756,4.5,mb,23,54,0.937,1.43,us,us7000rdws,2026-02-25T16:18:32.040Z,"109 km SSE of San Pedro de Atacama, Chile",earthquake,6.9,6.511,0.131,17,reviewed,us,us
+2025-11-27T06:03:11.403Z,-21.702,-68.3037,117.885,4.5,mb,73,75,0.877,0.94,us,us7000re3u,2026-02-25T16:18:34.040Z,"53 km S of Ollagüe, Chile",earthquake,7.02,7.011,0.069,62,reviewed,us,us
+2025-11-28T05:18:27.170Z,-9.0856,-108.9253,10,5.3,mww,58,168,20.349,0.69,us,us7000reab,2026-02-25T16:18:36.040Z,"central East Pacific Rise",earthquake,15.33,1.938,0.075,17,reviewed,us,us
+2025-11-28T07:13:31.893Z,-22.7597,-66.771,219.095,4.8,mb,59,43,1.313,0.86,us,us7000reaz,2026-02-25T16:18:36.040Z,"110 km W of Abra Pampa, Argentina",earthquake,10.65,7.314,0.059,90,reviewed,us,us
+2025-11-28T11:44:22.112Z,-21.4329,-66.814,212.454,4.5,mb,91,55,1.971,0.67,us,us7000rebq,2026-02-25T16:18:36.040Z,"82 km SW of Atocha, Bolivia",earthquake,6.67,7.025,0.049,123,reviewed,us,us
+2025-11-28T20:06:08.384Z,15.3677,-92.1037,153.161,5.8,mww,310,29,0.909,0.82,us,us7000rehl,2026-02-25T16:18:37.040Z,"7 km S of Amatenango de la Frontera, Mexico",earthquake,8.06,3.842,0.033,87,reviewed,us,us
+2025-11-29T00:55:12.692Z,-23.9845,-66.6652,197.499,4.7,mww,54,49,1.729,1.05,us,us7000rej9,2026-02-25T16:18:37.040Z,"43 km NW of San Antonio de los Cobres, Argentina",earthquake,7.55,6.96,0.086,13,reviewed,us,us
+2025-11-29T06:52:40.983Z,13.313,-89.049,84.992,4.9,mww,130,143,0.412,0.79,us,us7000rekd,2026-02-25T16:18:37.040Z,"20 km S of El Rosario, El Salvador",earthquake,6.49,6.172,0.068,21,reviewed,us,us
+2025-11-30T02:51:46.671Z,-28.4498,-68.9984,94.818,4.5,mb,30,46,1.596,0.97,us,us7000rep2,2026-02-25T16:18:39.040Z,"84 km WNW of Vinchina, Argentina",earthquake,6.72,7.73,0.131,17,reviewed,us,us
+2025-11-30T05:34:27.648Z,1.6999,-84.6589,10,4.5,mb,49,157,5.824,0.91,us,us7000rerw,2026-02-25T16:18:39.040Z,"off the coast of Ecuador",earthquake,10.75,1.915,0.092,34,reviewed,us,us
+2025-12-01T07:52:35.724Z,16.3206,-59.6292,10,4.5,mb,56,101,1.38,0.59,us,us6000rvpz,2026-02-25T16:18:40.040Z,"154 km E of Beauséjour, Guadeloupe",earthquake,8.31,1.909,0.099,30,reviewed,us,us
+2025-12-01T23:26:58.600Z,-9.5429,-75.2302,108.152,4.9,mww,84,68,2.9,0.55,us,us7000rezi,2026-02-25T16:18:41.040Z,"29 km WNW of Yuyapichis, Peru",earthquake,10.15,3.037,0.103,9,reviewed,us,us
+2025-12-02T04:48:24.805Z,9.9404,-70.8134,10,4.6,mb,85,52,1.064,0.67,us,us7000rf0q,2026-02-25T16:18:42.040Z,"16 km NE of Mene Grande, Venezuela",earthquake,6.6,1.889,0.07,61,reviewed,us,us
+2025-12-02T05:59:28.153Z,9.4392,-40.5327,10,4.6,mb,64,77,12.759,0.53,us,us7000rf0y,2026-02-25T16:18:42.040Z,"central Mid-Atlantic Ridge",earthquake,12.19,1.909,0.071,60,reviewed,us,us
+2025-12-02T07:34:30.673Z,9.3019,-40.681,10,5.2,mww,109,45,19.31,0.63,us,us7000rf12,2026-02-25T16:18:42.040Z,"central Mid-Atlantic Ridge",earthquake,11.36,1.867,0.071,19,reviewed,us,us
+2025-12-02T08:05:35.252Z,9.545,-40.4776,10,4.6,mb,26,59,12.844,0.69,us,us6000rvs4,2026-02-25T16:18:42.040Z,"central Mid-Atlantic Ridge",earthquake,13.05,1.887,0.136,19,reviewed,us,us
+2025-12-03T12:59:13.374Z,14.6744,-93.3167,35,4.7,mb,77,140,1.962,0.74,us,us6000rs7g,2026-03-04T18:41:46.040Z,"86 km SW of El Arenal, Mexico",earthquake,7.22,1.941,0.051,118,reviewed,us,us
+2025-12-04T03:45:06.323Z,15.9145,-95.6215,34.753,5.2,mww,60,94,0.49,0.99,us,us7000rfg4,2026-03-04T18:44:25.040Z,"9 km SE of Santiago Astata, Mexico",earthquake,7.14,6.102,0.059,28,reviewed,us,us
+2025-12-05T11:50:23.131Z,6.9005,-46.3014,10,4.9,mb,131,41,6.554,0.72,us,usd00144g2,2026-03-04T18:45:11.040Z,"North Atlantic Ocean",earthquake,8.27,1.855,0.039,205,reviewed,us,us
+2025-12-05T19:33:40.764Z,18.6143,-106.7426,10,5.5,mww,261,80,2.007,0.56,us,us6000rsti,2026-03-04T18:41:48.040Z,"201 km SW of José María Morelos, Mexico",earthquake,6.08,1.791,0.035,80,reviewed,us,us
+2025-12-05T19:47:23.636Z,7.0273,-46.2267,10,4.9,mb,101,113,6.66,0.7,us,us6000rsy0,2026-03-04T18:41:54.040Z,"North Atlantic Ocean",earthquake,10.86,1.855,0.054,109,reviewed,us,us
+2025-12-05T23:40:53.957Z,-44.136,-82.1174,10,4.6,mb,11,199,8.461,0.43,us,us7000rk3q,2026-03-04T18:44:38.040Z,"West Chile Rise",earthquake,17.29,1.99,0.182,9,reviewed,us,us
+2025-12-06T04:58:53.681Z,15.1922,-94.5793,10,4.5,mb,64,129,1.582,1.18,us,us6000rsvp,2026-03-04T18:41:50.040Z,"115 km S of San Francisco del Mar Viejo, Mexico",earthquake,5.68,1.856,0.053,103,reviewed,us,us
+2025-12-07T23:14:13.413Z,-17.7869,-70.015,109.604,4.9,mb,48,111,0.546,0.51,us,us6000rt8z,2026-03-04T18:43:16.040Z,"5 km WSW of Palca, Peru",earthquake,5.68,5.215,0.04,194,reviewed,us,us
+2025-12-08T02:27:14.174Z,12.0222,-69.6299,10,4.5,mb,61,99,3.271,1.14,us,us6000rtah,2026-03-04T18:43:23.040Z,"32 km ENE of Pueblo Nuevo, Venezuela",earthquake,8.36,1.89,0.08,45,reviewed,us,us
+2025-12-09T12:30:59.966Z,-34.802,-108.325,10,4.7,mb,48,82,7.677,0.43,us,us6000rtm7,2026-03-04T18:43:55.040Z,"southern East Pacific Rise",earthquake,11.46,1.874,0.083,44,reviewed,us,us
+2025-12-09T17:54:43.997Z,-22.8036,-66.1865,250.22,4.5,mb,105,32,1.843,0.77,us,us6000rtp8,2026-03-04T18:43:59.040Z,"51 km W of Abra Pampa, Argentina",earthquake,7.76,6.202,0.051,113,reviewed,us,us
+2025-12-10T06:38:26.810Z,-28.8423,-71.3853,44.747,5.2,mww,71,98,0.623,0.93,us,us6000rttx,2026-03-10T22:18:34.040Z,"67 km WSW of Vallenar, Chile",earthquake,4.59,3.733,0.061,26,reviewed,us,us
+2025-12-10T08:27:08.561Z,6.7742,-73.0156,164.124,5.5,mww,107,32,2.315,0.78,us,us6000rtuk,2026-03-10T22:18:34.040Z,"5 km WNW of Cepitá, Colombia",earthquake,7.31,3.658,0.052,35,reviewed,us,us
+2025-12-11T17:18:30.588Z,12.794,-89.9743,10,4.8,mww,63,152,1.118,0.93,us,us6000ru7g,2026-03-10T22:18:37.040Z,"89 km S of Acajutla, El Salvador",earthquake,6.46,1.914,0.059,28,reviewed,us,us
+2025-12-11T20:02:08.910Z,-34.803,-109.2545,10,4.7,mb,42,113,7.62,0.68,us,us6000ru9j,2026-03-10T22:18:37.040Z,"southern East Pacific Rise",earthquake,12.33,1.886,0.086,41,reviewed,us,us
+2025-12-12T00:46:18.153Z,-16.3051,-73.8752,24.142,4.5,mb,48,105,3.95,0.63,us,us6000rub6,2026-03-10T22:18:37.040Z,"29 km WSW of Atico, Peru",earthquake,8.74,5.554,0.088,41,reviewed,us,us
+2025-12-13T12:18:45.823Z,-21.2293,-68.984,90.292,5.4,mww,72,39,0.505,1.09,us,us6000run8,2026-03-10T22:18:39.040Z,"75 km W of Ollagüe, Chile",earthquake,4.7,4.303,0.071,19,reviewed,us,us
+2025-12-13T21:21:40.811Z,13.2092,-91.2553,10,4.7,mww,55,162,1.592,0.94,us,us6000ruq2,2026-03-10T22:18:40.040Z,"92 km SSW of Puerto San José, Guatemala",earthquake,7.74,1.926,0.065,23,reviewed,us,us
+2025-12-14T05:51:47.361Z,-43.0653,-82.4902,10,4.6,mb,27,152,7.513,1.33,us,us6000rus3,2026-03-10T22:18:40.040Z,"West Chile Rise",earthquake,8.08,1.88,0.107,26,reviewed,us,us
+2025-12-14T09:44:42.164Z,-35.8507,-102.4356,10,5.4,mww,52,152,24.023,0.63,us,us6000rusr,2026-03-10T22:18:41.040Z,"southeast of Easter Island",earthquake,15.06,1.917,0.061,26,reviewed,us,us
+2025-12-14T20:23:42.032Z,-1.7675,-78.0415,155.618,4.5,mb,73,62,0.273,0.84,us,us6000ruuw,2026-03-10T22:18:41.040Z,"11 km SW of Palora, Ecuador",earthquake,7.48,4.152,0.045,144,reviewed,us,us
+2025-12-15T08:51:34.533Z,-30.6442,-71.7215,27.556,4.7,mwr,53,138,0.834,0.81,us,us6000ruy4,2026-03-10T22:18:42.040Z,"50 km W of Ovalle, Chile",earthquake,4.27,5.344,0.045,47,reviewed,us,us
+2025-12-16T04:55:52.171Z,11.6461,-86.4167,87.746,4.5,mb,68,136,1.199,0.81,us,us6000rv7u,2026-03-10T22:18:43.040Z,"15 km SSW of El Rosario, Nicaragua",earthquake,8.14,8.288,0.071,57,reviewed,us,us
+2025-12-17T23:07:46.062Z,6.7182,-82.5956,10,5.6,mww,141,32,3.312,0.69,us,us6000rvkl,2026-03-19T13:56:01.040Z,"148 km SSE of Burica, Panama",earthquake,5.53,1.62,0.044,50,reviewed,us,us
+2025-12-19T09:13:10.433Z,14.3234,-92.6674,35,4.6,mb,81,139,0.893,0.72,us,us6000rvyd,2026-03-19T13:56:04.040Z,"51 km SSW of Puerto Madero, Mexico",earthquake,6.14,1.943,0.038,205,reviewed,us,us
+2025-12-19T21:59:54.472Z,-0.7716,-77.9623,10,5.1,mww,72,43,0.429,1.03,us,us6000rw3h,2026-03-19T13:56:06.040Z,"22 km NW of Archidona, Ecuador",earthquake,5.06,1.789,0.098,10,reviewed,us,us
+2025-12-20T20:30:24.856Z,-20.1183,-68.1067,151.442,5.3,mww,95,40,0.984,0.93,us,us6000rw89,2026-03-19T13:56:08.040Z,"108 km SSE of Colchane, Chile",earthquake,6.4,4.889,0.048,42,reviewed,us,us
+2025-12-21T07:02:23.224Z,-30.8379,-65.4287,189.332,4.8,mb,42,53,1.415,0.9,us,us6000rway,2026-03-19T13:56:09.040Z,"22 km S of Serrezuela, Argentina",earthquake,8.79,7.168,0.084,44,reviewed,us,us
+2025-12-22T02:20:23.312Z,14.3738,-93.1789,35,5.3,mww,159,96,1.267,0.58,us,us6000rwex,2026-03-19T13:56:11.040Z,"90 km WSW of Puerto Madero, Mexico",earthquake,4.12,1.764,0.038,65,reviewed,us,us
+2025-12-22T02:23:24.870Z,14.3484,-93.1752,35,4.6,mb,22,197,1.28,1.22,us,us6000rwey,2026-03-19T13:56:11.040Z,"91 km WSW of Puerto Madero, Mexico",earthquake,7.11,1.983,0.092,35,reviewed,us,us
+2025-12-22T22:04:48.440Z,-21.0754,-68.3246,129.109,4.8,mb,81,54,1.086,0.9,us,us7000rk8f,2026-03-19T13:56:12.040Z,"18 km NNW of Ollagüe, Chile",earthquake,5.83,6.378,0.048,136,reviewed,us,us
+2025-12-23T04:31:27.513Z,-41.3993,-84.7589,10,4.8,mww,60,101,9.617,0.53,us,us7000rkat,2026-03-19T13:56:13.040Z,"West Chile Rise",earthquake,11.33,1.847,0.089,12,reviewed,us,us
+2025-12-24T00:53:13.678Z,16.5468,-59.651,13.05,4.5,mb,30,162,1.368,0.79,us,us7000rq3y,2026-04-01T22:48:52.040Z,"154 km E of Beauséjour, Guadeloupe",earthquake,8.11,5.645,0.242,5,reviewed,us,us
+2025-12-24T01:05:20.681Z,-32.3643,-71.4542,51.045,4.5,mwr,64,136,0.517,0.74,us,us7000rkhs,2026-04-01T22:47:58.040Z,"23 km WNW of La Ligua, Chile",earthquake,3.83,5.198,0.045,48,reviewed,us,us
+2025-12-25T05:11:21.741Z,-26.6063,-114.6182,10,4.6,mb,20,176,38.883,0.52,us,us7000rq5d,2026-04-01T22:48:55.040Z,"Easter Island region",earthquake,12.3,1.88,0.132,17,reviewed,us,us
+2025-12-26T16:31:39.392Z,-8.4443,-75.2197,128.399,4.8,mb,44,110,3.866,0.66,us,us7000rkwl,2026-04-01T22:48:16.040Z,"42 km N of San Alejandro, Peru",earthquake,10.61,7.663,0.056,98,reviewed,us,us
+2025-12-26T19:05:12.619Z,-22.5252,-68.5918,108.198,4.6,mb,89,34,0.571,0.84,us,us7000rkx1,2026-04-01T22:48:16.040Z,"34 km ESE of Calama, Chile",earthquake,5,4.966,0.064,78,reviewed,us,us
+2025-12-27T00:35:17.256Z,-11.0621,-77.9333,48.19,4.6,mb,37,141,1.41,0.67,us,us7000rkzg,2026-04-01T22:48:18.040Z,"31 km W of Végueta, Peru",earthquake,5.14,7.733,0.084,44,reviewed,us,us
+2025-12-27T10:40:49.838Z,-28.2562,-63.1342,593.431,5.6,mww,100,33,4.268,0.79,us,us7000rl1p,2026-04-01T22:48:20.040Z,"37 km NW of Añatuya, Argentina",earthquake,9.13,6.262,0.046,46,reviewed,us,us
+2025-12-28T02:51:49.922Z,-8.9834,-79.039,58,6.2,mww,112,40,3.685,0.97,us,us7000rl57,2026-11-01T22:28:13.873Z,"43 km W of Puerto Santa, Peru",earthquake,8.62,1.901,0.052,35,reviewed,us,us
+2025-12-28T13:09:37.498Z,-13.5455,-76.9197,10,4.5,mb,30,137,1.55,0.79,us,us7000rl6w,2026-04-01T22:48:27.040Z,"77 km SW of San Vicente de Cañete, Peru",earthquake,8.88,1.724,0.07,61,reviewed,us,us
+2025-12-28T23:19:55.859Z,-9.0199,-79.0454,72.731,5,mb,66,61,3.659,0.57,us,us7000rl9j,2026-04-01T22:48:31.040Z,"43 km W of Puerto Santa, Peru",earthquake,11.54,5.319,0.031,338,reviewed,us,us
+2025-12-30T08:10:41.241Z,-31.415,-67.7291,10,4.5,mb,35,41,0.815,1.1,us,us7000rlh8,2026-04-01T22:48:38.040Z,"58 km ENE of Caucete, Argentina",earthquake,5.35,1.9,0.121,21,reviewed,us,us
+2025-12-30T20:26:04.069Z,-20.6323,-63.1477,553.819,5.3,mww,122,18,2.227,0.79,us,us7000rlkk,2026-04-01T22:48:42.040Z,"26 km SSE of Boyuibe, Bolivia",earthquake,10.04,5.582,0.066,22,reviewed,us,us
