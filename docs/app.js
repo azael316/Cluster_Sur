@@ -4,7 +4,8 @@
 
 let referencia = {};
 
-async function loadData() {
+async function loadDataReferencia() {
+    console.log("a");
     try {
         const response = await fetch("data/referencia.json");
 
@@ -14,7 +15,7 @@ async function loadData() {
 
         referencia = await response.json();
 
-        console.log("Data loaded:", referencia);
+        console.log("Data loaded:");
 
     } catch (error) {
         console.error("Error loading JSON:", error);
@@ -22,7 +23,7 @@ async function loadData() {
 }
 
 // Execute when the page loads
-document.addEventListener("DOMContentLoaded", loadData);
+document.addEventListener("DOMContentLoaded", loadDataReferencia);
 
 
     const map = L.map("map", { scrollWheelZoom: true }).setView([20, 0], 2);
