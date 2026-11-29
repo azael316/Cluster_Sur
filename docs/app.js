@@ -131,15 +131,15 @@ async function loadDataReferencia() {
         render();
 
         $("updated").textContent =
-            `Reference data loaded · ${earthquakes.length.toLocaleString()} earthquakes`;
+            `Data loaded · ${earthquakes.length.toLocaleString()} earthquakes`;
 
-        console.log("Reference data:", referencia);
+        console.log("Observed data:", referencia);
         console.log("Earthquakes:", earthquakes);
 
     } catch (error) {
-        console.error("Error loading reference data:", error);
+        console.error("Error loading data:", error);
 
-        $("updated").textContent = "Could not load reference data.";
+        $("updated").textContent = "Could not load data.";
 
         $("events-table").innerHTML =
             `<tr><td colspan="5" class="error">${escapeHtml(error.message)}</td></tr>`;
