@@ -101,7 +101,7 @@ async function loadDataReferencia() {
     $("updated").textContent = "Loading reference data…";
 
     try {
-        const response = await fetch("data/referencia.json", {
+        const response = await fetch("data/observatorio.json", {
             cache: "no-store"
         });
 

@@ -1,0 +1,43 @@
+name: Simulación Clúster Sísmico
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'src/**'
+      - 'data/**'
+      - 'correr_cluster.sh'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  ejecutar-cluster:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependencias
+        run: pip install pandas
+
+      - name: Ejecutar simulación tolerante a fallas y exportar JSON
+        run: |
+          chmod +x correr_cluster.sh
+          ./correr_cluster.sh
+          python3 src/referencia.py
+          python3 src/exportar_web.py
+
+      - name: Actualizar JSON en docs/data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/data/recuperacion.json docs/data/observatorio.json docs/data/referencia.json
+          git diff --staged --quiet || git commit -m "chore: actualizar JSON de simulación [skip ci]"
+          git push

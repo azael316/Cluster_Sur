@@ -2,7 +2,10 @@ from datetime import datetime
 import json
 import sqlite3
 from pathlib import Path
+import pandas as pd
 
+csv_path = Path("data/usgs_sismos_2025.csv")
+obs_path = Path("docs/data/observatorio.json")
 db_path = Path("cluster.db")
 ref_path = Path("docs/data/referencia.json")
 out_path = Path("docs/data/recuperacion.json")
@@ -104,7 +107,70 @@ def main():
     print(f"  - Total sismos: {total_sismos_anual}")
     print(f"  - Meses rescatados: {meses_rescatados}")
     print(f"  - Validado contra referencia.json: {validado}")
+    
+def clasificar_profundidad(profundidad):
+    if profundidad < 70:
+        return "superficial"
+    if profundidad < 300:
+        return "intermedio"
+    return "profundo"
+
+
+def exportar_observatorio():
+    if not csv_path.exists():
+        print(f"Error: No existe {csv_path}")
+        return
+
+    df = pd.read_csv(csv_path)
+    df["time_dt"] = pd.to_datetime(df["time"])
+    df["mes"] = df["time_dt"].dt.month
+
+    col_lat = "lat" if "lat" in df.columns else "latitude"
+    col_lon = "lon" if "lon" in df.columns else "longitude"
+
+    todos_sismos = []
+    por_mes = []
+
+    for mes in range(1, 13):
+        df_mes = df[df["mes"] == mes].sort_values("time_dt")
+        sismos_mes = []
+        for _, row in df_mes.iterrows():
+            prof = round(float(row["depth"]), 1)
+            evento = {
+                "id": str(row["id"]),
+                "time": str(row["time"]),
+                "mes": int(mes),
+                "lat": round(float(row[col_lat]), 4),
+                "lon": round(float(row[col_lon]), 4),
+                "depth": prof,
+                "categoria_profundidad": clasificar_profundidad(prof),
+                "mag": round(float(row["mag"]), 1),
+                "place": str(row["place"]),
+            }
+            sismos_mes.append(evento)
+            todos_sismos.append(evento)
+
+        por_mes.append({
+            "mes": mes,
+            "total": len(sismos_mes),
+            "promedio_magnitud": round(float(df_mes["mag"].mean()), 2) if len(df_mes) > 0 else 0.0,
+            "sismos": sismos_mes,
+        })
+
+    salida_obs = {
+        "fuente": "USGS ComCat (M >= 4.5, 2025, América Latina)",
+        "total_sismos": len(todos_sismos),
+        "por_mes": por_mes,
+        "sismos": todos_sismos,
+    }
+
+    obs_path.parent.mkdir(parents=True, exist_ok=True)
+    with open(obs_path, "w", encoding="utf-8") as fp:
+        json.dump(salida_obs, fp, indent=2, ensure_ascii=False)
+
+    print(f"Archivo generado en {obs_path} ({len(todos_sismos)} sismos)")
 
 
 if __name__ == "__main__":
     main()
+    exportar_observatorio()
