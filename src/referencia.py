@@ -2,8 +2,8 @@ import json
 from pathlib import Path
 import pandas as pd
 
-csv_path = Path("../data/usgs_sismos_2025.csv")
-out_path = Path("../docs/data/referencia.json")
+csv_path = Path("data/usgs_sismos_2025.csv")
+out_path = Path("docs/data/referencia.json")
 
 
 def clasificar_profundidad(depth_km: float) -> str:

@@ -12,10 +12,11 @@ python3 ./src/init_db.py
 
 echo "=== 2. Arrancando nodos trabajadores en paralelo ==="
 python3 ./src/nodo.py --nombre "Computadora A" --fallar-en-mes 3 &
-PID_A=$!
+PID_A=$! & sleep 0.5
 
 python3 ./src/nodo.py --nombre "Computadora B" &
 PID_B=$!
+
 
 # Esperar a que Computadora B termine los 12 meses (Computadora A caerá en el mes 3)
 wait $PID_A 2>/dev/null || true
