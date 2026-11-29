@@ -6,8 +6,8 @@ import time
 from pathlib import Path
 import pandas as pd
 
-csv_path = Path("data/usgs_sismos_2025.csv")
-db_path = Path("cluster.db")
+csv_path = Path("./data/usgs_sismos_2025.csv")
+db_path = Path("./src/cluster.db")
 
 
 dt = 1.0   # Cada cuánto reportan las computadoras (segundos)
@@ -32,7 +32,7 @@ def cargar_datos() -> pd.DataFrame:
 
 
 def conectar_db() -> sqlite3.Connection:
-    # timeout=15.0 evita errores si ambos workers escriben en el mismo milisegundo
+    # timeout=15.0 evita errores si ambos nodos escriben en el mismo milisegundo
     conn = sqlite3.connect(db_path, timeout=15.0, isolation_level=None)
     conn.execute("PRAGMA journal_mode=WAL;")
     return conn
@@ -71,19 +71,19 @@ def siguiente_tarea(conn: sqlite3.Connection, nombre: str):
             )
             #Actualizamos el registro de la bitacora
             conn.execute(
-                """INSERT INTO bitacora_eventos (timestamp, nodo, evento, mes, detalle)
+                """INSERT INTO bitacora_eventos (marctiemp, nodo, evento, mes, detalle)
                    VALUES (?, ?, ?, ?, ?)""",
                 (
                     ahora,
                     nombre,
                     "falla_detectada",
                     mes,
-                    f"Falla detectada en {worker_caido} (sin latido > {TIMEOUT_FALLA}s). {nombre} rescata el mes {mes}.",
+                    f"Falla detectada en {nodo_caido} (sin latido > {TIMEOUT_FALLA}s). {nombre} rescata el mes {mes}.",
                 ),
             )
             #Confirmamos el cambio de dueño del archivo en cluster.db y liberamos de begin immediate
             conn.execute("COMMIT")
-            print(f"[{nombre}] ¡Falla detectada en {worker_caido}! Rescatando mes {mes:02d}...")
+            print(f"[{nombre}] ¡Falla detectada en {nodo_caido}! Rescatando mes {mes:02d}...")
             return mes, False
 
         #Buscamos meses pendientes de menor número anotamos la informacion del odo y su señal de inicio
@@ -96,12 +96,12 @@ def siguiente_tarea(conn: sqlite3.Connection, nombre: str):
             mes = pendiente[0]
             conn.execute(
                 """UPDATE tareas
-                   SET estado = 'en_proceso', worker = ?, ultimo_heartbeat = ?
+                   SET estado = 'en_proceso', nodo = ?, ultimo_heartbeat = ?
                    WHERE mes = ?""",
                 (nombre, ahora, mes),
             )
             conn.execute(
-                """INSERT INTO bitacora_eventos (timestamp, nodo, evento, mes, detalle)
+                """INSERT INTO bitacora_eventos (marctiemp, nodo, evento, mes, detalle)
                    VALUES (?, ?, ?, ?, ?)""",
                 (
                     ahora,
@@ -151,7 +151,7 @@ def procesar_mes(
         #Si no se apaga actualiza el estado de la tarea manteniendo la tarea en el mismo nodo
         conn.execute("BEGIN IMMEDIATE")
         conn.execute(
-            "UPDATE tareas SET ultimo_heartbeat = ? WHERE mes = ? AND worker = ?",
+            "UPDATE tareas SET ultimo_heartbeat = ? WHERE mes = ? AND nodo = ?",
             (time.time(), mes, nombre),
         )
         conn.execute("COMMIT")
@@ -185,7 +185,7 @@ def procesar_mes(
     
     #Registramos el término de la tarea en la bitacora
     conn.execute(
-        """INSERT INTO bitacora_eventos (timestamp, nodo, evento, mes, detalle)
+        """INSERT INTO bitacora_eventos (marctiemp, nodo, evento, mes, detalle)
            VALUES (?, ?, ?, ?, ?)""",
         (
             ahora,
@@ -202,7 +202,7 @@ def procesar_mes(
 def main():
     #Con esto permitimos la ejecución en distintas computadoras
     parser = argparse.ArgumentParser(description="Nodo de Clúster Sur")
-    parser.add_argument("--nombre", required=True, help="Nombre del nodo (ej. 'Computadora A')"#Sugerencia)
+    parser.add_argument("--nombre", required=True, help="Nombre del nodo (ej. 'Computadora A')") #Sugerencia)
     parser.add_argument("--fallar-en-mes", type=int, default=None, help="Mes en el que el nodo simulará una caída")
     args = parser.parse_args()
 
@@ -212,7 +212,7 @@ def main():
 
     #Realizamos el proceso de reclamar tarea que calculara las metricas
     while True:
-        mes, todo_terminado = reclamar_siguiente_tarea(conn, args.nombre)
+        mes, todo_terminado = siguiente_tarea(conn, args.nombre)
         if todo_terminado:
             print(f"[{args.nombre}] Los 12 meses están completados. Apagando nodo.")
             break
