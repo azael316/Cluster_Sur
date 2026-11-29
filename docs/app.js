@@ -371,7 +371,11 @@ function validateEarthquakeData(dataA, dataB) {
     };
 }
 
-console.log("First input:", referencia);
+
+
+document.addEventListener("DOMContentLoaded", () => {
+    console.log("First input:", referencia);
 console.log("Second input:", allEvents);
 
 console.log(validateEarthquakeData(referencia, allEvents));
+});
