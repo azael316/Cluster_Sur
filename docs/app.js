@@ -5,7 +5,7 @@
 let referencia = {};
 
 async function loadDataReferencia() {
-    console.log("a");
+    console.log("b");
     try {
         const response = await fetch("data/referencia.json");
 
@@ -23,7 +23,7 @@ async function loadDataReferencia() {
 }
 
 // Execute when the page loads
-document.addEventListener("DOMContentLoaded", loadDataReferencia);
+
 
 
     const map = L.map("map", { scrollWheelZoom: true }).setView([20, 0], 2);
@@ -371,11 +371,31 @@ function validateEarthquakeData(dataA, dataB) {
     };
 }
 
+async function initialize() {
+    try {
+        // Load both datasets and wait until both are ready
+        const response = await fetch("data/referencia.json");
 
+        if (!response.ok) {
+            throw new Error(`Reference JSON HTTP error: ${response.status}`);
+        }
 
-document.addEventListener("DOMContentLoaded", () => {
-    console.log("First input:", referencia);
-console.log("Second input:", allEvents);
+        referencia = await response.json();
 
-console.log(validateEarthquakeData(referencia, allEvents));
-});
+        // Load USGS data
+        await loadData();
+
+        // Now both datasets should be available
+        console.log("First input:", referencia);
+        console.log("Second input:", allEvents);
+
+        const result = validateEarthquakeData(referencia, allEvents);
+
+        console.log("Validation result:", result);
+
+    } catch (error) {
+        console.error("Initialization failed:", error);
+    }
+}
+
+document.addEventListener("DOMContentLoaded", initialize);
