@@ -253,35 +253,45 @@ function validateEarthquakeData(dataA, dataB) {
 
     // Detect format
     function extractEarthquakes(data) {
-
-    // Monthly aggregated JSON
-    if (Array.isArray(data?.por_mes)) {
-        return data.por_mes.flatMap(month => month.sismos ?? []);
+    // Parse JSON string if needed
+    if (typeof data === "string") {
+        data = JSON.parse(data);
     }
 
-    // Full USGS GeoJSON FeatureCollection
-    if (Array.isArray(data?.features)) {
-        return extractEarthquakes(data.features);
+    // Monthly JSON: { por_mes: [...] }
+    if (data && Array.isArray(data.por_mes)) {
+        return data.por_mes.flatMap(m => m.sismos || []);
     }
 
-    // Array of USGS GeoJSON features (your allEvents)
-    if (Array.isArray(data) && data.every(f => f?.properties && f?.geometry)) {
-        return data.map(f => ({
-            id: f.id,
-            time: new Date(f.properties.time).toISOString(),
-            lat: f.geometry.coordinates[1],
-            lon: f.geometry.coordinates[0],
-            depth: f.geometry.coordinates[2],
-            mag: f.properties.mag,
-            place: f.properties.place
-        }));
+    // USGS FeatureCollection: { features: [...] }
+    if (data && Array.isArray(data.features)) {
+        data = data.features;
     }
 
-    // Array of already-normalized earthquake objects
-    if (Array.isArray(data) && data.every(e => e?.id && e?.mag !== undefined)) {
-        return data;
+    // Array of USGS features OR normalized earthquake records
+    if (Array.isArray(data)) {
+        if (data.length === 0) return [];
+
+        // USGS Feature objects
+        if (data[0]?.properties && data[0]?.geometry?.coordinates) {
+            return data.map(f => ({
+                id: f.id,
+                time: f.properties.time,
+                lat: f.geometry.coordinates[1],
+                lon: f.geometry.coordinates[0],
+                depth: f.geometry.coordinates[2],
+                mag: f.properties.mag,
+                place: f.properties.place
+            }));
+        }
+
+        // Already normalized records
+        if (data[0]?.id !== undefined && data[0]?.mag !== undefined) {
+            return data;
+        }
     }
 
+    console.error("Input received by extractEarthquakes:", data);
     throw new Error("Unknown JSON format");
 }
 
@@ -361,5 +371,7 @@ function validateEarthquakeData(dataA, dataB) {
     };
 }
 
+console.log("First input:", referencia);
+console.log("Second input:", allEvents);
 
 console.log(validateEarthquakeData(referencia, allEvents));
