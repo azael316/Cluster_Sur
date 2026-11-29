@@ -253,16 +253,37 @@ function validateEarthquakeData(dataA, dataB) {
 
     // Detect format
     function extractEarthquakes(data) {
-        if (Array.isArray(data?.por_mes)) {
-            return extractFromMonthlyJSON(data);
-        }
 
-        if (Array.isArray(data?.features)) {
-            return extractFromUSGS(data);
-        }
-
-        throw new Error("Unknown JSON format");
+    // Monthly aggregated JSON
+    if (Array.isArray(data?.por_mes)) {
+        return data.por_mes.flatMap(month => month.sismos ?? []);
     }
+
+    // Full USGS GeoJSON FeatureCollection
+    if (Array.isArray(data?.features)) {
+        return extractEarthquakes(data.features);
+    }
+
+    // Array of USGS GeoJSON features (your allEvents)
+    if (Array.isArray(data) && data.every(f => f?.properties && f?.geometry)) {
+        return data.map(f => ({
+            id: f.id,
+            time: new Date(f.properties.time).toISOString(),
+            lat: f.geometry.coordinates[1],
+            lon: f.geometry.coordinates[0],
+            depth: f.geometry.coordinates[2],
+            mag: f.properties.mag,
+            place: f.properties.place
+        }));
+    }
+
+    // Array of already-normalized earthquake objects
+    if (Array.isArray(data) && data.every(e => e?.id && e?.mag !== undefined)) {
+        return data;
+    }
+
+    throw new Error("Unknown JSON format");
+}
 
     const earthquakesA = extractEarthquakes(dataA);
     const earthquakesB = extractEarthquakes(dataB);
