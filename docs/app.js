@@ -228,7 +228,7 @@ function selectEvent(event, shouldPan = false) {
 // ==========================================
 
 function render() {
-    const period = $("period").value;
+    //const period = $("period").value;
     const minMag = Number($("minimum").value);
 
     //const cutoff = Date.now() - (periodMs[period] ?? periodMs.month);
@@ -391,7 +391,7 @@ function render() {
 
 document.addEventListener("DOMContentLoaded", () => {
 
-    $("period").addEventListener("change", render);
+    //$("period").addEventListener("change", render);
 
     $("minimum").addEventListener("change", render);
 
