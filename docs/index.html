@@ -1,162 +1,327 @@
 
-
-    <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Interactive earthquake monitoring dashboard using USGS earthquake data.">
-  <title>Seismic Monitor</title>
 
-  <!-- Leaflet map library -->
-  <link
-    rel="stylesheet"
-    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
-    integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
-    crossorigin=""
-  >
-<link rel="stylesheet" href="styles.css">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Interactive earthquake monitoring dashboard using a local earthquake reference dataset.">
+
+    <title>Seismic Monitor</title>
+
+    <!-- Leaflet CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""
+    >
+
+    <!-- Dashboard styles -->
+    <link rel="stylesheet" href="styles.css">
 
 </head>
+
 <body>
-  <header class="topbar">
-    <div class="brand">
-      <div class="brand-mark">⌁</div>
-      <div>
-        <h1>SEISMIC MONITOR</h1>
-        <div class="subtitle">Earthquake activity and event details</div>
-      </div>
-    </div>
-    <div class="status"><span class="status-dot"></span> USGS DATA FEED</div>
-  </header>
 
-  <main>
-    <section class="toolbar">
-      <div>
-        <h2>Earthquake dashboard</h2>
-        <p id="updated">Loading earthquake data…</p>
-      </div>
-      <div class="filters">
-        <div class="field">
-          <label for="period">Time period</label>
-          <select id="period">
-            <option value="hour">Past hour</option>
-            <option value="day" selected>Past 24 hours</option>
-            <option value="week">Past 7 days</option>
-            <option value="month">Past 30 days</option>
-          </select>
+    <header class="topbar">
+
+        <div class="brand">
+            <div class="brand-mark">⌁</div>
+
+            <div>
+                <h1>SEISMIC MONITOR</h1>
+                <div class="subtitle">
+                    Earthquake activity and event details
+                </div>
+            </div>
         </div>
-        <div class="field">
-          <label for="minimum">Minimum magnitude</label>
-          <select id="minimum">
-            <option value="0">All</option>
-            <option value="1">M 1.0+</option>
-            <option value="2" selected>M 2.0+</option>
-            <option value="3">M 3.0+</option>
-            <option value="4">M 4.0+</option>
-            <option value="5">M 5.0+</option>
-          </select>
+
+        <div class="status">
+            <span class="status-dot"></span>
+            REFERENCE DATA
         </div>
-        <button class="refresh" id="refresh">↻ Refresh data</button>
-      </div>
-    </section>
 
-    <section class="stats" aria-label="Earthquake statistics">
-      <div class="stat">
-        <div class="stat-label">Events in selected period</div>
-        <div class="stat-value" id="event-count">—</div>
-        <div class="stat-note">After magnitude filter</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">Largest magnitude</div>
-        <div class="stat-value" id="largest">—</div>
-        <div class="stat-note">In selected period</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">Average depth</div>
-        <div class="stat-value" id="depth">—</div>
-        <div class="stat-note">Kilometres</div>
-      </div>
-      <div class="stat">
-        <div class="stat-label">Latest event</div>
-        <div class="stat-value" id="latest">—</div>
-        <div class="stat-note">Relative time</div>
-      </div>
-    </section>
+    </header>
 
-    <section class="content-grid">
-      <div class="panel">
-        <div class="panel-heading">
-          <h3>Global seismic activity</h3>
-          <span>Click a marker to inspect an event</span>
+
+    <main>
+
+        <!-- ================================= -->
+        <!-- TOOLBAR AND FILTERS -->
+        <!-- ================================= -->
+
+        <section class="toolbar">
+
+            <div>
+                <h2>Earthquake dashboard</h2>
+                <p id="updated">Loading reference data…</p>
+            </div>
+
+            <div class="filters">
+
+                <div class="field">
+                    <label for="period">Time period</label>
+
+                    <select id="period">
+                        <option value="hour">Past hour</option>
+                        <option value="day" selected>Past 24 hours</option>
+                        <option value="week">Past 7 days</option>
+                        <option value="month">Past 30 days</option>
+                    </select>
+                </div>
+
+                <div class="field">
+                    <label for="minimum">Minimum magnitude</label>
+
+                    <select id="minimum">
+                        <option value="0">All</option>
+                        <option value="1">M 1.0+</option>
+                        <option value="2" selected>M 2.0+</option>
+                        <option value="3">M 3.0+</option>
+                        <option value="4">M 4.0+</option>
+                        <option value="5">M 5.0+</option>
+                    </select>
+                </div>
+
+                <button class="refresh" id="refresh">
+                    ↻ Refresh data
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- STATISTICS -->
+        <!-- ================================= -->
+
+        <section class="stats" aria-label="Earthquake statistics">
+
+            <div class="stat">
+                <div class="stat-label">
+                    Events in selected period
+                </div>
+
+                <div class="stat-value" id="event-count">—</div>
+
+                <div class="stat-note">
+                    After magnitude filter
+                </div>
+            </div>
+
+
+            <div class="stat">
+                <div class="stat-label">
+                    Largest magnitude
+                </div>
+
+                <div class="stat-value" id="largest">—</div>
+
+                <div class="stat-note">
+                    In selected period
+                </div>
+            </div>
+
+
+            <div class="stat">
+                <div class="stat-label">
+                    Average depth
+                </div>
+
+                <div class="stat-value" id="depth">—</div>
+
+                <div class="stat-note">
+                    Kilometres
+                </div>
+            </div>
+
+
+            <div class="stat">
+                <div class="stat-label">
+                    Latest event
+                </div>
+
+                <div class="stat-value" id="latest">—</div>
+
+                <div class="stat-note">
+                    Relative time
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- MAP AND SELECTED EARTHQUAKE -->
+        <!-- ================================= -->
+
+        <section class="content-grid">
+
+            <div class="panel">
+
+                <div class="panel-heading">
+                    <h3>Global seismic activity</h3>
+
+                    <span>
+                        Click a marker to inspect an event
+                    </span>
+                </div>
+
+                <div
+                    id="map"
+                    role="application"
+                    aria-label="Interactive earthquake map">
+                </div>
+
+                <div class="map-legend">
+
+                    <span class="legend-item">
+                        <i class="legend-dot"
+                           style="background:#55c2b4"></i>
+                        M 0–2.9
+                    </span>
+
+                    <span class="legend-item">
+                        <i class="legend-dot"
+                           style="background:#f4c95d"></i>
+                        M 3–4.9
+                    </span>
+
+                    <span class="legend-item">
+                        <i class="legend-dot"
+                           style="background:#ff8a65"></i>
+                        M 5–5.9
+                    </span>
+
+                    <span class="legend-item">
+                        <i class="legend-dot"
+                           style="background:#ff5364"></i>
+                        M 6+
+                    </span>
+
+                    <span class="legend-item">
+                        Circle size represents magnitude
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <aside class="panel">
+
+                <div class="panel-heading">
+                    <h3>Selected earthquake</h3>
+
+                    <span id="selection-label">
+                        No event selected
+                    </span>
+                </div>
+
+                <div class="detail-content" id="details">
+
+                    <div class="empty-state">
+                        Select an earthquake marker on the map or a row
+                        in the table to see its details here.
+
+                        <br><br>
+
+                        The panel includes magnitude, location, origin
+                        time, depth and geographic coordinates.
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- EARTHQUAKE TABLE -->
+        <!-- ================================= -->
+
+        <section class="panel table-panel">
+
+            <div class="panel-heading">
+
+                <h3>Recent earthquakes</h3>
+
+                <span id="table-count">
+                    0 events
+                </span>
+
+            </div>
+
+
+            <div class="table-wrap">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Magnitude</th>
+                            <th>Place</th>
+                            <th>Time</th>
+                            <th>Depth</th>
+                            <th>Depth category</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="events-table">
+
+                        <tr>
+                            <td colspan="5" class="muted">
+                                Loading events…
+                            </td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- ================================= -->
+        <!-- FOOTER -->
+        <!-- ================================= -->
+
+        <div class="footer">
+
+            Data source: Local earthquake reference dataset
+            (<code>data/referencia.json</code>).
+
+            Data are provided for informational purposes.
+
+            This dashboard is not an earthquake early-warning system.
+
+            Map tiles © OpenStreetMap contributors.
+
         </div>
-        <div id="map" role="application" aria-label="Interactive earthquake map"></div>
-        <div class="map-legend">
-          <span class="legend-item"><i class="legend-dot" style="background:#55c2b4"></i> M 0–2.9</span>
-          <span class="legend-item"><i class="legend-dot" style="background:#f4c95d"></i> M 3–4.9</span>
-          <span class="legend-item"><i class="legend-dot" style="background:#ff8a65"></i> M 5–5.9</span>
-          <span class="legend-item"><i class="legend-dot" style="background:#ff5364"></i> M 6+</span>
-          <span class="legend-item">Circle size represents magnitude</span>
-        </div>
-      </div>
 
-      <aside class="panel">
-        <div class="panel-heading">
-          <h3>Selected earthquake</h3>
-          <span id="selection-label">No event selected</span>
-        </div>
-        <div class="detail-content" id="details">
-          <div class="empty-state">
-            Select an earthquake marker on the map or a row in the table to see its details here.
-            <br><br>
-            The panel includes magnitude, location, origin time, depth, coordinates and USGS event metadata when available.
-          </div>
-        </div>
-      </aside>
-    </section>
+    </main>
 
-    <section class="panel table-panel">
-      <div class="panel-heading">
-        <h3>Recent earthquakes</h3>
-        <span id="table-count">0 events</span>
-      </div>
-      <div class="table-wrap">
-        <table>
-          <thead>
-            <tr>
-              <th>Magnitude</th>
-              <th>Place</th>
-              <th>Time (UTC)</th>
-              <th>Depth</th>
-              <th>Significance</th>
-            </tr>
-          </thead>
-          <tbody id="events-table">
-            <tr><td colspan="5" class="muted">Loading events…</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
 
-    <div class="footer">
-      Data source: USGS Earthquake Hazards Program, GeoJSON feeds.
-      Data are provided for informational purposes and may be revised by USGS.
-      This dashboard is not an earthquake early-warning system. Map tiles © OpenStreetMap contributors.
-    </div>
-  </main>
+    <!-- ================================= -->
+    <!-- JAVASCRIPT -->
+    <!-- ================================= -->
 
-  <script
-    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
-    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
-    crossorigin=""
-  ></script>
-  <script type="text/javascript" src="app.js"></script>
+    <!-- Leaflet library -->
+    <script
+        src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+        integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+        crossorigin="">
+    </script>
+
+    <!-- Dashboard application -->
+    <script src="app.js"></script>
 
 </body>
 </html>
-
-
-
-
-
-
