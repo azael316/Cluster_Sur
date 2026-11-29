@@ -246,6 +246,8 @@ function render() {
             new Date(a.time).getTime()
         );
 
+    console.log(visibleEvents);
+
     // --------------------------------------
     // MAP MARKERS
     // --------------------------------------
