@@ -1,0 +1,412 @@
+{
+  "resumen": {
+    "total_sismos_anual": 898,
+    "fallas_detectadas": 1,
+    "meses_rescatados": [
+      3
+    ],
+    "validado_contra_referencia": true
+  },
+  "meses": [
+    {
+      "mes": 1,
+      "nodo": "Computadora A",
+      "rescatado": false,
+      "total_sismos": 66,
+      "promedio_magnitud": 4.89,
+      "max_sismo": {
+        "id": "us6000pi09",
+        "time": "2025-01-05T17:18:45.784Z",
+        "mes": 1,
+        "lat": 13.0007,
+        "lon": -89.1775,
+        "depth": 46.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.2,
+        "place": "56 km SSE of La Libertad, El Salvador"
+      }
+    },
+    {
+      "mes": 2,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 90,
+      "promedio_magnitud": 4.83,
+      "max_sismo": {
+        "id": "us7000pcdl",
+        "time": "2025-02-08T23:23:14.697Z",
+        "mes": 2,
+        "lat": 17.6506,
+        "lon": -82.395,
+        "depth": 14.326,
+        "categoria_profundidad": "superficial",
+        "mag": 7.6,
+        "place": "210 km SSW of George Town, Cayman Islands"
+      }
+    },
+    {
+      "mes": 3,
+      "nodo": "Computadora B",
+      "rescatado": true,
+      "total_sismos": 79,
+      "promedio_magnitud": 4.81,
+      "max_sismo": {
+        "id": "us7000pllt",
+        "time": "2025-03-21T14:50:51.364Z",
+        "mes": 3,
+        "lat": 6.9863,
+        "lon": -82.4666,
+        "depth": 10.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.2,
+        "place": "124 km SSE of Burica, Panama"
+      }
+    },
+    {
+      "mes": 4,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 61,
+      "promedio_magnitud": 4.79,
+      "max_sismo": {
+        "id": "us7000pv06",
+        "time": "2025-04-25T11:44:52.634Z",
+        "mes": 4,
+        "lat": 1.0835,
+        "lon": -79.5319,
+        "depth": 18.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.3,
+        "place": "19 km NE of Esmeraldas, Ecuador"
+      }
+    },
+    {
+      "mes": 5,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 77,
+      "promedio_magnitud": 4.92,
+      "max_sismo": {
+        "id": "us7000px6v",
+        "time": "2025-05-05T03:55:39.960Z",
+        "mes": 5,
+        "lat": -35.1429,
+        "lon": -107.4203,
+        "depth": 10.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.0,
+        "place": "southern East Pacific Rise"
+      }
+    },
+    {
+      "mes": 6,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 71,
+      "promedio_magnitud": 4.84,
+      "max_sismo": {
+        "id": "us6000qigd",
+        "time": "2025-06-06T17:15:06.807Z",
+        "mes": 6,
+        "lat": -26.639,
+        "lon": -70.4039,
+        "depth": 75.0,
+        "categoria_profundidad": "intermedio",
+        "mag": 6.4,
+        "place": "45 km SW of Diego de Almagro, Chile"
+      }
+    },
+    {
+      "mes": 7,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 70,
+      "promedio_magnitud": 4.85,
+      "max_sismo": {
+        "id": "us7000qclp",
+        "time": "2025-07-14T17:16:49.051Z",
+        "mes": 7,
+        "lat": 6.1706,
+        "lon": -82.7372,
+        "depth": 10.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.2,
+        "place": "206 km S of Burica, Panama"
+      }
+    },
+    {
+      "mes": 8,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 70,
+      "promedio_magnitud": 4.77,
+      "max_sismo": {
+        "id": "us6000r3at",
+        "time": "2025-08-23T09:14:22.210Z",
+        "mes": 8,
+        "lat": 13.0601,
+        "lon": -90.4343,
+        "depth": 17.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.0,
+        "place": "88 km SW of Acajutla, El Salvador"
+      }
+    },
+    {
+      "mes": 9,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 91,
+      "promedio_magnitud": 4.83,
+      "max_sismo": {
+        "id": "us6000rcqw",
+        "time": "2025-09-25T03:51:39.565Z",
+        "mes": 9,
+        "lat": 9.9355,
+        "lon": -70.7081,
+        "depth": 14.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.3,
+        "place": "25 km ENE of Mene Grande, Venezuela"
+      }
+    },
+    {
+      "mes": 10,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 82,
+      "promedio_magnitud": 4.8,
+      "max_sismo": {
+        "id": "us6000rjq8",
+        "time": "2025-10-27T12:38:40.364Z",
+        "mes": 10,
+        "lat": 16.5419,
+        "lon": -59.5574,
+        "depth": 9.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.5,
+        "place": "164 km E of Beauséjour, Guadeloupe"
+      }
+    },
+    {
+      "mes": 11,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 91,
+      "promedio_magnitud": 4.78,
+      "max_sismo": {
+        "id": "us7000rehl",
+        "time": "2025-11-28T20:06:08.384Z",
+        "mes": 11,
+        "lat": 15.3677,
+        "lon": -92.1037,
+        "depth": 153.161,
+        "categoria_profundidad": "intermedio",
+        "mag": 5.8,
+        "place": "7 km S of Amatenango de la Frontera, Mexico"
+      }
+    },
+    {
+      "mes": 12,
+      "nodo": "Computadora B",
+      "rescatado": false,
+      "total_sismos": 50,
+      "promedio_magnitud": 4.87,
+      "max_sismo": {
+        "id": "us7000rl57",
+        "time": "2025-12-28T02:51:49.922Z",
+        "mes": 12,
+        "lat": -8.9834,
+        "lon": -79.039,
+        "depth": 58.0,
+        "categoria_profundidad": "superficial",
+        "mag": 6.2,
+        "place": "43 km W of Puerto Santa, Peru"
+      }
+    }
+  ],
+  "bitacora": [
+    {
+      "hora": "20:37:54",
+      "nodo": "Coordinador",
+      "evento": "inicio",
+      "mes": null,
+      "detalle": "Cola SQLite inicializada con los 12 meses de 2025."
+    },
+    {
+      "hora": "20:37:55",
+      "nodo": "Computadora A",
+      "evento": "tarea_tomada",
+      "mes": 1,
+      "detalle": "Computadora A inició el procesamiento del mes 1."
+    },
+    {
+      "hora": "20:37:55",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 2,
+      "detalle": "Computadora B inició el procesamiento del mes 2."
+    },
+    {
+      "hora": "20:37:58",
+      "nodo": "Computadora A",
+      "evento": "tarea_completada",
+      "mes": 1,
+      "detalle": "Computadora A completó el mes 1 (66 sismos, mag. prom. 4.89)."
+    },
+    {
+      "hora": "20:37:58",
+      "nodo": "Computadora A",
+      "evento": "tarea_tomada",
+      "mes": 3,
+      "detalle": "Computadora A inició el procesamiento del mes 3."
+    },
+    {
+      "hora": "20:37:58",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 2,
+      "detalle": "Computadora B completó el mes 2 (90 sismos, mag. prom. 4.83)."
+    },
+    {
+      "hora": "20:37:58",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 4,
+      "detalle": "Computadora B inició el procesamiento del mes 4."
+    },
+    {
+      "hora": "20:38:01",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 4,
+      "detalle": "Computadora B completó el mes 4 (61 sismos, mag. prom. 4.79)."
+    },
+    {
+      "hora": "20:38:01",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 5,
+      "detalle": "Computadora B inició el procesamiento del mes 5."
+    },
+    {
+      "hora": "20:38:04",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 5,
+      "detalle": "Computadora B completó el mes 5 (77 sismos, mag. prom. 4.92)."
+    },
+    {
+      "hora": "20:38:04",
+      "nodo": "Computadora B",
+      "evento": "falla_detectada",
+      "mes": 3,
+      "detalle": "Falla detectada en Computadora A (sin latido > 4.0s). Computadora B rescata el mes 3."
+    },
+    {
+      "hora": "20:38:07",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 3,
+      "detalle": "Computadora B completó el mes 3 (79 sismos, mag. prom. 4.81)."
+    },
+    {
+      "hora": "20:38:07",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 6,
+      "detalle": "Computadora B inició el procesamiento del mes 6."
+    },
+    {
+      "hora": "20:38:10",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 6,
+      "detalle": "Computadora B completó el mes 6 (71 sismos, mag. prom. 4.84)."
+    },
+    {
+      "hora": "20:38:10",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 7,
+      "detalle": "Computadora B inició el procesamiento del mes 7."
+    },
+    {
+      "hora": "20:38:13",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 7,
+      "detalle": "Computadora B completó el mes 7 (70 sismos, mag. prom. 4.85)."
+    },
+    {
+      "hora": "20:38:13",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 8,
+      "detalle": "Computadora B inició el procesamiento del mes 8."
+    },
+    {
+      "hora": "20:38:16",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 8,
+      "detalle": "Computadora B completó el mes 8 (70 sismos, mag. prom. 4.77)."
+    },
+    {
+      "hora": "20:38:16",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 9,
+      "detalle": "Computadora B inició el procesamiento del mes 9."
+    },
+    {
+      "hora": "20:38:19",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 9,
+      "detalle": "Computadora B completó el mes 9 (91 sismos, mag. prom. 4.83)."
+    },
+    {
+      "hora": "20:38:19",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 10,
+      "detalle": "Computadora B inició el procesamiento del mes 10."
+    },
+    {
+      "hora": "20:38:22",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 10,
+      "detalle": "Computadora B completó el mes 10 (82 sismos, mag. prom. 4.8)."
+    },
+    {
+      "hora": "20:38:22",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 11,
+      "detalle": "Computadora B inició el procesamiento del mes 11."
+    },
+    {
+      "hora": "20:38:25",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 11,
+      "detalle": "Computadora B completó el mes 11 (91 sismos, mag. prom. 4.78)."
+    },
+    {
+      "hora": "20:38:25",
+      "nodo": "Computadora B",
+      "evento": "tarea_tomada",
+      "mes": 12,
+      "detalle": "Computadora B inició el procesamiento del mes 12."
+    },
+    {
+      "hora": "20:38:28",
+      "nodo": "Computadora B",
+      "evento": "tarea_completada",
+      "mes": 12,
+      "detalle": "Computadora B completó el mes 12 (50 sismos, mag. prom. 4.87)."
+    }
+  ]
+}

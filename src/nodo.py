@@ -7,7 +7,7 @@ from pathlib import Path
 import pandas as pd
 
 csv_path = Path("./data/usgs_sismos_2025.csv")
-db_path = Path("./src/cluster.db")
+db_path = Path("cluster.db")
 
 
 dt = 1.0   # Cada cuánto reportan las computadoras (segundos)
@@ -78,12 +78,12 @@ def siguiente_tarea(conn: sqlite3.Connection, nombre: str):
                     nombre,
                     "falla_detectada",
                     mes,
-                    f"Falla detectada en {nodo_caido} (sin latido > {TIMEOUT_FALLA}s). {nombre} rescata el mes {mes}.",
+                    f"Falla detectada en {nodo_caido} (sin latido > {T}s). {nombre} rescata el mes {mes}.",
                 ),
             )
             #Confirmamos el cambio de dueño del archivo en cluster.db y liberamos de begin immediate
             conn.execute("COMMIT")
-            print(f"[{nombre}] ¡Falla detectada en {nodo_caido}! Rescatando mes {mes:02d}...")
+            print(f"[{nombre}] Falla detectada en {nodo_caido}. Rescatando mes {mes:02d}...")
             return mes, False
 
         #Buscamos meses pendientes de menor número anotamos la informacion del odo y su señal de inicio
