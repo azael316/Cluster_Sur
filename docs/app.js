@@ -234,11 +234,11 @@ function render() {
     //const cutoff = Date.now() - (periodMs[period] ?? periodMs.month);
 
     // Filter and sort earthquakes
-// Date(event.time).getTime() >= cutoff &&
+// new Date(event.time).getTime() >= cutoff &&
 
     visibleEvents = earthquakes
         .filter(event =>
-            new Number.isFinite(Number(event.mag)) &&
+            Number.isFinite(Number(event.mag)) &&
             Number(event.mag) >= minMag
         )
         .sort((a, b) =>
@@ -246,7 +246,7 @@ function render() {
             new Date(a.time).getTime()
         );
 
-    console.log(visibleEvents);
+    cconsole.log(visibleEvents);
 
     // --------------------------------------
     // MAP MARKERS
