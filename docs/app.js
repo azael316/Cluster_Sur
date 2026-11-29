@@ -216,3 +216,129 @@ document.addEventListener("DOMContentLoaded", loadDataReferencia);
     loadData();
     // Refresh the feed every five minutes while the page is open.
     setInterval(loadData, 5 * 60 * 1000);
+
+
+
+
+
+
+
+
+
+
+    // JSON validation
+
+function validateEarthquakeData(dataA, dataB) {
+    // Extract earthquakes from your monthly JSON format
+    function extractFromMonthlyJSON(data) {
+        if (!data?.por_mes) return [];
+
+        return data.por_mes.flatMap(month => month.sismos ?? []);
+    }
+
+    // Extract earthquakes from USGS GeoJSON
+    function extractFromUSGS(data) {
+        if (!data?.features) return [];
+
+        return data.features.map(feature => ({
+            id: feature.id,
+            time: new Date(feature.properties.time).toISOString(),
+            lat: feature.geometry.coordinates[1],
+            lon: feature.geometry.coordinates[0],
+            depth: feature.geometry.coordinates[2],
+            mag: feature.properties.mag,
+            place: feature.properties.place
+        }));
+    }
+
+    // Detect format
+    function extractEarthquakes(data) {
+        if (Array.isArray(data?.por_mes)) {
+            return extractFromMonthlyJSON(data);
+        }
+
+        if (Array.isArray(data?.features)) {
+            return extractFromUSGS(data);
+        }
+
+        throw new Error("Unknown JSON format");
+    }
+
+    const earthquakesA = extractEarthquakes(dataA);
+    const earthquakesB = extractEarthquakes(dataB);
+
+    // Index earthquakes by ID
+    const mapA = new Map(earthquakesA.map(e => [e.id, e]));
+    const mapB = new Map(earthquakesB.map(e => [e.id, e]));
+
+    const idsA = new Set(mapA.keys());
+    const idsB = new Set(mapB.keys());
+
+    // IDs in A but not B
+    const missingInB = [...idsA].filter(id => !idsB.has(id));
+
+    // IDs in B but not A
+    const missingInA = [...idsB].filter(id => !idsA.has(id));
+
+    // Compare shared earthquakes
+    const sharedIds = [...idsA].filter(id => idsB.has(id));
+
+    const fields = ["mag", "time", "lat", "lon", "depth", "place"];
+
+    const differences = [];
+
+    for (const id of sharedIds) {
+        const a = mapA.get(id);
+        const b = mapB.get(id);
+
+        for (const field of fields) {
+            if (a[field] === undefined || b[field] === undefined) continue;
+
+            let valueA = a[field];
+            let valueB = b[field];
+
+            // Normalize time
+            if (field === "time") {
+                valueA = new Date(valueA).getTime();
+                valueB = new Date(valueB).getTime();
+            }
+
+            // Floating-point tolerance
+            if (typeof valueA === "number" && typeof valueB === "number") {
+                if (Math.abs(valueA - valueB) > 1e-6) {
+                    differences.push({
+                        id,
+                        field,
+                        valueA: a[field],
+                        valueB: b[field]
+                    });
+                }
+            } else if (valueA !== valueB) {
+                differences.push({
+                    id,
+                    field,
+                    valueA: a[field],
+                    valueB: b[field]
+                });
+            }
+        }
+    }
+
+    return {
+        identical: missingInB.length === 0 &&
+                   missingInA.length === 0 &&
+                   differences.length === 0,
+
+        totalA: earthquakesA.length,
+        totalB: earthquakesB.length,
+
+        shared: sharedIds.length,
+
+        missingInB,
+        missingInA,
+        differences
+    };
+}
+
+
+console.log(validateEarthquakeData(referencia, allEvents));
