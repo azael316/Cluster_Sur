@@ -231,13 +231,14 @@ function render() {
     const period = $("period").value;
     const minMag = Number($("minimum").value);
 
-    const cutoff = Date.now() - (periodMs[period] ?? periodMs.month);
+    //const cutoff = Date.now() - (periodMs[period] ?? periodMs.month);
 
     // Filter and sort earthquakes
+// Date(event.time).getTime() >= cutoff &&
+
     visibleEvents = earthquakes
         .filter(event =>
-            new Date(event.time).getTime() >= cutoff &&
-            Number.isFinite(Number(event.mag)) &&
+            new Number.isFinite(Number(event.mag)) &&
             Number(event.mag) >= minMag
         )
         .sort((a, b) =>
