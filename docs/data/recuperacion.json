@@ -227,182 +227,182 @@
   ],
   "bitacora": [
     {
-      "hora": "20:37:54",
+      "hora": "03:42:36",
       "nodo": "Coordinador",
       "evento": "inicio",
       "mes": null,
       "detalle": "Cola SQLite inicializada con los 12 meses de 2025."
     },
     {
-      "hora": "20:37:55",
+      "hora": "03:42:36",
       "nodo": "Computadora A",
       "evento": "tarea_tomada",
       "mes": 1,
       "detalle": "Computadora A inició el procesamiento del mes 1."
     },
     {
-      "hora": "20:37:55",
+      "hora": "03:42:36",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 2,
       "detalle": "Computadora B inició el procesamiento del mes 2."
     },
     {
-      "hora": "20:37:58",
+      "hora": "03:42:39",
       "nodo": "Computadora A",
       "evento": "tarea_completada",
       "mes": 1,
       "detalle": "Computadora A completó el mes 1 (66 sismos, mag. prom. 4.89)."
     },
     {
-      "hora": "20:37:58",
+      "hora": "03:42:39",
       "nodo": "Computadora A",
       "evento": "tarea_tomada",
       "mes": 3,
       "detalle": "Computadora A inició el procesamiento del mes 3."
     },
     {
-      "hora": "20:37:58",
+      "hora": "03:42:39",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 2,
       "detalle": "Computadora B completó el mes 2 (90 sismos, mag. prom. 4.83)."
     },
     {
-      "hora": "20:37:58",
+      "hora": "03:42:39",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 4,
       "detalle": "Computadora B inició el procesamiento del mes 4."
     },
     {
-      "hora": "20:38:01",
+      "hora": "03:42:42",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 4,
       "detalle": "Computadora B completó el mes 4 (61 sismos, mag. prom. 4.79)."
     },
     {
-      "hora": "20:38:01",
+      "hora": "03:42:42",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 5,
       "detalle": "Computadora B inició el procesamiento del mes 5."
     },
     {
-      "hora": "20:38:04",
+      "hora": "03:42:45",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 5,
       "detalle": "Computadora B completó el mes 5 (77 sismos, mag. prom. 4.92)."
     },
     {
-      "hora": "20:38:04",
+      "hora": "03:42:45",
       "nodo": "Computadora B",
       "evento": "falla_detectada",
       "mes": 3,
       "detalle": "Falla detectada en Computadora A (sin latido > 4.0s). Computadora B rescata el mes 3."
     },
     {
-      "hora": "20:38:07",
+      "hora": "03:42:48",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 3,
       "detalle": "Computadora B completó el mes 3 (79 sismos, mag. prom. 4.81)."
     },
     {
-      "hora": "20:38:07",
+      "hora": "03:42:48",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 6,
       "detalle": "Computadora B inició el procesamiento del mes 6."
     },
     {
-      "hora": "20:38:10",
+      "hora": "03:42:51",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 6,
       "detalle": "Computadora B completó el mes 6 (71 sismos, mag. prom. 4.84)."
     },
     {
-      "hora": "20:38:10",
+      "hora": "03:42:51",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 7,
       "detalle": "Computadora B inició el procesamiento del mes 7."
     },
     {
-      "hora": "20:38:13",
+      "hora": "03:42:54",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 7,
       "detalle": "Computadora B completó el mes 7 (70 sismos, mag. prom. 4.85)."
     },
     {
-      "hora": "20:38:13",
+      "hora": "03:42:54",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 8,
       "detalle": "Computadora B inició el procesamiento del mes 8."
     },
     {
-      "hora": "20:38:16",
+      "hora": "03:42:57",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 8,
       "detalle": "Computadora B completó el mes 8 (70 sismos, mag. prom. 4.77)."
     },
     {
-      "hora": "20:38:16",
+      "hora": "03:42:57",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 9,
       "detalle": "Computadora B inició el procesamiento del mes 9."
     },
     {
-      "hora": "20:38:19",
+      "hora": "03:43:00",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 9,
       "detalle": "Computadora B completó el mes 9 (91 sismos, mag. prom. 4.83)."
     },
     {
-      "hora": "20:38:19",
+      "hora": "03:43:00",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 10,
       "detalle": "Computadora B inició el procesamiento del mes 10."
     },
     {
-      "hora": "20:38:22",
+      "hora": "03:43:03",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 10,
       "detalle": "Computadora B completó el mes 10 (82 sismos, mag. prom. 4.8)."
     },
     {
-      "hora": "20:38:22",
+      "hora": "03:43:03",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 11,
       "detalle": "Computadora B inició el procesamiento del mes 11."
     },
     {
-      "hora": "20:38:25",
+      "hora": "03:43:07",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 11,
       "detalle": "Computadora B completó el mes 11 (91 sismos, mag. prom. 4.78)."
     },
     {
-      "hora": "20:38:25",
+      "hora": "03:43:07",
       "nodo": "Computadora B",
       "evento": "tarea_tomada",
       "mes": 12,
       "detalle": "Computadora B inició el procesamiento del mes 12."
     },
     {
-      "hora": "20:38:28",
+      "hora": "03:43:10",
       "nodo": "Computadora B",
       "evento": "tarea_completada",
       "mes": 12,
